@@ -1,0 +1,370 @@
+{
+  "document_info": {
+    "title": "AL THAIL GROUP OF COMPANIES HOME PAGE WEBSITE CONTENT 2026-2027",
+    "subtitle": "Developer Copy-Paste Master Content | FROM SCRAP TO SKY",
+    "document_status": "WEBSITE CONTENT DRAFT - MANAGEMENT/TECHNICAL/LEGAL VERIFICATION REQUIRED BEFORE PUBLICATION."
+  },
+  "sections": [
+    {
+      "section_number": 1,
+      "title": "PAGE PURPOSE & CONTENT DIRECTION",
+      "guidelines": [
+        "This document contains the actual homepage copy, labels, CTA text, SEO fields and developer notes.",
+        "The homepage must immediately position Al Thail as an integrated industrial resource recovery, recycling and metal manufacturing group not simply a scrap dealer or scrap yard.",
+        "The homepage must communicate the complete value chain: collection -> processing -> scrap trading -> resource recovery -> recycling -> refining -> manufacturing -> quality control -> industrial supply.",
+        "The three dominant business pillars are Industrial Dismantling, Demolition & Decommissioning; Non-Ferrous Metal Recycling & Manufacturing; and Ferrous & Non-Ferrous Scrap Trading, Processing & Resource Recovery.",
+        "The visual and written tone should be premium, industrial, engineering-driven, sustainable, credible and GCC-oriented, with Oman as the primary market.",
+        "Use actual Al Thail photography wherever available. Avoid generic recycling imagery when authentic facility, machinery, project and product photography can be used."
+      ],
+      "core_brand_idea": "FROM SCRAP TO SKY"
+    },
+    {
+      "section_number": 2,
+      "title": "SEO PAGE SETTINGS",
+      "seo_settings": {
+        "page": "Home",
+        "primary_seo_keyword": "Industrial Recycling Company Oman",
+        "secondary_keywords": [
+          "Scrap Metal Oman",
+          "Metal Recycling Oman",
+          "Scrap Metal Buyers Oman",
+          "Aluminium Recycling Oman",
+          "Copper Recycling Oman",
+          "Lead Recycling Oman",
+          "Industrial Dismantling Oman",
+          "Metal Manufacturing Oman",
+          "Scrap Trading Oman",
+          "Resource Recovery Oman"
+        ],
+        "seo_title": "Al Thail Group | Industrial Recycling, Metal Manufacturing & Scrap Trading Oman",
+        "meta_description": "Al Thail Group is an Oman-based industrial resource recovery, metal recycling, manufacturing, scrap trading and industrial dismantling group serving Oman, UAE and GCC markets.",
+        "suggested_url": "/",
+        "primary_cta": "SELL YOUR SCRAP",
+        "secondary_cta": "BUY RECYCLED METALS",
+        "third_cta": "START AN INDUSTRIAL PROJECT"
+      }
+    },
+    {
+      "section_number": 3,
+      "title": "HERO SECTION",
+      "eyebrow": "AL THAIL GROUP OF COMPANIES",
+      "h1": "FROM SCRAP TO SKY",
+      "hero_headline_supporting_line": "Transforming Industrial Scrap into Sustainable Resources.",
+      "hero_paragraph": "We connect scrap trading, resource recovery, metal recycling, manufacturing and industrial dismantling to create value from materials and return them to productive use.",
+      "primary_cta": "SELL YOUR SCRAP",
+      "secondary_cta": "BUY RECYCLED METALS",
+      "third_cta": "OUR INDUSTRIAL PROJECTS",
+      "optional_micro_copy": "Oman & UAE | Recycling | Manufacturing | Resource Recovery | Dismantling",
+      "callout": "WE SEE VALUE WHERE OTHERS SEE WASTE."
+    },
+    {
+      "section_number": 4,
+      "title": "HERO VISUAL / DEVELOPER DIRECTION",
+      "visual_directions": [
+        "Use a high-impact full-width industrial image or video showing real Al Thail operations.",
+        "Preferred visual sequence: dismantling / heavy equipment -> processed scrap -> furnaces/manufacturing -> finished ingots.",
+        "Overlay a subtle circular-economy graphic or material-flow line without making the hero visually crowded.",
+        "Use the Al Thail brand yellow/gold as the main accent, supported by white, deep navy/charcoal and restrained sustainability green.",
+        "Hero must load quickly and remain fully readable on mobile."
+      ]
+    },
+    {
+      "section_number": 5,
+      "title": "AL THAIL AT A GLANCE",
+      "instruction": "Only publish figures that management has verified.",
+      "metrics": [
+        {
+          "value": "27+",
+          "label": "YEARS OF EXPERIENCE",
+          "note": "Management has stated the journey began in 1998."
+        },
+        {
+          "value": "DATA",
+          "label": "YARDS & FACILITIES",
+          "note": "Insert verified Oman + UAE count."
+        },
+        {
+          "value": "DATA",
+          "label": "COUNTRIES",
+          "note": "Insert verified operating countries."
+        },
+        {
+          "value": "DATA",
+          "label": "INDUSTRIAL PROJECTS",
+          "note": "Insert verified project count."
+        },
+        {
+          "value": "DATA",
+          "label": "TONNES PROCESSED",
+          "note": "Insert verified annual/cumulative figure."
+        },
+        {
+          "value": "DATA",
+          "label": "TONNES RECYCLED",
+          "note": "Insert verified annual / cumulative figure."
+        },
+        {
+          "value": "DATA",
+          "label": "EMPLOYEES",
+          "note": "Insert verified current workforce figure."
+        }
+      ],
+      "developer_note": "Developer note: Never display \"DATA TO BE PROVIDED\" to the public after launch. Replace all placeholders only after management approval."
+    },
+    {
+      "section_number": 6,
+      "title": "WHO WE ARE - HOMEPAGE INTRODUCTION",
+      "body_paragraphs": [
+        "Al Thail Group of Companies is an Oman-based industrial group operating across scrap trading, resource recovery, metal recycling, secondary metal manufacturing and industrial dismantling. Our operations connect the recovery of industrial materials with their next productive use.",
+        "From sourcing and processing ferrous and non-ferrous scrap to recovering valuable materials and manufacturing recycled metal products, we work across the material lifecycle. Our capabilities are supported by a network of yards and facilities in Oman and the UAE, with a strategic focus on responsible resource utilisation and long-term industrial value creation.",
+        "Our vision is to build an integrated circular economy ecosystem in which materials are recovered, processed, transformed and returned to productive use creating value for customers, industry and the wider economy."
+      ],
+      "cta": "DISCOVER AL THAIL",
+      "tagline": "FROM TRADING MATERIALS TO MANAGING THE LIFECYCLE OF INDUSTRIAL RESOURCES."
+    },
+    {
+      "section_number": 7,
+      "title": "OUR THREE CORE BUSINESS PILLARS",
+      "pillars": [
+        {
+          "number": "01",
+          "title": "INDUSTRIAL DISMANTLING, DEMOLITION & DECOMMISSIONING",
+          "description": "We undertake industrial dismantling, demolition and decommissioning activities with a resource-recovery mindset combining project execution with material segregation, recovery and responsible downstream processing.",
+          "cta": "EXPLORE DISMANTLING SERVICES"
+        },
+        {
+          "number": "02",
+          "title": "NON-FERROUS METAL RECYCLING & MANUFACTURING",
+          "description": "We recover value from non-ferrous materials and transform secondary raw materials into recycled metal products, including lead, aluminium, copper and brass products, subject to approved specifications and production capabilities.",
+          "cta": "EXPLORE METAL MANUFACTURING"
+        },
+        {
+          "number": "03",
+          "title": "FERROUS & NON-FERROUS SCRAP TRADING, PROCESSING & RESOURCE RECOVERY",
+          "description": "We source and process a broad range of ferrous and non-ferrous scrap materials through our operating network, supporting industrial customers with collection, segregation, processing and resource-recovery solutions.",
+          "cta": "VIEW MATERIALS WE BUY"
+        }
+      ]
+    },
+    {
+      "section_number": 8,
+      "title": "OUR CIRCULAR ECONOMY",
+      "headline": "KEEPING MATERIALS IN CIRCULATION.",
+      "body_paragraphs": [
+        "Industrial materials do not have to end their useful life when they leave their original application. Through collection, inspection, sorting, processing, recovery, recycling, refining, manufacturing and quality control, valuable materials can be prepared for a new industrial life.",
+        "Our circular-economy approach connects scrap and end-of-life materials with resource recovery and manufacturing - helping move materials back into productive use."
+      ],
+      "lifecycle_flow": "SOURCE COLLECT -> INSPECT -> SORT -> PROCESS -> RECOVER -> RECYCLE -> REFINE -> MANUFACTURE -> QUALITY CONTROL -> SUPPLY INDUSTRIAL APPLICATION"
+    },
+    {
+      "section_number": 9,
+      "title": "MATERIALS WE BUY",
+      "description": "We purchase approved ferrous and non-ferrous scrap materials from industrial, commercial and other approved sources, subject to material specifications, quality, quantity, location and commercial terms.",
+      "materials_list": [
+        "Ferrous Scrap",
+        "Non-Ferrous Scrap",
+        "Aluminium Scrap",
+        "Copper Scrap",
+        "Brass Scrap",
+        "Lead Scrap",
+        "Zinc Scrap",
+        "Stainless Steel",
+        "Cables",
+        "Motors",
+        "Batteries",
+        "Electrical Scrap",
+        "Industrial Scrap",
+        "Demolition Scrap",
+        "Other Approved Materials"
+      ],
+      "important_note": "Important: The website should link each material category to a dedicated SEO page containing only management-approved grades, descriptions, acceptance criteria and purchasing locations.",
+      "cta": "SELL YOUR SCRAP"
+    },
+    {
+      "section_number": 10,
+      "title": "PRODUCTS WE PRODUCE",
+      "description": "Our manufacturing activities convert recovered and processed secondary raw materials into metal products for industrial use. Product grades, specifications and availability are subject to production and quality approval.",
+      "products_by_category": {
+        "lead": "Remelted Lead Ingots; Refined Lead Ingots; Lead Alloy Ingots; Custom Lead Alloys",
+        "aluminium": "Aluminium Ingots; Aluminium Alloy Ingots; selected grades including 6063, AK5M2, ADC12, 3105 and AC4B, subject to technical verification",
+        "copper": "Copper Ingots and approved copper products",
+        "brass": "Brass Ingots and approved brass alloys",
+        "custom_alloys": "Customer-specific alloy solutions where technically and commercially approved",
+        "future_steel": "Steel recycling and manufacturing development associated with the Samail project, expected from January 2027 subject to project status"
+      },
+      "cta": "VIEW OUR PRODUCTS"
+    },
+    {
+      "section_number": 11,
+      "title": "FACILITIES & PRESENCE",
+      "description": "Our operating network across Oman and the UAE supports sourcing, collection, processing, resource recovery, trading and manufacturing activities. Facility capabilities differ by location and must be verified before publication.",
+      "oman_locations": [
+        "Misfah",
+        "Jifnain",
+        "Nizwa",
+        "Salalah",
+        "Sohar Yard",
+        "OHI Yard",
+        "Ghala",
+        "Gadafan Yard",
+        "Duqm"
+      ],
+      "flagship_hub": "Flagship industrial hub: Sohar, Oman - the homepage should position Sohar as a major operating and manufacturing location, subject to management verification of each capability.",
+      "future_development": "Future development: Samail, Oman steel recycling and manufacturing project expected to begin operations from January 2027, as stated by management. Display as UPCOMING/UNDER DEVELOPMENT until officially operational.",
+      "uae": "UAE: Present the verified Al Thail UAE companies, yards and facilities after management confirms the current corporate structure, locations and operating capabilities.",
+      "cta": "VIEW OUR FACILITIES"
+    },
+    {
+      "section_number": 12,
+      "title": "FEATURED PROJECTS",
+      "description": "Industrial projects are presented as case studies rather than simple photo galleries. Each case study should communicate the challenge, scope, approach, material recovery, HSE controls, environmental management and outcome.",
+      "featured_project_card": {
+        "title": "INDUSTRIAL PLANT DECOMMISSIONING PROJECT",
+        "location_industry": "Oman | Industrial / Oil & Gas - MANAGEMENT VERIFICATION REQUIRED",
+        "summary": "Complete dismantling, material recovery and site-clearance solution."
+      },
+      "cta": "VIEW ALL PROJECTS"
+    },
+    {
+      "section_number": 13,
+      "title": "ESG / SUSTAINABILITY - HOMEPAGE BLOCK",
+      "headline": "TURNING WASTE INTO RESOURCES. TURNING RESOURCES INTO VALUE.",
+      "description": "Sustainability is embedded in the way we think about materials, resources and industrial operations. Our circular-economy model focuses on recovering value from materials, reducing unnecessary resource loss and supporting responsible industrial development.",
+      "framework_overview": "Our ESG framework is structured around three areas: Environment, Social and Governance. We are building a measurable impact framework covering resource recovery, recycling, energy and water use, emissions, waste, employee development, safety, local value creation, responsible procurement and governance.",
+      "data_disclaimer": "Where data is not yet formally measured or approved for publication, the website should state: DATA COLLECTION IN PROGRESS rather than publish estimates.",
+      "homepage_indicators_placeholders": [
+        "Tonnes Recycled",
+        "Waste Diverted",
+        "CO2e Impact",
+        "Local Employment"
+      ],
+      "cta": "VIEW OUR ESG & SUSTAINABILITY APPROACH"
+    },
+    {
+      "section_number": 14,
+      "title": "SAMAIL 2027 - HOMEPAGE FEATURE",
+      "section_label": "THE NEXT CHAPTER",
+      "title": "STEEL RECYCLING & MANUFACTURING - SAMAIL, OMAN",
+      "description": "As part of Al Thail's forward-looking industrial development, the Samail project represents the next stage of the Group's resource-recovery and manufacturing journey. Management has stated that the steel plant is expected to begin operations from January 2027.",
+      "operating_status": "The project will be presented as an upcoming development until operations officially commence. Final information on technology, capacity, products, investment, workforce, environmental controls and production must be approved by management before publication.",
+      "badge": "UPCOMING DEVELOPMENT | EXPECTED 2027",
+      "cta": "DISCOVER SAMAIL 2027"
+    },
+    {
+      "section_number": 15,
+      "title": "WHY AL THAIL",
+      "reasons": [
+        {
+          "title": "INTEGRATED CAPABILITIES",
+          "description": "Trading, processing, resource recovery, recycling, manufacturing and industrial project execution."
+        },
+        {
+          "title": "STRATEGIC PRESENCE",
+          "description": "A network of Oman locations with UAE operations, subject to verified facility profiles."
+        },
+        {
+          "title": "PROCESSING INFRASTRUCTURE",
+          "description": "In-house material-processing capabilities including shredding, briquetting, shearing and other approved processing activities."
+        },
+        {
+          "title": "MANUFACTURING",
+          "description": "Secondary metal production across lead, aluminium, copper and brass, with customised alloy solutions subject to technical approval."
+        },
+        {
+          "title": "PROJECT EXPERIENCE",
+          "description": "Industrial dismantling, demolition, decommissioning and material recovery capabilities, supported by verified project case studies."
+        },
+        {
+          "title": "QUALITY & HSE",
+          "description": "Structured quality, inspection, safety and environmental processes appropriate to the relevant activity, supported by current approved policies and certifications."
+        },
+        {
+          "title": "CIRCULAR ECONOMY",
+          "description": "Connecting end-of-life materials with processing, recovery, recycling and productive industrial use."
+        }
+      ]
+    },
+    {
+      "section_number": 16,
+      "title": "FINAL CONVERSION SECTION",
+      "conversion_options": [
+        {
+          "action": "SELL YOUR SCRAP",
+          "details": "Submit material, grade, quantity and location details for a quotation."
+        },
+        {
+          "action": "BUY RECYCLED METALS",
+          "details": "Tell us your product, grade, quantity and technical requirements."
+        },
+        {
+          "action": "START AN INDUSTRIAL PROJECT",
+          "details": "Share project location, scope, site information and required services."
+        }
+      ]
+    },
+    {
+      "section_number": 17,
+      "title": "HOMEPAGE FOOTER COPY",
+      "brand_statement": "AL THAIL GROUP OF COMPANIES - From scrap to sky - transforming industrial materials into resources for a more circular industrial future.",
+      "quick_links": [
+        "About Us",
+        "Our Business",
+        "Facilities",
+        "Projects",
+        "Sustainability",
+        "Insights",
+        "Careers",
+        "Contact"
+      ],
+      "our_solutions": [
+        "Materials We Buy",
+        "Metal Products",
+        "Industrial Dismantling",
+        "Battery Recycling",
+        "Resource Recovery"
+      ],
+      "contact_info": "Sohar, Sultanate of Oman | Phone / Email / WhatsApp",
+      "legal_links": [
+        "Privacy Policy",
+        "Cookie Policy",
+        "Terms of Use",
+        "Disclaimer"
+      ],
+      "status_flag": "MANAGEMENT VERIFICATION REQUIRED"
+    },
+    {
+      "section_number": 18,
+      "title": "DEVELOPER IMPLEMENTATION NOTES",
+      "implementation_notes": [
+        "Do not hard-code statistics. Build homepage metric cards as CMS-editable fields.",
+        "Every CTA must be trackable as a conversion event in analytics.",
+        "All homepage cards should link to their corresponding deep pages.",
+        "Use schema appropriate to the final page implementation and ensure structured data reflects visible content.",
+        "Use descriptive image filenames and alt text such as \"Al Thail Sohar metal recycling facility\" only when the image actually depicts that facility.",
+        "Do not publish unsupported claims such as \"market leader\", \"zero waste\", \"carbon neutral\", \"net zero\", \"100% sustainable\" or \"number one\" without independent evidence and management/legal approval.",
+        "Do not publish certification logos or certificate numbers until current certificates are verified.",
+        "The homepage must be fully responsive, fast-loading, accessible and editable through the CMS.",
+        "Use internal links strategically: homepage -> business pillars -> materials / products / facilities / projects -> ESG -> contact/conversion pages.",
+        "Maintain a clear distinction between current operations and future developments, especially Samail 2027."
+      ]
+    },
+    {
+      "section_number": 19,
+      "title": "MANAGEMENT VERIFICATION CHECKLIST",
+      "verification_items": [
+        "Legal group/company name and preferred public brand name",
+        "Verified 2026 statistics for experience, yards, facilities, projects, employees and material volumes",
+        "Current Oman and UAE facility list and capabilities",
+        "Current production products and approved alloy grades",
+        "Current scrap purchasing grades and acceptance criteria",
+        "Approved project names, clients, locations and publication permissions",
+        "Current ISO certificates and scopes",
+        "Current HSE / environmental policies",
+        "Approved contact numbers, email addresses, WhatsApp and social media links",
+        "Samail project status and approved public information",
+        "Approved ESG metrics and reporting period"
+      ]
+    }
+  ]
+}
+```[cite: 15]

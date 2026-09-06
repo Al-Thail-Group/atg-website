@@ -1,0 +1,375 @@
+{
+  "document_title": "AL THAIL GROUP OF COMPANIES ABOUT US WEBSITE CONTENT 2026-2027",
+  "document_subtitle": "Developer Copy-Paste Master Content | FROM SCRAP TO SKY",
+  "document_status": "ABOUT US WEBSITE CONTENT DRAFT - MANAGEMENT, TECHNICAL, BRAND AND LEGAL VERIFICATION REQUIRED BEFORE PUBLICATION.",
+  "sections": [
+    {
+      "section_number": 1,
+      "title": "DOCUMENT PURPOSE & SOURCE CONTROL",
+      "purpose_and_control": [
+        "This document provides copy-ready content for the new Al Thail \"About Us\" page. The structure is designed for direct use by the website developer, content team, SEO agency and management reviewers.",
+        "The content is grounded in the supplied Al Thail website transformation brief and previously supplied Al Thail website-content materials. Those materials identify the About Us architecture as Chairman's Message, Company History, Vision, Mission, Values, Milestones and Global Presence.",
+        "The transformation brief states that the corporate story should begin in 1998 and show the evolution from trading through scrap collection, processing, industrial dismantling, resource recovery, metal recycling, non-ferrous manufacturing, integrated circular economy and regional growth.",
+        "Where a name, date, statistic, certification, facility capability, project or leadership detail is not explicitly verified in the available source material, this document uses management-verification language instead of inventing information."
+      ],
+      "control_principle": "CONTROL PRINCIPLE: DO NOT PUBLISH UNSUPPORTED COMPANY CLAIMS. ITEMS MARKED \"MANAGEMENT VERIFICATION REQUIRED\" MUST BE APPROVED BEFORE GO-LIVE."
+    },
+    {
+      "section_number": 2,
+      "title": "SEO & PAGE SETTINGS",
+      "seo_settings": {
+        "page": "About Us",
+        "suggested_url": "/about-us/",
+        "primary_keyword": "Al Thail Group Oman",
+        "secondary_keywords": [
+          "Al Thail Oman",
+          "recycling company Oman",
+          "metal recycling Oman",
+          "scrap metal company Oman",
+          "industrial recycling Oman",
+          "metal manufacturing Oman",
+          "industrial dismantling Oman",
+          "circular economy Oman",
+          "scrap trading Oman",
+          "resource recovery Oman"
+        ],
+        "seo_title": "About Al Thail Group | Recycling, Metal Manufacturing & Industrial Services Oman",
+        "meta_description": "Learn about Al Thail Group, an Oman-based industrial group connecting scrap trading, resource recovery, metal recycling, manufacturing and industrial dismantling across Oman and the UAE.",
+        "h1": "FROM TRADING MATERIALS TO INDUSTRIAL RESOURCE RECOVERY",
+        "primary_cta": "DISCOVER OUR BUSINESS",
+        "secondary_cta": "EXPLORE OUR JOURNEY"
+      }
+    },
+    {
+      "section_number": 3,
+      "title": "ABOUT US HERO SECTION",
+      "eyebrow": "ABOUT AL THAIL",
+      "h1": "FROM TRADING MATERIALS TO INDUSTRIAL RESOURCE RECOVERY",
+      "supporting_line": "One Group. Multiple Capabilities. A More Circular Industrial Future.",
+      "hero_paragraph": "Al Thail Group of Companies is an Oman-based industrial group whose journey has evolved from trading into a broader ecosystem of scrap trading, resource recovery, metal recycling, secondary metal manufacturing and industrial dismantling. Our focus is on recovering value from industrial materials and connecting them with their next productive use.",
+      "ctas": [
+        "CTA 1: OUR BUSINESS",
+        "CTA 2: OUR JOURNEY",
+        "CTA 3: CONTACT US"
+      ]
+    },
+    {
+      "section_number": 4,
+      "title": "WHO WE ARE - MAIN WEBSITE COPY",
+      "body_paragraphs": [
+        "Al Thail Group of Companies is building an integrated industrial resource-recovery ecosystem from its roots in Oman. Our business has evolved from trading activities into a broader platform that connects scrap procurement, collection, processing, resource recovery, recycling, secondary metal manufacturing and industrial dismantling.",
+        "We work at the point where industrial materials reach the end of one application and can become valuable inputs for another. Through responsible sourcing, material segregation, processing, recovery and manufacturing, our objective is to keep valuable materials in circulation and create practical industrial value from secondary raw materials.",
+        "Our operating story includes Oman-based facilities and yards, UAE presence, industrial project capabilities and a growing focus on non-ferrous metal manufacturing. The Group's strategic direction is to strengthen the connection between recycling, manufacturing, industrial project execution and circular-economy value creation.",
+        "We do not view scrap simply as a commodity. We view it as a source of recoverable materials, industrial inputs and future value."
+      ]
+    },
+    {
+      "section_number": 5,
+      "title": "WHAT WE STAND FOR",
+      "statements": [
+        "We recover value from industrial materials.",
+        "We transform secondary raw materials into industrial products.",
+        "We connect industrial dismantling with material recovery.",
+        "We connect scrap trading and processing with manufacturing.",
+        "We support responsible resource utilisation.",
+        "We create value through local processing and industrial activity in Oman.",
+        "We are building a regional platform with Oman as a core operating base and the GCC as a wider growth opportunity."
+      ],
+      "callout": "WE DO NOT SIMPLY BUY SCRAP. WE RECOVER VALUE FROM INDUSTRIAL MATERIALS."
+    },
+    {
+      "section_number": 6,
+      "title": "OUR STORY - FROM 1998 TO THE NEXT CHAPTER",
+      "description": "The Al Thail story should be presented as a story of capability expansion rather than a simple list of dates. Management materials identify 1998 as the beginning of the company's journey. The website should then show how the business developed from trading and collection into processing, industrial services, resource recovery, recycling and secondary metal manufacturing.",
+      "timeline": [
+        {
+          "era": "1998",
+          "stage": "ORIGINS",
+          "details": "The beginning of the Al Thail journey. Management verification required for the exact founding/legal entity wording."
+        },
+        {
+          "era": "TRADING",
+          "stage": "CAPABILITY DEVELOPMENT",
+          "details": "Expansion from trading activities toward scrap procurement, collection and material handling."
+        },
+        {
+          "era": "PROCESSING",
+          "stage": "INDUSTRIAL CAPABILITY",
+          "details": "Development of material-processing and recovery capabilities."
+        },
+        {
+          "era": "DISMANTLING",
+          "stage": "INDUSTRIAL PROJECTS",
+          "details": "Expansion into industrial dismantling, demolition and decommissioning activities."
+        },
+        {
+          "era": "RECYCLING",
+          "stage": "RESOURCE RECOVERY",
+          "details": "Greater focus on recovering value from ferrous and non-ferrous materials."
+        },
+        {
+          "era": "MANUFACTURING",
+          "stage": "SECONDARY METALS",
+          "details": "Development of non-ferrous recycling and secondary metal manufacturing capabilities."
+        },
+        {
+          "era": "TODAY",
+          "stage": "INTEGRATED MODEL",
+          "details": "Connecting trading, processing, recycling, manufacturing and industrial resource recovery."
+        },
+        {
+          "era": "2027+",
+          "stage": "NEXT CHAPTER",
+          "details": "Samail steel recycling/manufacturing development and continued regional, digital and ESG evolution."
+        }
+      ],
+      "developer_note": "Developer note: Do not invent intermediate milestone years. The timeline above is an architectural narrative; management should supply verified dates and achievements for any formal milestone timeline."
+    },
+    {
+      "section_number": 7,
+      "title": "VISION, MISSION & VALUES",
+      "vision": "To become the Middle East's most trusted industrial and circular economy group.",
+      "mission": "Deliver world-class industrial solutions while protecting people, the environment and future generations.",
+      "core_values": [
+        {
+          "value": "INTEGRITY",
+          "description": "We act responsibly, communicate honestly and build trust through our actions."
+        },
+        {
+          "value": "EXCELLENCE",
+          "description": "We pursue disciplined execution, quality and continuous improvement."
+        },
+        {
+          "value": "INNOVATION",
+          "description": "We seek better ways to recover resources, improve processes and create industrial value."
+        },
+        {
+          "value": "SUSTAINABILITY",
+          "description": "We focus on responsible resource use, recycling and long-term value creation."
+        },
+        {
+          "value": "ACCOUNTABILITY",
+          "description": "We take ownership of our responsibilities, decisions and outcomes."
+        },
+        {
+          "value": "PARTNERSHIP",
+          "description": "We build long-term relationships with customers, suppliers, employees and stakeholders."
+        }
+      ],
+      "note": "The vision, mission and values above are based on previously supplied Al Thail website-content material and should receive final management/brand approval before publication."
+    },
+    {
+      "section_number": 8,
+      "title": "OUR CORE BUSINESS IDENTITY",
+      "description": "The new About Us page should explain that Al Thail's identity is built around three connected business pillars:",
+      "pillars": [
+        {
+          "number": "01",
+          "title": "INDUSTRIAL DISMANTLING, DEMOLITION & DECOMMISSIONING",
+          "description": "Planning and executing industrial asset dismantling while identifying and recovering material value."
+        },
+        {
+          "number": "02",
+          "title": "NON-FERROUS METAL RECYCLING & MANUFACTURING",
+          "description": "Processing recyclable feedstock into secondary metal products including lead, aluminium, copper and brass, subject to approved specifications."
+        },
+        {
+          "number": "03",
+          "title": "FERROUS & NON-FERROUS SCRAP TRADING, PROCESSING & RESOURCE RECOVERY",
+          "description": "Sourcing, purchasing, inspecting, processing and recovering value from approved industrial scrap materials."
+        }
+      ]
+    },
+    {
+      "section_number": 9,
+      "title": "OUR PRESENCE",
+      "description": "Al Thail's operating footprint is centred in Oman, with a wider UAE presence and a strategic GCC growth ambition. The website should use an interactive map and location cards to show where Al Thail operates, while clearly distinguishing between yards, processing facilities, manufacturing facilities, offices and future developments.",
+      "oman_locations": [
+        "Misfah",
+        "Jifnain",
+        "Nizwa",
+        "Salalah",
+        "Sohar Yard",
+        "OHI Yard",
+        "Ghala",
+        "Gadafan Yard",
+        "Duqm"
+      ],
+      "location_notes": {
+        "sohar": "Present as a major industrial/recycling and manufacturing location, with exact facility capabilities to be verified.",
+        "uae": "Include current verified companies, yards and facilities after management confirms legal entities, locations and operating services.",
+        "samail": "Present the steel development as an upcoming project expected from January 2027, not as an existing operating facility."
+      },
+      "note": "The transformation brief requires every facility profile to be verified rather than assuming all yards have identical capabilities."
+    },
+    {
+      "section_number": 10,
+      "title": "LEADERSHIP & CHAIRMAN'S MESSAGE",
+      "structure": "The About Us page should include a dedicated leadership section with the Founder / Group Chairman, Chairman, Directors and Senior Management, based on the approved corporate structure.",
+      "chairmans_message_framework": [
+        "Our journey has always been driven by the belief that industrial materials can retain value beyond their first life. As Al Thail has evolved, our focus has expanded from trading into processing, recovery, recycling, manufacturing and industrial project execution. Our ambition is to build an integrated platform that creates value from recovered resources while maintaining a strong commitment to people, responsible operations and the future of our region.",
+        "From Scrap to Sky represents this journey - from the materials we recover today to the industrial value we can create tomorrow. We look forward to strengthening our capabilities in Oman, expanding our regional reach and building a more connected circular-economy ecosystem."
+      ],
+      "important_note": "Important: The final Chairman's Message must be reviewed, edited and personally approved by the Chairman before publication. Leadership names, photographs and biographies require management verification."
+    },
+    {
+      "section_number": 11,
+      "title": "OUR APPROACH TO ESG & RESPONSIBLE BUSINESS",
+      "description": "For Al Thail, sustainability is closely connected to the way industrial materials are managed. Recovering metals, processing secondary raw materials and returning resources to productive use can form an important part of a circular industrial model.",
+      "esg_pillars": {
+        "environment": "resource recovery, recycling, responsible waste management, resource efficiency, energy and water management, emissions management and pollution prevention.",
+        "social": "health and safety, employee welfare, skills development, training, local employment, community engagement and responsible workforce practices.",
+        "governance": "ethics, compliance, responsible procurement, risk management, quality, HSE governance, supplier responsibility and management accountability."
+      },
+      "data_guidelines": "The website should communicate ESG through measurable data wherever possible. If a metric has not yet been measured or approved, use \"DATA COLLECTION IN PROGRESS\" rather than an estimate.",
+      "callout": "OUR APPROACH: RECOVER RESOURCES. CREATE INDUSTRIAL VALUE. PROTECT PEOPLE. BUILD FOR THE FUTURE."
+    },
+    {
+      "section_number": 12,
+      "title": "WHY PARTNER WITH AL THAIL",
+      "partner_reasons": [
+        {
+          "title": "INTEGRATED VALUE CHAIN",
+          "description": "Trading, processing, recovery, recycling, manufacturing and industrial project capabilities are connected within one strategic ecosystem."
+        },
+        {
+          "title": "RESOURCE-RECOVERY MINDSET",
+          "description": "Industrial materials are assessed not only as scrap, but as sources of recoverable and reusable value."
+        },
+        {
+          "title": "OMAN-BASED INDUSTRIAL PLATFORM",
+          "description": "Oman is the core operating base, supported by a wider network and regional growth ambition."
+        },
+        {
+          "title": "MANUFACTURING CONNECTION",
+          "description": "Recovered materials can move into secondary metal production, linking recycling with manufacturing."
+        },
+        {
+          "title": "INDUSTRIAL PROJECT CAPABILITY",
+          "description": "Dismantling and decommissioning activities can be connected to segregation and material recovery."
+        },
+        {
+          "title": "LONG-TERM APPROACH",
+          "description": "The Group's strategy is focused on capability development, responsible operations and sustainable industrial value creation."
+        }
+      ]
+    },
+    {
+      "section_number": 13,
+      "title": "OUR GROUP - BROADER ACTIVITIES",
+      "description": "The wider Al Thail Group may include additional business activities beyond the three primary website pillars. These can be presented under \"Our Group\" so the corporate website reflects the broader organisation without diluting the primary industrial recycling, metals, manufacturing and dismantling identity.",
+      "activities": [
+        "Metal recycling and resource recovery",
+        "Metal trading",
+        "Construction and contracting",
+        "Transportation and logistics",
+        "Heavy equipment",
+        "Building materials",
+        "Other verified group businesses"
+      ],
+      "note": "The exact list of current group companies, legal entities and business activities must be supplied by management and reviewed before publication."
+    },
+    {
+      "section_number": 14,
+      "title": "THE NEXT CHAPTER - SAMAIL 2027",
+      "subtitle": "STEEL RECYCLING & MANUFACTURING | SAMAIL, OMAN",
+      "description": "The next chapter of Al Thail's industrial development includes the planned steel recycling and manufacturing project in Samail, Oman. Management has stated that the plant is expected to begin operations from January 2027. The website should present Samail as an upcoming development until operations officially commence. Future content may explain the project's strategic role in steel recycling, manufacturing, local value creation, employment, technology and resource recovery, but technical details and capacities must be verified before publication.",
+      "badges": [
+        "UPCOMING DEVELOPMENT | EXPECTED 2027",
+        "MANAGEMENT VERIFICATION REQUIRED"
+      ]
+    },
+    {
+      "section_number": 15,
+      "title": "BRAND PHILOSOPHY",
+      "points": [
+        "WE SEE VALUE WHERE OTHERS SEE WASTE.",
+        "WE RECOVER WHAT CAN BE RECOVERED.",
+        "WE TRANSFORM SECONDARY RAW MATERIALS INTO INDUSTRIAL RESOURCES.",
+        "WE SUPPORT RESPONSIBLE RESOURCE USE.",
+        "WE CREATE VALUE IN OMAN.",
+        "WE CONNECT RECYCLING WITH MANUFACTURING.",
+        "WE CONNECT INDUSTRIAL DISMANTLING WITH RESOURCE RECOVERY.",
+        "WE CONNECT SCRAP WITH THE NEXT LIFE OF MATERIALS."
+      ],
+      "tagline": "FROM SCRAP TO SKY."
+    },
+    {
+      "section_number": 16,
+      "title": "ABOUT AL THAIL - SEO FAQ CONTENT",
+      "faqs": [
+        {
+          "question": "Who is Al Thail Group?",
+          "answer": "Al Thail Group of Companies is an Oman-based industrial group focused on scrap trading, resource recovery, metal recycling, secondary metal manufacturing and industrial dismantling, with operations and presence extending across Oman and the UAE."
+        },
+        {
+          "question": "When did Al Thail begin its journey?",
+          "answer": "Management materials identify 1998 as the beginning of the Al Thail journey. Exact founding/legal-entity details should be confirmed before publication."
+        },
+        {
+          "question": "What does Al Thail do?",
+          "answer": "Al Thail connects scrap trading, processing, resource recovery, recycling, metal manufacturing and industrial dismantling within an integrated industrial ecosystem."
+        },
+        {
+          "question": "Where does Al Thail operate?",
+          "answer": "The Group has a network of locations in Oman and a wider UAE presence. Individual facility capabilities and current legal entities should be verified on the Facilities and Presence pages."
+        },
+        {
+          "question": "What is Al Thail's vision?",
+          "answer": "The proposed corporate vision is to become the Middle East's most trusted industrial and circular economy group."
+        },
+        {
+          "question": "What does \"From Scrap to Sky\" mean?",
+          "answer": "It represents Al Thail's strategic journey from recovering industrial materials to creating higher-value resources and products through recycling, manufacturing and responsible industrial development."
+        }
+      ]
+    },
+    {
+      "section_number": 17,
+      "title": "FINAL ABOUT US CTA",
+      "heading": "DISCOVER WHAT AL THAIL CAN DO FOR YOUR BUSINESS.",
+      "ctas": [
+        "Primary CTA: EXPLORE OUR BUSINESS",
+        "Secondary CTA: VIEW OUR FACILITIES",
+        "Project CTA: START AN INDUSTRIAL PROJECT",
+        "Scrap CTA: SELL YOUR SCRAP",
+        "Metal buyer CTA: BUY RECYCLED METALS"
+      ]
+    },
+    {
+      "section_number": 18,
+      "title": "DEVELOPER IMPLEMENTATION SPECIFICATION",
+      "specifications": [
+        "Build the About Us page as CMS-editable content, not hard-coded text.",
+        "Create a visual timeline component for the corporate journey. Allow management to add, edit, reorder or remove milestones.",
+        "Create a leadership CMS collection with name, designation, photograph, biography, message and publication status.",
+        "Create a values component with six editable value cards.",
+        "Create a global group-presence component that links to Facilities and Location pages.",
+        "Use structured internal links from About Us to Our Business, Facilities, Projects, Sustainability & ESG, Quality, Careers and Contact.",
+        "Add Organization and BreadcrumbList structured data as appropriate to the final implementation. Do not mark up content that is not visible.",
+        "Use image alt text that describes the actual image; do not stuff keywords.",
+        "Keep the page fast-loading, mobile-first and accessible.",
+        "Do not publish future Samail information as current operating capability.",
+        "Do not publish unsupported leadership, customer, project, capacity, certification or ESG claims."
+      ]
+    },
+    {
+      "section_number": 19,
+      "title": "MANAGEMENT APPROVAL / DATA REQUIREMENTS",
+      "requirements": [
+        "Exact legal name(s) and preferred public corporate naming",
+        "Verified founding year and corporate history",
+        "Approved Chairman's Message",
+        "Founder / Chairman / Director / Senior Management names, titles, photographs and biographies",
+        "Final approved Vision, Mission and Values",
+        "Verified group-company list and business verticals",
+        "Verified Oman and UAE presence and facility roles",
+        "Verified current certifications and memberships",
+        "Approved ESG positioning and available metrics",
+        "Approved Samail 2027 project information",
+        "Approved corporate photographs, facility photographs and leadership photographs",
+        "Official phone numbers, emails, WhatsApp and social links"
+      ]
+    }
+  ]
+}

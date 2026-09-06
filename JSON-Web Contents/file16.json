@@ -1,0 +1,160 @@
+{
+  "document_info": {
+    "title": "AL THAIL GROUP OF COMPANIES - CONTACT & CONVERSION WEBSITE CONTENT",
+    "type": "Developer Copy-Paste Master Content (Structure & Slots)",
+    "period": "2026-2027",
+    "tagline": "FROM SCRAP TO SKY",
+    "status": "STRUCTURE DRAFT - ALL ADDRESSES, PHONE NUMBERS, EMAILS, WHATSAPP NUMBERS, MAP COORDINATES, OPENING HOURS, DEPARTMENT ROUTING AND LEGAL ENTITY NAMES REQUIRE MANAGEMENT VERIFICATION BEFORE PUBLICATION."
+  },
+  "confirmed_directions": {
+    "visual_direction": "Green mockup approved (Main Theme.png): light industrial style, green accent, clear forms, interactive Oman & UAE map consistent with the Facilities map.",
+    "url_architecture": "SILOED. Hub at /contact/. Dedicated conversion pages: /contact/sell-your-scrap/, /contact/buy-recycled-metals/, /contact/start-a-project/. These three are the canonical form pages; buttons across the site deep-link to them (pre-filtered where possible).",
+    "h1_policy": "KEYWORD H1 (e.g. 'Contact Al Thail Group - Scrap, Metals & Project Enquiries in Oman'). 'FROM SCRAP TO SKY' as eyebrow only.",
+    "content_status": "Structure, the three canonical conversion forms with full field lists, department routing model, schema rules, CMS model and verification checklist. All contact data is a slot."
+  },
+  "page_purpose_and_source_control": {
+    "purpose": "Give every visitor a fast, unambiguous route to the right team - Scrap Purchasing, Metal Sales or Projects - plus general and HR/press contact, without hunting. Consolidate the three B2B funnels defined in file4 section 17, file7 section 19 and file8.",
+    "control_rule": "NO CONTACT DETAIL IS PUBLISHED UNTIL MANAGEMENT CONFIRMS IT. No fabricated address, phone or 'website by' credit (the old site's failure). Every form routes to a confirmed owner with a confirmed response commitment.",
+    "consistency_note": "NAP (Name, Address, Phone) must match approved company records and any Google Business Profile exactly (file1 local_seo_google_business_profile)."
+  },
+  "contact_hub": {
+    "suggested_url": "/contact/",
+    "eyebrow": "CONTACT",
+    "h1_keyword": "Contact Al Thail Group - Scrap, Recycled Metals & Industrial Project Enquiries",
+    "seo_title": "Contact Al Thail Group | Scrap, Metals & Project Enquiries | Oman & UAE",
+    "meta_description": "Contact Al Thail Group - sell scrap, buy recycled metals or start an industrial dismantling project. Offices and facilities across Oman and the UAE.",
+    "primary_keyword": "contact Al Thail Oman",
+    "secondary_keywords": ["scrap metal buyers Oman contact", "sell scrap Oman", "recycled metals supplier Oman contact", "industrial dismantling enquiry Oman"],
+    "hub_components": [
+      "Hero (eyebrow, keyword H1, 1-line intro slot)",
+      "Three primary action cards: Sell Your Scrap / Buy Recycled Metals / Start an Industrial Project (each -> its dedicated page)",
+      "General enquiry form",
+      "Department directory (Scrap Purchasing, Metal Sales, Projects, HR/Careers, Media/Press, General) - each with routing (email/phone/WhatsApp slots)",
+      "Head office block (address, phone, email, hours - all slots)",
+      "Interactive Oman & UAE map (shared component with Facilities) - verified pins only",
+      "Facility contact list (links to verified facility pages)",
+      "WhatsApp quick-contact (if an approved business number exists)",
+      "Social links (verified official accounts only)",
+      "Final CTA band"
+    ]
+  },
+  "conversion_pages": [
+    {
+      "page": "Sell Your Scrap",
+      "url": "/contact/sell-your-scrap/",
+      "h1_keyword": "Sell Your Scrap Metal in Oman - Request a Quotation",
+      "primary_keyword": "sell scrap metal Oman",
+      "secondary_keywords": ["scrap metal quotation Oman", "scrap buyers Oman", "sell industrial scrap Oman"],
+      "intro_slot": "SLOT: 1-2 sentences - submit material, grade, quantity and location for a quotation; describe what happens next and typical response time (VERIFY).",
+      "target_audience": "Factories, manufacturers, oil & gas, construction, demolition, infrastructure, government/semi-government, automotive, electrical and commercial material generators.",
+      "form_fields": ["Company", "Contact person", "Phone", "Email", "Location", "Material (approved category select)", "Grade (approved grade or 'to be confirmed')", "Quantity", "Unit", "Photos (multiple upload)", "Pickup required (Yes/No)", "Additional information"],
+      "submit_cta": "REQUEST SCRAP QUOTATION",
+      "routing": "Scrap Purchasing",
+      "conversion_event": "scrap_enquiry_submit"
+    },
+    {
+      "page": "Buy Recycled Metals",
+      "url": "/contact/buy-recycled-metals/",
+      "h1_keyword": "Buy Recycled Metals from Oman - Lead, Aluminium, Copper & Brass",
+      "primary_keyword": "buy recycled metals Oman",
+      "secondary_keywords": ["recycled metal supplier Oman", "aluminium ingots supplier Oman", "lead ingots supplier Oman", "metal RFQ Oman"],
+      "intro_slot": "SLOT: 1-2 sentences - tell us your product, grade, quantity and technical requirements; RFQ upload supported.",
+      "target_audience": "Lead, aluminium, copper, brass and (future) steel buyers, domestic and export.",
+      "form_fields": ["Company", "Country", "Contact person", "Email", "Phone", "Product (published product select)", "Grade", "Quantity", "Unit", "Specification / technical requirement", "Delivery location", "Required delivery date", "Packaging requirement", "RFQ / spec upload"],
+      "submit_cta": "SUBMIT RFQ",
+      "routing": "Metal Sales",
+      "conversion_event": "metal_rfq_submit"
+    },
+    {
+      "page": "Start an Industrial Project",
+      "url": "/contact/start-a-project/",
+      "h1_keyword": "Start an Industrial Dismantling or Decommissioning Project in Oman",
+      "primary_keyword": "industrial dismantling enquiry Oman",
+      "secondary_keywords": ["plant decommissioning Oman contact", "industrial demolition contractor Oman", "site clearance Oman"],
+      "intro_slot": "SLOT: 1-2 sentences - share project location, scope, site information and required services; drawings/photos/documents upload supported.",
+      "target_audience": "Oil & gas, petrochemical, power, manufacturing, infrastructure, construction, marine, commercial and government/institutional asset owners.",
+      "form_fields": ["Company", "Contact", "Location", "Project type", "Site", "Industry", "Estimated scope", "Expected start", "Expected duration", "Materials", "Drawings (upload)", "Photos (upload)", "Documents (upload)", "Additional requirements"],
+      "submit_cta": "REQUEST A PROJECT CONSULTATION",
+      "routing": "Projects",
+      "conversion_event": "project_enquiry_submit"
+    }
+  ],
+  "general_enquiry_form": {
+    "fields": ["Name", "Company (optional)", "Email", "Phone (optional)", "Enquiry type (select: General / Scrap / Metals / Project / Careers / Media / Other)", "Message", "Consent to data processing"],
+    "submit_cta": "SEND ENQUIRY",
+    "routing": "Routes by 'Enquiry type' to the relevant department; default to General.",
+    "conversion_event": "general_enquiry_submit"
+  },
+  "department_directory": {
+    "note": "Each entry: department name, one-line description, routing email (slot), phone (slot), WhatsApp (slot, if approved), owner.",
+    "departments": [
+      {"department": "Scrap Purchasing", "handles": "Selling scrap, material quotations, collection", "routing": "SLOT - MANAGEMENT VERIFICATION REQUIRED"},
+      {"department": "Metal Sales", "handles": "Buying recycled metals, RFQs, product specs, export", "routing": "SLOT - MANAGEMENT VERIFICATION REQUIRED"},
+      {"department": "Projects", "handles": "Industrial dismantling, demolition, decommissioning enquiries", "routing": "SLOT - MANAGEMENT VERIFICATION REQUIRED"},
+      {"department": "HR / Careers", "handles": "Job applications, recruitment", "routing": "SLOT - MANAGEMENT VERIFICATION REQUIRED"},
+      {"department": "Media / Press", "handles": "Press, partnerships, speaking requests", "routing": "SLOT - MANAGEMENT VERIFICATION REQUIRED"},
+      {"department": "General", "handles": "Anything else", "routing": "SLOT - MANAGEMENT VERIFICATION REQUIRED"}
+    ]
+  },
+  "locations_block": {
+    "head_office": {
+      "name_slot": "SLOT - approved public entity / trading name",
+      "address_slot": "SLOT - approved public address",
+      "po_box_slot": "SLOT",
+      "phone_slot": "SLOT",
+      "email_slot": "SLOT",
+      "hours_slot": "SLOT - do not publish until verified",
+      "map_pin_slot": "SLOT - verified coordinates"
+    },
+    "facilities": "List links to verified facility pages only (file2). Each facility's own contact block lives on its page; the Contact hub links out, it does not restate unverified details.",
+    "uae": "UAE office/entity contact: MANAGEMENT VERIFICATION REQUIRED - do not publish until legal entities and addresses are confirmed (file2 section 10)."
+  },
+  "schema_and_technical": {
+    "organization_schema": "Organization / on the site root: legal name, logo, sameAs (verified social profiles), contactPoint per department (only with verified numbers).",
+    "localbusiness_schema": "Only for genuine local facility entities with verified NAP, on the relevant facility pages - not a blanket application.",
+    "form_handling": ["Server-side validation", "Spam protection (honeypot + token; avoid dialog-triggering CAPTCHAs)", "File upload type/size limits and AV scanning", "Success/failure states without leaking internal routing", "Autoresponder confirmation to the enquirer"],
+    "crm": "Every submission to CRM with: source page, enquiry type, material/product/service, location, country, device, and campaign parameters. Route to the department owner; SLA timer starts on submit.",
+    "analytics": "Each form is a distinct conversion event (scrap_enquiry_submit / metal_rfq_submit / project_enquiry_submit / general_enquiry_submit / job_application_submit). Track phone-click and WhatsApp-click as micro-conversions."
+  },
+  "cms_data_model": {
+    "department": ["Name", "Description", "Routing email", "Phone", "WhatsApp", "Owner", "SLA (hours)", "Publish (bool)"],
+    "office_location": ["Name", "Entity", "Address", "PO Box", "Phone", "Email", "Hours", "Coordinates", "Country", "Verified (bool)", "Publish (bool)"],
+    "social_profile": ["Platform", "URL", "Official (bool)", "Publish (bool)"],
+    "form_definition": ["Form key", "Fields (config)", "Routing department (relation)", "Conversion event name", "Autoresponder template", "Active (bool)"]
+  },
+  "seo_faqs": [
+    {"question": "How do I contact Al Thail to sell scrap?", "answer_slot": "SLOT: point to /contact/sell-your-scrap/ and Scrap Purchasing routing."},
+    {"question": "How do I get a quote for recycled metals?", "answer_slot": "SLOT: point to /contact/buy-recycled-metals/ RFQ."},
+    {"question": "How do I enquire about an industrial dismantling project?", "answer_slot": "SLOT: point to /contact/start-a-project/."},
+    {"question": "Where is Al Thail Group located?", "answer_slot": "SLOT (VERIFY): head office location + Oman yard network + UAE presence."},
+    {"question": "Does Al Thail have a WhatsApp contact?", "answer_slot": "SLOT: only if an approved business number exists."}
+  ],
+  "final_cta": {
+    "heading": "TELL US WHAT YOU HAVE - OR WHAT YOU NEED.",
+    "ctas": ["SELL YOUR SCRAP", "BUY RECYCLED METALS", "START AN INDUSTRIAL PROJECT", "VIEW OUR FACILITIES"]
+  },
+  "management_verification_checklist": [
+    "Confirm public legal / trading entity name(s) for contact display.",
+    "Confirm head office address, PO Box, phone, email and opening hours.",
+    "Confirm department routing emails, phone numbers and WhatsApp numbers.",
+    "Confirm response-time commitment (SLA) per department.",
+    "Confirm verified map coordinates for head office and each facility.",
+    "Confirm UAE entity and address before any UAE contact detail is published.",
+    "Confirm official social media accounts (and remove any unofficial ones).",
+    "Legal to approve the form privacy notice, consent wording, data retention and storage location.",
+    "Confirm the CRM/inbox each form routes to and who owns follow-up.",
+    "Confirm the 'Website by' credit for the footer (or omit it) - do not invent it."
+  ],
+  "developer_implementation_notes": [
+    "The three conversion pages are canonical; every 'Sell Your Scrap' / 'Buy Recycled Metals' / 'Start a Project' button site-wide deep-links here, pre-filtering material/product/service via query param.",
+    "One shared form engine with per-form field config, routing and conversion-event name; forms also embeddable as blocks on silo pages (materials, products, business pillars).",
+    "No contact detail renders unless its CMS record is marked verified; unverified = the field is hidden, never shown as a placeholder in production.",
+    "Interactive map is the same component as the Facilities map; show verified pins only.",
+    "Spam protection must not use modal/dialog-triggering challenges.",
+    "Autoresponder confirms receipt to the enquirer and sets expectations per the approved SLA.",
+    "Organization schema with per-department contactPoint only where numbers are verified; LocalBusiness only on genuine facility pages.",
+    "Track phone-click and WhatsApp-click as micro-conversions; each form submit is a distinct GA4 event.",
+    "Keyword H1 on every page; 'FROM SCRAP TO SKY' as eyebrow only.",
+    "Green mockup visual system."
+  ]
+}

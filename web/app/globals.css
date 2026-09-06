@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+/*
+  Al Thail Group — prototype design system.
+  Committed light industrial theme, derived from the approved green mockup
+  (Main Theme.png). Colours and fonts are PLACEHOLDERS pending brand assets.
+*/
+
+@theme {
+  /* Surfaces */
+  --color-bg: #fbfaf6;
+  --color-surface: #ffffff;
+  --color-surface-2: #f4f2ea;
+  --color-line: #e5e3d9;
+
+  /* Ink */
+  --color-ink: #1b1d1a;
+  --color-ink-soft: #565a52;
+  --color-ink-mute: #8a8d83;
+
+  /* Brand green */
+  --color-green: #2e6b34;
+  --color-green-700: #245829;
+  --color-green-900: #1e3320;
+  --color-green-bright: #57a63c;
+  --color-green-soft: #eef3e8;
+  --color-green-line: #cfe0c4;
+
+  /* Secondary accent (brand yellow/gold, used sparingly) */
+  --color-gold: #b5872b;
+  --color-gold-soft: #f3ead6;
+
+  /* Status */
+  --color-flag: #a15a2b;
+  --color-flag-soft: #f3e6da;
+
+  --radius-card: 14px;
+}
+
+@theme inline {
+  /* Raleway is the main theme font (client choice), used for display + body. */
+  --font-display: var(--font-raleway);
+  --font-sans: var(--font-raleway);
+}
+
+html {
+  background: var(--color-bg);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+::selection {
+  background: var(--color-green);
+  color: #fff;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-green);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Utility: monospaced tabular figures for data/metrics */
+.tnum {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+/* "DATA TO BE PROVIDED" placeholder chip used across the prototype */
+.data-pending {
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-flag);
+  background: var(--color-flag-soft);
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  display: inline-block;
+}

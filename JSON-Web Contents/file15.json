@@ -1,0 +1,144 @@
+{
+  "document_info": {
+    "title": "AL THAIL GROUP OF COMPANIES - CAREERS WEBSITE CONTENT",
+    "type": "Developer Copy-Paste Master Content (Structure & Slots)",
+    "period": "2026-2027",
+    "tagline": "FROM SCRAP TO SKY",
+    "status": "STRUCTURE DRAFT - ALL EMPLOYEE-VALUE-PROPOSITION CLAIMS, BENEFITS, OMANISATION / WORKFORCE FIGURES, TRAINING PROGRAMMES AND VACANCIES REQUIRE HR + MANAGEMENT VERIFICATION BEFORE PUBLICATION."
+  },
+  "confirmed_directions": {
+    "visual_direction": "Green mockup approved (Main Theme.png): light industrial style, green accent, real people/PPE photography (approved, safety-compliant shots only).",
+    "url_architecture": "SILOED. Hub at /careers/. Sub-pages: /careers/life-at-al-thail/, /careers/training-development/, /careers/vacancies/, and job detail at /careers/vacancies/[job-slug]/.",
+    "h1_policy": "KEYWORD H1 (e.g. 'Careers at Al Thail Group - Recycling & Industrial Jobs in Oman'). 'FROM SCRAP TO SKY' as eyebrow only.",
+    "content_status": "Structure, application form, JobPosting schema rules, CMS model and verification checklist only. EVP narrative, benefits, programmes and live vacancies to be supplied later."
+  },
+  "page_purpose_and_source_control": {
+    "purpose": "Present Al Thail as a credible industrial employer in Oman, communicate the employee proposition honestly, support Omanisation/local-workforce messaging, and provide a governed pathway to apply for real vacancies.",
+    "control_rule": "DO NOT PUBLISH BENEFIT CLAIMS, TRAINING PROGRAMMES, AWARDS OR WORKFORCE STATISTICS THAT HR HAS NOT CONFIRMED. Do not publish a vacancy that is not genuinely open. Do not use stock 'happy office' imagery in place of real, safety-compliant site photography.",
+    "data_privacy_note": "Application forms collect personal data and CVs - Legal/HR to approve the privacy notice, retention period, consent wording and storage location before launch."
+  },
+  "careers_hub": {
+    "suggested_url": "/careers/",
+    "eyebrow": "CAREERS",
+    "h1_keyword": "Careers at Al Thail Group - Recycling, Manufacturing & Industrial Jobs in Oman",
+    "seo_title": "Careers at Al Thail Group | Recycling & Industrial Jobs in Oman",
+    "meta_description": "Explore careers at Al Thail Group - industrial recycling, metal manufacturing, scrap operations and project roles across Oman and the UAE. View current vacancies.",
+    "primary_keyword": "Al Thail careers Oman",
+    "secondary_keywords": ["recycling jobs Oman", "industrial jobs Oman", "metal manufacturing jobs Oman", "jobs in Sohar", "engineering jobs Oman"],
+    "intro_slot": "SLOT: 2-3 sentences on why Al Thail is a place to build an industrial career - integrated capabilities, growth (Samail 2027), commitment to people and safety. No superlatives unless evidenced.",
+    "hub_components": [
+      "Hero (eyebrow, keyword H1, intro slot, CTA)",
+      "Why work with us: 3-6 proposition cards (slots)",
+      "Life at Al Thail teaser -> sub-page",
+      "Training & development teaser -> sub-page",
+      "Omanisation / local workforce statement slot (HR VERIFY)",
+      "Current vacancies preview (live list) -> /careers/vacancies/",
+      "Speculative application prompt (only if HR accepts these)",
+      "Related: About, Facilities, Sustainability (Social)",
+      "Final CTA band"
+    ],
+    "primary_cta": "VIEW CURRENT VACANCIES",
+    "secondary_cta": "CONTACT HR"
+  },
+  "sub_pages": [
+    {
+      "page": "Life at Al Thail",
+      "url": "/careers/life-at-al-thail/",
+      "h1_keyword": "Life at Al Thail Group",
+      "content_slots": ["Culture & values narrative (align with file3 core values)", "Safety-first environment statement (link to /quality/hse/)", "Team / functions overview (Operations, Production, Purchasing, Sales, Projects, HSE, Quality, HR, Finance, IT)", "Employee stories / quotes (only real, consented)", "Photography: approved site/people/PPE images only"]
+    },
+    {
+      "page": "Training & Development",
+      "url": "/careers/training-development/",
+      "h1_keyword": "Training & Development at Al Thail Group",
+      "content_slots": ["Onboarding & induction (HR VERIFY)", "Technical / trade skills development (VERIFY)", "HSE training (VERIFY)", "Career progression approach (VERIFY)", "Apprenticeship / graduate programmes (only if they exist)"]
+    },
+    {
+      "page": "Current Vacancies",
+      "url": "/careers/vacancies/",
+      "h1_keyword": "Current Vacancies at Al Thail Group in Oman & UAE",
+      "description": "Live list of open roles from the CMS. If there are no open roles, the page invites speculative applications (only if HR accepts them) - it does not show fake listings.",
+      "filters": ["Function", "Location (Oman yard / Sohar / Samail / UAE)", "Employment type", "Experience level"],
+      "job_detail_url": "/careers/vacancies/[job-slug]/"
+    }
+  ],
+  "job_posting_record": {
+    "note": "Renders JobPosting schema ONLY for genuine, currently-open roles with a valid closing date.",
+    "fields": [
+      "Job title",
+      "Slug",
+      "Function / department",
+      "Location (verified facility or office)",
+      "Employment type (full-time / contract / etc.)",
+      "Experience level",
+      "Role summary",
+      "Key responsibilities",
+      "Requirements / qualifications",
+      "Nice to have",
+      "What we offer (HR-approved wording only)",
+      "Posted date",
+      "Closing date",
+      "Reference / requisition number",
+      "Hiring contact / routing",
+      "Status (Open / Closed / Filled)",
+      "Approved by (HR)",
+      "SEO fields"
+    ],
+    "schema_rule": "JobPosting schema requires: title, description, datePosted, validThrough, hiringOrganization, jobLocation. Do not publish schema for a role missing validThrough or for a closed role. Auto-remove schema and de-list when status = Closed/Filled or closing date passes."
+  },
+  "application_form": {
+    "fields": [
+      {"field": "Full name", "required": true},
+      {"field": "Email", "required": true},
+      {"field": "Phone", "required": true},
+      {"field": "Location / nationality (if relevant to eligibility)", "required": false},
+      {"field": "Role applied for", "required": true, "note": "Pre-filled from job page; 'Speculative' option where allowed"},
+      {"field": "CV / resume upload", "required": true},
+      {"field": "Cover note", "required": false},
+      {"field": "Notice period / availability", "required": false},
+      {"field": "Consent to data processing", "required": true, "note": "Links to approved privacy notice"}
+    ],
+    "submit_cta": "SUBMIT APPLICATION",
+    "routing": "HR / recruitment inbox or ATS; capture role, source page and location.",
+    "conversion_event": "job_application_submit",
+    "privacy": "Approved privacy notice, retention period and storage location required before launch."
+  },
+  "cms_data_model": {
+    "job_posting": "See job_posting_record fields.",
+    "evp_card": ["Title", "Description", "Icon", "Evidence (internal note)", "HR approved (bool)"],
+    "employee_story": ["Name", "Role", "Quote / story", "Photo", "Consent obtained (bool)", "Publish (bool)"],
+    "training_programme": ["Name", "Description", "Audience", "Exists / active (bool)", "Owner"]
+  },
+  "seo_faqs": [
+    {"question": "Is Al Thail Group hiring?", "answer_slot": "SLOT: point to the live vacancies page; note speculative applications if accepted."},
+    {"question": "What kinds of jobs does Al Thail offer?", "answer_slot": "SLOT: operations, production, purchasing, sales, projects, HSE, quality, engineering, support functions across Oman and the UAE."},
+    {"question": "Where are Al Thail's jobs located?", "answer_slot": "SLOT: Oman yard network, Sohar industrial hub, Samail (from 2027) and UAE, subject to current openings."},
+    {"question": "How do I apply for a job at Al Thail?", "answer_slot": "SLOT: describe the online application and what happens next."}
+  ],
+  "final_cta": {
+    "heading": "BUILD AN INDUSTRIAL CAREER WHERE MATERIALS - AND PEOPLE - GET A SECOND LIFE.",
+    "ctas": ["VIEW CURRENT VACANCIES", "LIFE AT AL THAIL", "CONTACT HR"]
+  },
+  "management_verification_checklist": [
+    "HR to approve the employee value proposition and every 'why work with us' claim.",
+    "HR to confirm benefits wording that may be published.",
+    "HR to confirm training / development programmes that genuinely exist.",
+    "Confirm Omanisation / local-workforce statement and any figures.",
+    "Confirm which locations currently recruit.",
+    "Provide genuine current vacancies with closing dates and requisition numbers.",
+    "Decide whether speculative applications are accepted.",
+    "Legal/HR to approve the application privacy notice, consent wording, retention period and storage.",
+    "Approve people/PPE photography for safety compliance and consent.",
+    "Confirm recruitment routing (inbox or ATS)."
+  ],
+  "developer_implementation_notes": [
+    "Vacancies are CMS/ATS-driven; the vacancies page and hub preview render from the same source.",
+    "JobPosting schema only for open roles with a validThrough date; auto-de-list and strip schema when closed/filled or expired.",
+    "Never render placeholder job listings; empty state = speculative-application invite (if enabled) or 'no current openings'.",
+    "Application form: file upload with type/size limits, spam protection, and a linked approved privacy notice; submission is a tracked conversion event.",
+    "Use only approved, safety-compliant, consented photography - no generic stock office imagery.",
+    "Keyword H1 on every page; 'FROM SCRAP TO SKY' as eyebrow only.",
+    "Green mockup visual system.",
+    "Personal data handling must meet the approved retention and storage policy; do not email CVs to unsecured inboxes if policy forbids it."
+  ]
+}

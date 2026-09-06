@@ -1,0 +1,269 @@
+{
+  "document_info": {
+    "title": "AL THAIL GROUP OF COMPANIES - MATERIALS WE BUY WEBSITE CONTENT",
+    "type": "Developer Copy-Paste Master Content (Structure & Slots)",
+    "period": "2026-2027",
+    "tagline": "FROM SCRAP TO SKY",
+    "status": "STRUCTURE DRAFT - ALL GRADES, ACCEPTANCE CRITERIA, PRICING BASIS, PROCESSING METHODS, COLLECTION TERMS AND LOCATIONS REQUIRE PURCHASING + MANAGEMENT VERIFICATION BEFORE PUBLICATION."
+  },
+  "confirmed_directions": {
+    "visual_direction": "Green mockup approved (Main Theme.png): premium light industrial style, green primary accent, generous white space. Supersedes the 'dark industrial / yellow-gold' language in file4 and file7 for this section.",
+    "url_architecture": "SILOED. Hub at /materials-we-buy/. Category pages at /materials-we-buy/[category]/. Grade pages at /materials-we-buy/[category]/[grade]/. Flat geo/keyword landing pages from file1 (e.g. /aluminium-scrap-oman/) are consolidated INTO the silo category page as the canonical target; SEO agency to reconcile file1 URL map to this silo and 301-map any pre-existing flat URLs.",
+    "h1_policy": "KEYWORD H1. Every page H1 is descriptive and keyword-bearing. 'FROM SCRAP TO SKY' is used only as eyebrow / tagline, never as an <h1>.",
+    "content_status": "This document defines structure, SEO fields, CMS model and verification checklist only. Body copy, grades and acceptance criteria are to be supplied by management/purchasing and inserted into the marked slots later."
+  },
+  "page_purpose_and_source_control": {
+    "purpose": "Provide the structure and governed content slots for the 'Materials We Buy' section: a searchable, filterable catalogue that functions as the primary organic-search scrap acquisition engine and routes every enquiry to the Scrap Purchasing team.",
+    "positioning": "Al Thail is an approved industrial scrap buyer and processor, not a general dealer. The catalogue must make clear the distinction between (a) materials Al Thail purchases, (b) materials Al Thail processes, and (c) materials used as manufacturing feedstock. These overlap but are not identical.",
+    "control_rule": "NEVER PUBLISH A GRADE, ACCEPTANCE CRITERION, PRICE INDICATION OR COLLECTION TERM THAT PURCHASING HAS NOT APPROVED. Never assume a grade is purchased. Do not create thin pages solely to capture keyword variants (file1 developer_rule).",
+    "developer_rule_from_file1": "Only create a dedicated grade page when Al Thail actually purchases that grade and management approves the specification."
+  },
+  "materials_hub": {
+    "suggested_url": "/materials-we-buy/",
+    "eyebrow": "MATERIALS WE BUY",
+    "h1_keyword": "Scrap Metal Buyers in Oman - Ferrous & Non-Ferrous Materials We Purchase",
+    "seo_title": "Scrap Metal Buyers Oman | Ferrous & Non-Ferrous Materials We Buy | Al Thail",
+    "meta_description": "Al Thail purchases approved ferrous and non-ferrous industrial scrap across Oman - steel, aluminium, copper, brass, lead, batteries, cables and more. Request a scrap quotation.",
+    "primary_keyword": "scrap metal buyers Oman",
+    "secondary_keywords": [
+      "scrap metal Oman",
+      "sell scrap metal Oman",
+      "industrial scrap buyers Oman",
+      "ferrous scrap Oman",
+      "non ferrous scrap Oman",
+      "scrap metal company Oman"
+    ],
+    "hero_body_slot": "SLOT: 2-3 sentence introduction. Must state which source types Al Thail buys from (industrial, commercial, demolition, other approved), that purchasing is subject to material specification, quality, quantity, location and commercial terms, and that a quotation is issued after material review.",
+    "primary_cta": "SELL YOUR SCRAP",
+    "secondary_cta": "REQUEST SCRAP QUOTATION",
+    "hub_components": [
+      "Hero (eyebrow, keyword H1, intro slot, CTA)",
+      "Searchable / filterable material grid (filter by: category, form, source type, location served)",
+      "15 category cards (icon, category name, 1-line description slot, 'View materials' arrow)",
+      "How selling works: 4-step strip (Submit details -> Material review -> Quotation -> Collection & payment) - steps are structure; wording slot",
+      "Accepted vs not accepted note slot (PURCHASING VERIFICATION REQUIRED)",
+      "Locations served strip (links to verified facility pages only)",
+      "Related: Our Products, Scrap Trading & Processing pillar, Facilities",
+      "Final CTA band"
+    ]
+  },
+  "category_catalogue": {
+    "grid_note": "The 15 categories below are the confirmed homepage set (file5/file6). E-Waste/WEEE is held separately pending Legal/Compliance review and must NOT be published as a buying category until approved.",
+    "category_page_template": {
+      "suggested_url": "/materials-we-buy/[category]/",
+      "sections": [
+        {"section": "Hero", "content": "Eyebrow 'MATERIALS WE BUY', keyword H1, 1-2 sentence intro slot, CTA 'REQUEST SCRAP QUOTATION'"},
+        {"section": "What we buy", "content": "SLOT: description of the material category in Al Thail's own words. No competitor text."},
+        {"section": "Grades we purchase", "content": "SLOT: table of approved grades (see grade_page_template). Only published grades appear here. If grades not yet approved: show 'Grade to be confirmed on material review'."},
+        {"section": "Typical sources", "content": "SLOT: industries / applications this material typically comes from."},
+        {"section": "Acceptance criteria", "content": "SLOT (PURCHASING VERIFICATION REQUIRED): condition, contamination limits, preparation expected, minimum quantity if any."},
+        {"section": "How we process it", "content": "SLOT: link to real processing capability (sorting, shredding, shearing, briquetting, battery breaking) - only methods actually used."},
+        {"section": "Where we collect", "content": "SLOT: verified locations / regions served for this material. Link to facility pages."},
+        {"section": "Quotation process", "content": "Standard 4-step; wording slot. CTA to Sell Your Scrap form pre-filtered to this material."},
+        {"section": "Related products", "content": "Link to the matching product silo page where this scrap becomes feedstock (e.g. Aluminium Scrap -> Aluminium Ingots)."},
+        {"section": "Related projects", "content": "Link to project case studies that recovered this material, where published."},
+        {"section": "FAQ", "content": "2-4 material-specific Q&A slots."},
+        {"section": "CTA band", "content": "SELL YOUR SCRAP / CONTACT SCRAP PURCHASING"}
+      ]
+    },
+    "grade_page_template": {
+      "suggested_url": "/materials-we-buy/[category]/[grade]/",
+      "create_only_if": "Al Thail actively purchases this grade AND purchasing has approved the specification AND there is genuine search demand. Otherwise keep grade as a row on the category page, not a standalone URL.",
+      "fields": [
+        "Material", "Grade / grade name", "Description", "Typical sources", "Acceptance criteria",
+        "Preparation expected", "Processing route", "Locations purchased", "Collection terms",
+        "Quotation process", "Related product", "Related projects", "Last verified", "Approval owner"
+      ]
+    },
+    "categories": [
+      {
+        "category": "Ferrous Scrap",
+        "url": "/materials-we-buy/ferrous-scrap/",
+        "h1_keyword": "Ferrous Scrap Buyers in Oman - Steel & Iron Scrap We Purchase",
+        "primary_keyword": "ferrous scrap Oman",
+        "secondary_keywords": ["steel scrap Oman", "HMS scrap Oman", "heavy melting scrap Oman", "ferrous scrap buyers Oman", "iron scrap Oman"],
+        "candidate_grades_VERIFY": ["HMS 1", "HMS 2", "HMS 1&2 mix", "Shredded steel", "Plate & structural", "Turnings / borings", "Cast iron", "Rebar / construction steel"],
+        "notes": "Grade list is INDICATIVE ONLY - purchasing must confirm which are actually bought and the local naming used."
+      },
+      {
+        "category": "Non-Ferrous Scrap",
+        "url": "/materials-we-buy/non-ferrous-scrap/",
+        "h1_keyword": "Non-Ferrous Scrap Buyers in Oman",
+        "primary_keyword": "non ferrous scrap Oman",
+        "secondary_keywords": ["non-ferrous metal recycling Oman", "non ferrous scrap buyers Oman"],
+        "notes": "Acts as a parent overview linking to aluminium, copper, brass, lead, zinc, stainless, cables, motors."
+      },
+      {
+        "category": "Aluminium Scrap",
+        "url": "/materials-we-buy/aluminium-scrap/",
+        "h1_keyword": "Aluminium Scrap Buyers in Oman",
+        "primary_keyword": "aluminium scrap Oman",
+        "secondary_keywords": ["aluminium scrap buyers Oman", "aluminium recycling Oman", "aluminium scrap price Oman"],
+        "candidate_grades_VERIFY": ["Extrusion / 6063", "Sheet / UBC", "Cast / turnings", "TiC / wheels", "Mixed aluminium", "Aluminium radiators", "Taint tabor"],
+        "related_product": "/our-products/aluminium-ingots/"
+      },
+      {
+        "category": "Copper Scrap",
+        "url": "/materials-we-buy/copper-scrap/",
+        "h1_keyword": "Copper Scrap Buyers in Oman",
+        "primary_keyword": "copper scrap Oman",
+        "secondary_keywords": ["copper scrap buyers Oman", "copper recycling Oman", "copper recycling Sohar", "copper scrap price Oman"],
+        "candidate_grades_VERIFY": ["Bright / bare bright", "No.1 copper", "No.2 copper", "Copper tube", "Insulated copper wire", "Copper transformers", "Millberry"],
+        "related_product": "/our-products/copper-ingots/"
+      },
+      {
+        "category": "Brass Scrap",
+        "url": "/materials-we-buy/brass-scrap/",
+        "h1_keyword": "Brass Scrap Buyers in Oman",
+        "primary_keyword": "brass scrap Oman",
+        "secondary_keywords": ["brass scrap buyers Oman", "brass recycling Oman"],
+        "candidate_grades_VERIFY": ["Yellow brass", "Red brass", "Brass turnings", "Brass radiators", "Mixed brass", "Honey / hard brass"],
+        "related_product": "/our-products/brass-ingots/"
+      },
+      {
+        "category": "Lead Scrap",
+        "url": "/materials-we-buy/lead-scrap/",
+        "h1_keyword": "Lead Scrap Buyers in Oman",
+        "primary_keyword": "lead scrap Oman",
+        "secondary_keywords": ["lead recycling Oman", "lead recycling Sohar", "lead scrap buyers Oman"],
+        "candidate_grades_VERIFY": ["Soft lead", "Hard lead", "Lead sheet", "Lead cable sheathing", "Battery lead"],
+        "related_product": "/our-products/lead-ingots/",
+        "control_note": "Lead handling and battery lead are safety- and permit-sensitive. Do not publish handling instructions, capacity or regulatory statements until verified (see file2 section 8 / file4 section 10)."
+      },
+      {
+        "category": "Zinc Scrap",
+        "url": "/materials-we-buy/zinc-scrap/",
+        "h1_keyword": "Zinc Scrap Buyers in Oman",
+        "primary_keyword": "zinc scrap Oman",
+        "secondary_keywords": ["zinc recycling Oman", "zinc scrap buyers Oman", "die cast zinc Oman"]
+      },
+      {
+        "category": "Stainless Steel Scrap",
+        "url": "/materials-we-buy/stainless-steel-scrap/",
+        "h1_keyword": "Stainless Steel Scrap Buyers in Oman",
+        "primary_keyword": "stainless steel scrap Oman",
+        "secondary_keywords": ["stainless steel scrap buyers Oman", "304 stainless scrap Oman", "316 stainless scrap Oman"],
+        "candidate_grades_VERIFY": ["304 / 18-8", "316", "Stainless turnings", "Mixed stainless"]
+      },
+      {
+        "category": "Cables",
+        "url": "/materials-we-buy/cables/",
+        "h1_keyword": "Scrap Cable Buyers in Oman - Copper & Aluminium Cable",
+        "primary_keyword": "scrap cable Oman",
+        "secondary_keywords": ["copper cable recycling Oman", "cable scrap buyers Oman", "armoured cable scrap Oman"]
+      },
+      {
+        "category": "Motors",
+        "url": "/materials-we-buy/motors/",
+        "h1_keyword": "Electric Motor Scrap Buyers in Oman",
+        "primary_keyword": "electric motor scrap Oman",
+        "secondary_keywords": ["motor recycling Oman", "electric motor scrap buyers Oman", "alternator scrap Oman"]
+      },
+      {
+        "category": "Batteries",
+        "url": "/materials-we-buy/batteries/",
+        "h1_keyword": "Battery Buyers & Recyclers in Oman - Used Lead-Acid Batteries",
+        "primary_keyword": "battery recycling Oman",
+        "secondary_keywords": ["battery recycling Sohar", "used lead acid battery Oman", "ULAB Oman", "sell used batteries Oman"],
+        "related_facility": "/facilities/sohar/battery-recycling/",
+        "control_note": "Cross-links to the Sohar battery recycling module. No capacity, licence, hazardous-waste classification or environmental performance figure until documents verified."
+      },
+      {
+        "category": "Electrical Scrap",
+        "url": "/materials-we-buy/electrical-scrap/",
+        "h1_keyword": "Electrical Scrap Buyers in Oman",
+        "primary_keyword": "electrical scrap Oman",
+        "secondary_keywords": ["electrical scrap buyers Oman", "transformer scrap Oman", "switchgear scrap Oman"]
+      },
+      {
+        "category": "Industrial Scrap",
+        "url": "/materials-we-buy/industrial-scrap/",
+        "h1_keyword": "Industrial Scrap Buyers in Oman - Factory & Plant Scrap",
+        "primary_keyword": "industrial scrap Oman",
+        "secondary_keywords": ["factory scrap Oman", "manufacturing scrap Oman", "plant scrap buyers Oman"]
+      },
+      {
+        "category": "Demolition Scrap",
+        "url": "/materials-we-buy/demolition-scrap/",
+        "h1_keyword": "Demolition Scrap Buyers in Oman",
+        "primary_keyword": "demolition scrap Oman",
+        "secondary_keywords": ["construction scrap Oman", "structural steel scrap Oman", "site clearance scrap Oman"],
+        "related_pillar": "/our-business/industrial-dismantling/"
+      },
+      {
+        "category": "Other Approved Materials",
+        "url": "/materials-we-buy/other-materials/",
+        "h1_keyword": "Other Industrial Materials We Buy in Oman",
+        "primary_keyword": "industrial materials recycling Oman",
+        "secondary_keywords": ["scrap metal Oman", "resource recovery Oman"],
+        "notes": "Catch-all. List only categories legally and operationally approved. Do NOT list E-Waste/WEEE here until Legal/Compliance sign-off."
+      }
+    ],
+    "held_pending_review": [
+      {
+        "category": "E-Waste / WEEE",
+        "status": "LEGAL/COMPLIANCE REVIEW - NOT FOR PUBLICATION",
+        "reason": "Appears in file4 and file8 catalogues but not in the file5/file6 homepage buying list. Regulatory-sensitive. Confirm licence, permitted streams and downstream handling before creating any page."
+      }
+    ]
+  },
+  "sell_your_scrap_form": {
+    "note": "Shared with file8 pillar_03 and file16 Contact. One canonical form component, pre-filterable by material.",
+    "fields": [
+      {"field": "Company", "required": true},
+      {"field": "Contact person", "required": true},
+      {"field": "Phone", "required": true},
+      {"field": "Email", "required": true},
+      {"field": "Location", "required": true, "note": "Pickup / material location"},
+      {"field": "Material", "required": true, "note": "Select from approved category list"},
+      {"field": "Grade", "required": false, "note": "Approved grade OR 'Grade to be confirmed'"},
+      {"field": "Quantity", "required": true, "note": "Numeric + unit (kg / tonne / load)"},
+      {"field": "Photos", "required": false, "note": "Allow multiple uploads"},
+      {"field": "Pickup required", "required": true, "note": "Yes / No"},
+      {"field": "Additional information", "required": false, "note": "Free text"}
+    ],
+    "submit_cta": "REQUEST SCRAP QUOTATION",
+    "routing": "Scrap Purchasing team; capture source page, material and location for CRM.",
+    "conversion_event": "scrap_enquiry_submit"
+  },
+  "cms_data_model": {
+    "material_category": ["Name", "Slug", "Icon", "Short description", "Long description", "Status (Draft/Verified/Published)", "Owner", "Last updated", "Locations served (relation)", "Related product (relation)", "SEO fields"],
+    "material_grade": ["Parent category (relation)", "Grade name", "Description", "Typical sources", "Acceptance criteria", "Preparation expected", "Processing route", "Locations purchased (relation)", "Publish as standalone page (Yes/No)", "Status", "Approval owner", "Last verified", "SEO fields"],
+    "controlled_vocabularies": ["Material categories (single source of truth, shared with Facilities, Products, Projects)", "Processing methods", "Locations", "Source types"]
+  },
+  "seo_faqs": [
+    {"question": "Does Al Thail buy scrap metal in Oman?", "answer_slot": "SLOT: confirm Al Thail purchases approved ferrous and non-ferrous industrial scrap, subject to material review and commercial terms; list the main categories."},
+    {"question": "How do I sell scrap metal to Al Thail?", "answer_slot": "SLOT: describe the Sell Your Scrap enquiry -> material review -> quotation -> collection & payment process."},
+    {"question": "What types of scrap does Al Thail purchase?", "answer_slot": "SLOT: list confirmed categories only."},
+    {"question": "Does Al Thail collect scrap from site?", "answer_slot": "SLOT (VERIFY): state collection coverage and any minimum quantity."},
+    {"question": "Which locations does Al Thail buy scrap from?", "answer_slot": "SLOT (VERIFY): list verified regions / facilities."}
+  ],
+  "final_cta": {
+    "heading": "YOUR SCRAP HAS VALUE. LET'S TURN IT INTO SOMETHING MORE.",
+    "ctas": ["SELL YOUR SCRAP", "REQUEST SCRAP QUOTATION", "VIEW OUR PRODUCTS", "CONTACT SCRAP PURCHASING"]
+  },
+  "management_verification_checklist": [
+    "Confirm the exact list of scrap categories Al Thail currently purchases.",
+    "Confirm accepted grades and local grade naming for each category.",
+    "Confirm acceptance criteria: condition, contamination limits, preparation.",
+    "Confirm minimum quantities, if any.",
+    "Confirm which locations/regions buy which materials.",
+    "Confirm collection service coverage and terms.",
+    "Confirm processing method actually applied to each material.",
+    "Confirm payment terms language approved for publication.",
+    "Legal/Compliance decision on E-Waste/WEEE before any page is built.",
+    "Confirm Scrap Purchasing enquiry routing and response-time commitment.",
+    "Assign an owner and review date to every category and grade record."
+  ],
+  "developer_implementation_notes": [
+    "Build category and grade content as CMS entries, not hard-coded.",
+    "One canonical 'Sell Your Scrap' form component, pre-filterable by material via query param; every submission is a tracked conversion event.",
+    "Material category vocabulary is the single source of truth - reuse it in Facilities, Products and Projects filters.",
+    "Category pages are the canonical SEO target for '[material] scrap Oman' queries; do not also publish a competing flat URL for the same intent.",
+    "Use Service or Product schema only where content qualifies and matches visible text; never invent review/rating data.",
+    "Keyword H1 on every page; 'FROM SCRAP TO SKY' as eyebrow only.",
+    "Green mockup visual system (Main Theme.png): light background, green primary accent, icon grid for categories.",
+    "Do not publish price figures or indices unless management explicitly approves a pricing-basis statement.",
+    "Mobile: category grid collapses to a single-column list with search on top."
+  ]
+}

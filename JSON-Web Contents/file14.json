@@ -1,0 +1,150 @@
+{
+  "document_info": {
+    "title": "AL THAIL GROUP OF COMPANIES - INSIGHTS & KNOWLEDGE CENTRE WEBSITE CONTENT",
+    "type": "Developer Copy-Paste Master Content (Structure & Slots)",
+    "period": "2026-2027",
+    "tagline": "FROM SCRAP TO SKY",
+    "status": "STRUCTURE DRAFT - ALL ARTICLES, NEWS ITEMS, AUTHOR ATTRIBUTIONS, MARKET FIGURES AND TECHNICAL EXPLANATIONS REQUIRE CONTENT + TECHNICAL/SME + MANAGEMENT REVIEW BEFORE PUBLICATION. NO AI-GENERATED FILLER WITHOUT ADDED VALUE."
+  },
+  "confirmed_directions": {
+    "visual_direction": "Green mockup approved (Main Theme.png): light editorial style, green accent, strong article typography, real photography.",
+    "url_architecture": "SILOED. Hub at /insights/. Streams: /insights/news/ and /insights/knowledge-centre/. Articles at /insights/knowledge-centre/[slug]/ and /insights/news/[slug]/. Category archives at /insights/category/[category]/. file4/file7 also list 'Projects' as an Insights child - keep Projects as its OWN top-level section (file9); Insights only cross-links to it.",
+    "h1_policy": "KEYWORD H1 - article H1 = the article's target query in natural language (e.g. 'How Aluminium Recycling Works'). Hub H1 is keyword-bearing. 'FROM SCRAP TO SKY' as eyebrow only.",
+    "content_status": "Structure, taxonomy, article template, seed topic list with target keywords and internal-link targets, CMS model and editorial governance. Article bodies to be written later."
+  },
+  "page_purpose_and_source_control": {
+    "purpose": "Build topical authority for search and AI answer engines through original, useful educational content, and give the company a governed home for news and announcements. Every knowledge article links to a relevant commercial/service page; every news item is dated and verified.",
+    "control_rule": "Original, useful content specific to Al Thail and its context. No copied competitor text, no invented technical specifications, no unsupported market figures, no AI-generated filler. Market data must be attributed to a named public source.",
+    "seo_basis": "file1 insights_and_knowledge_centre_keywords + file4 section 20 + file7 section 25."
+  },
+  "insights_hub": {
+    "suggested_url": "/insights/",
+    "eyebrow": "INSIGHTS",
+    "h1_keyword": "Insights & Knowledge Centre - Metal Recycling, Circular Economy & Industry in Oman",
+    "seo_title": "Insights & Knowledge Centre | Metal Recycling & Circular Economy | Al Thail",
+    "meta_description": "Guides and updates on metal recycling, scrap processing, industrial dismantling, the circular economy and Oman's resource-recovery industry, from Al Thail Group.",
+    "primary_keyword": "metal recycling insights Oman",
+    "secondary_keywords": ["what is metal recycling", "circular economy Oman", "how scrap metal is recycled", "aluminium recycling process", "lead recycling process"],
+    "hub_components": [
+      "Hero (eyebrow, keyword H1, 1-line intro slot)",
+      "Featured / latest article",
+      "Two streams: Knowledge Centre (evergreen guides) and News (dated updates)",
+      "Category filter (16 categories)",
+      "Search",
+      "Newsletter / follow prompt (optional; only if a real channel exists)",
+      "Cross-links to Projects, Sustainability, Materials, Products",
+      "Final CTA band"
+    ],
+    "primary_cta": "EXPLORE THE KNOWLEDGE CENTRE",
+    "secondary_cta": "CONTACT AL THAIL"
+  },
+  "streams": {
+    "knowledge_centre": {
+      "url": "/insights/knowledge-centre/",
+      "h1_keyword": "Knowledge Centre - How Metal Recycling & Resource Recovery Work",
+      "purpose": "Evergreen educational articles that answer defined search questions and support GEO/AI retrieval. Each links to at least one commercial page.",
+      "intent": "Informational / topical authority"
+    },
+    "news": {
+      "url": "/insights/news/",
+      "h1_keyword": "Al Thail Group News & Updates",
+      "purpose": "Dated company updates, project announcements (where permitted), facility milestones, participation in events. Every item carries a publish date.",
+      "intent": "Freshness / entity signals",
+      "control": "No placeholder / Lorem ipsum news items in production. No duplicate items under multiple URLs. Announce Samail only with the 'expected 2027 / upcoming' framing."
+    }
+  },
+  "category_taxonomy": [
+    "Recycling", "Metal Markets", "Aluminium", "Copper", "Brass", "Lead", "Steel",
+    "Battery Recycling", "Circular Economy", "ESG", "Oman Industry", "GCC Recycling",
+    "Industrial Dismantling", "Decommissioning", "Resource Recovery", "Manufacturing"
+  ],
+  "article_template": {
+    "suggested_url": "/insights/knowledge-centre/[slug]/",
+    "fields": [
+      "Title (= keyword H1)",
+      "Slug",
+      "Category (from taxonomy)",
+      "Summary / answer-first paragraph (2-3 sentences that directly answer the title question)",
+      "Body (H2/H3 structured, original)",
+      "Key takeaways (bullet list)",
+      "Diagrams / images (original where possible; descriptive alt text)",
+      "Internal links (>= 1 to a commercial/service/material/product/facility page)",
+      "Related articles",
+      "Author / reviewed-by (SME name/role - only if approved)",
+      "Published date",
+      "Last updated / reviewed date",
+      "Sources (named, for any figure or external claim)",
+      "Schema: Article",
+      "Status (Draft / SME review / Management review / Published)",
+      "SEO fields (title, meta, canonical, OG)"
+    ],
+    "answer_first_rule": "The first paragraph must answer the title question in plain language, before any background - for featured-snippet and AI-answer eligibility.",
+    "cta_rule": "Every knowledge article ends with a contextual CTA to the most relevant commercial page (Sell Your Scrap / Buy Recycled Metals / Start a Project / View Materials / View Products)."
+  },
+  "seed_topics": [
+    {"title": "What Is Metal Recycling?", "slug": "what-is-metal-recycling", "category": "Recycling", "target_keyword": "what is metal recycling", "internal_link_targets": ["/our-business/metal-recycling-manufacturing/", "/materials-we-buy/"], "cta": "VIEW MATERIALS WE BUY"},
+    {"title": "What Is the Circular Economy?", "slug": "what-is-circular-economy", "category": "Circular Economy", "target_keyword": "what is circular economy", "internal_link_targets": ["/sustainability/", "/sustainability/oman-vision-2040/"], "cta": "VIEW OUR SUSTAINABILITY APPROACH"},
+    {"title": "How Aluminium Recycling Works", "slug": "how-aluminium-recycling-works", "category": "Aluminium", "target_keyword": "aluminium recycling process", "internal_link_targets": ["/materials-we-buy/aluminium-scrap/", "/our-products/aluminium-ingots/"], "cta": "SELL YOUR ALUMINIUM SCRAP"},
+    {"title": "How Copper Scrap Is Recycled", "slug": "how-copper-scrap-is-recycled", "category": "Copper", "target_keyword": "copper recycling process", "internal_link_targets": ["/materials-we-buy/copper-scrap/", "/our-products/copper-ingots/"], "cta": "SELL YOUR COPPER SCRAP"},
+    {"title": "The Lead Recycling Process Explained", "slug": "lead-recycling-process", "category": "Lead", "target_keyword": "lead recycling process", "internal_link_targets": ["/materials-we-buy/lead-scrap/", "/our-products/lead/"], "cta": "VIEW OUR LEAD PRODUCTS"},
+    {"title": "The Battery Recycling Process", "slug": "battery-recycling-process", "category": "Battery Recycling", "target_keyword": "battery recycling process", "internal_link_targets": ["/facilities/sohar/battery-recycling/", "/materials-we-buy/batteries/"], "cta": "RECYCLE YOUR BATTERIES WITH AL THAIL"},
+    {"title": "Types of Aluminium Scrap", "slug": "types-of-aluminium-scrap", "category": "Aluminium", "target_keyword": "types of aluminium scrap", "internal_link_targets": ["/materials-we-buy/aluminium-scrap/"], "cta": "SELL YOUR SCRAP"},
+    {"title": "Types of Copper Scrap", "slug": "types-of-copper-scrap", "category": "Copper", "target_keyword": "types of copper scrap", "internal_link_targets": ["/materials-we-buy/copper-scrap/"], "cta": "SELL YOUR SCRAP"},
+    {"title": "Types of Ferrous Scrap", "slug": "types-of-ferrous-scrap", "category": "Steel", "target_keyword": "types of ferrous scrap", "internal_link_targets": ["/materials-we-buy/ferrous-scrap/"], "cta": "SELL YOUR SCRAP"},
+    {"title": "What Is HMS Scrap?", "slug": "what-is-hms-scrap", "category": "Steel", "target_keyword": "what is HMS scrap", "internal_link_targets": ["/materials-we-buy/ferrous-scrap/"], "cta": "SELL YOUR FERROUS SCRAP"},
+    {"title": "What Is Non-Ferrous Scrap?", "slug": "what-is-non-ferrous-scrap", "category": "Recycling", "target_keyword": "what is non-ferrous scrap", "internal_link_targets": ["/materials-we-buy/non-ferrous-scrap/"], "cta": "SELL YOUR SCRAP"},
+    {"title": "How Industrial Dismantling Works", "slug": "how-industrial-dismantling-works", "category": "Industrial Dismantling", "target_keyword": "industrial dismantling process", "internal_link_targets": ["/our-business/industrial-dismantling/", "/projects/"], "cta": "START AN INDUSTRIAL PROJECT"},
+    {"title": "How Plant Decommissioning Works", "slug": "how-plant-decommissioning-works", "category": "Decommissioning", "target_keyword": "plant decommissioning process", "internal_link_targets": ["/our-business/industrial-dismantling/"], "cta": "START AN INDUSTRIAL PROJECT"},
+    {"title": "What Happens to Scrap Metal After You Sell It?", "slug": "what-happens-to-scrap-metal", "category": "Resource Recovery", "target_keyword": "what happens to scrap metal", "internal_link_targets": ["/our-business/scrap-trading-processing/", "/our-products/"], "cta": "SELL YOUR SCRAP"},
+    {"title": "How Recycled Aluminium Is Manufactured", "slug": "how-recycled-aluminium-is-manufactured", "category": "Manufacturing", "target_keyword": "recycled aluminium manufacturing", "internal_link_targets": ["/our-products/aluminium/"], "cta": "BUY RECYCLED ALUMINIUM"},
+    {"title": "Remelted vs Refined Lead: What's the Difference?", "slug": "remelted-vs-refined-lead", "category": "Lead", "target_keyword": "remelted vs refined lead", "internal_link_targets": ["/our-products/remelted-lead-ingots/", "/our-products/refined-lead-ingots/"], "cta": "VIEW OUR LEAD PRODUCTS"},
+    {"title": "How Metal Alloys Are Produced", "slug": "how-metal-alloys-are-produced", "category": "Manufacturing", "target_keyword": "how metal alloys are made", "internal_link_targets": ["/our-products/aluminium-alloy-ingots/", "/our-products/lead-alloy-ingots/"], "cta": "REQUEST A METAL QUOTATION"},
+    {"title": "How to Sell Industrial Scrap in Oman", "slug": "how-to-sell-industrial-scrap-oman", "category": "Oman Industry", "target_keyword": "how to sell industrial scrap Oman", "internal_link_targets": ["/materials-we-buy/", "/contact/sell-your-scrap/"], "cta": "SELL YOUR SCRAP"},
+    {"title": "How Scrap Metal Is Processed", "slug": "how-scrap-metal-is-processed", "category": "Resource Recovery", "target_keyword": "how scrap metal is processed", "internal_link_targets": ["/our-business/scrap-trading-processing/"], "cta": "SELL YOUR SCRAP"},
+    {"title": "Why Recycling Matters to Oman's Economy", "slug": "why-recycling-matters-oman-economy", "category": "Oman Industry", "target_keyword": "recycling Oman economy", "internal_link_targets": ["/sustainability/oman-vision-2040/", "/sustainability/local-value/"], "cta": "VIEW OUR SUSTAINABILITY APPROACH"}
+  ],
+  "cms_data_model": {
+    "article": "See article_template fields.",
+    "news_item": ["Title", "Slug", "Date", "Category", "Summary", "Body", "Images", "Related pages", "Approved by", "Status", "SEO fields"],
+    "category": ["Name", "Slug", "Description", "SEO fields"],
+    "author": ["Name", "Role", "Bio", "Photo", "Approved for attribution (bool)"]
+  },
+  "editorial_governance": [
+    "No article publishes without SME/technical review for factual accuracy and management review for positioning.",
+    "Any market figure or external statistic must cite a named, linkable public source.",
+    "No AI-generated draft is published without a human SME edit that adds original value and Al Thail-specific context.",
+    "No Lorem ipsum or placeholder items in production (the old site's failure - do not repeat).",
+    "One canonical URL per article; no duplicate posts.",
+    "Show published and last-reviewed dates on every article.",
+    "Evergreen articles are re-reviewed on a scheduled cadence; the CMS flags stale content.",
+    "Every knowledge article must link to at least one commercial page and end with a contextual CTA."
+  ],
+  "seo_faqs": [
+    {"question": "Does Al Thail publish recycling guides?", "answer_slot": "SLOT: yes - the Knowledge Centre covers how recycling, resource recovery and dismantling work."},
+    {"question": "Where can I read Al Thail Group news?", "answer_slot": "SLOT: point to /insights/news/."}
+  ],
+  "final_cta": {
+    "heading": "UNDERSTAND THE PROCESS. THEN PUT IT TO WORK.",
+    "ctas": ["SELL YOUR SCRAP", "BUY RECYCLED METALS", "START AN INDUSTRIAL PROJECT", "CONTACT AL THAIL"]
+  },
+  "management_verification_checklist": [
+    "Approve the editorial governance workflow and named reviewers (technical SME, management).",
+    "Decide whether articles carry author attribution and approve any named authors.",
+    "Confirm there is a real news/announcement channel before building newsletter/follow prompts.",
+    "Approve the seed topic list and priority order.",
+    "Confirm any company milestones/news that may be published, with dates.",
+    "Confirm Samail news framing ('expected 2027 / upcoming' only).",
+    "Legal review of any market-data or third-party references."
+  ],
+  "developer_implementation_notes": [
+    "Two streams (Knowledge Centre, News) share one 'article' base model with a type flag; category archives are generated views.",
+    "Article schema on every article; NewsArticle only on genuine dated news. Do not promise an FAQ rich result (file1 note - Google removed FAQ rich-result docs in 2026); use FAQ structured content only where useful and eligible.",
+    "Answer-first paragraph is a required field and renders as the meta description fallback.",
+    "Every knowledge article requires >= 1 internal link to a commercial page (validation rule) and a closing CTA block.",
+    "Keep Projects as its own top-level section; Insights cross-links to it, does not host it.",
+    "Published + last-reviewed dates visible on every article; CMS staleness flag on evergreen content.",
+    "No publish path that allows placeholder/Lorem text to reach production.",
+    "Keyword H1 = article title in natural language; 'FROM SCRAP TO SKY' as eyebrow only.",
+    "Green mockup visual system: editorial typography, generous measure, real diagrams/photography."
+  ]
+}

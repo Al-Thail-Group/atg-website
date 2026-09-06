@@ -1,0 +1,514 @@
+{
+  "document_info": {
+    "title": "AL THAIL GROUP OF COMPANIES - OUR BUSINESS WEBSITE CONTENT",
+    "type": "Developer Copy-Paste Master Content",
+    "period": "2026-2027",
+    "tagline": "FROM SCRAP TO SKY",
+    "status": "DRAFT - MANAGEMENT, PRODUCTION, HSE, QUALITY, LEGAL AND TECHNICAL VERIFICATION REQUIRED BEFORE PUBLICATION"
+  },
+  "page_purpose_and_source_control": {
+    "purpose": "Provides copy-ready website content for the main 'Our Business' section and core business pillar pages for handover to developer, UX/UI designer, SEO team, and content team.",
+    "three_dominant_pillars": [
+      "Industrial Dismantling, Demolition & Decommissioning",
+      "Non-Ferrous Metal Recycling & Manufacturing",
+      "Ferrous & Non-Ferrous Scrap Trading, Processing & Resource Recovery"
+    ],
+    "required_content_per_pillar": [
+      "Overview",
+      "Capabilities",
+      "Industries Served",
+      "Process",
+      "Projects",
+      "CTA"
+    ],
+    "company_positioning": "Oman-based industrial recycling/resource-recovery group with Oman & UAE operations and GCC ambitions.",
+    "control_rule": "ONLY VERIFIED CAPABILITIES, SERVICES, PROJECTS, CLIENTS, CAPACITIES, TECHNICAL DATA, LICENCES AND CERTIFICATIONS MAY BE PUBLISHED. MARK UNVERIFIED ITEMS: 'MANAGEMENT VERIFICATION REQUIRED.'"
+  },
+  "our_business_hero": {
+    "eyebrow": "OUR BUSINESS",
+    "h1": "AN INTEGRATED INDUSTRIAL RESOURCE RECOVERY ECOSYSTEM",
+    "subheading": "From industrial dismantling and scrap trading to resource recovery, recycling and secondary metal manufacturing, Al Thail connects multiple stages of the industrial material lifecycle.",
+    "body": "Our business model is built around recovering value from materials, processing them responsibly and, where applicable, transforming secondary raw materials into industrial products. This integrated approach connects scrap with processing, recovery with manufacturing and industrial dismantling with resource recovery.",
+    "ctas": [
+      "SELL YOUR SCRAP",
+      "BUY RECYCLED METALS",
+      "START AN INDUSTRIAL PROJECT"
+    ],
+    "value_chain": [
+      "SCRAP",
+      "RECOVERY",
+      "PROCESSING",
+      "RECYCLING",
+      "REFINING",
+      "MANUFACTURING",
+      "QUALITY INDUSTRIAL SUPPLY",
+      "CIRCULAR ECONOMY"
+    ]
+  },
+  "core_business_pillars": [
+    {
+      "id": "01",
+      "name": "Industrial Dismantling, Demolition & Decommissioning",
+      "core_website_message": "Plan, execute, recover and report industrial asset dismantling responsibly, subject to verified project capabilities.",
+      "primary_cta": "START A PROJECT"
+    },
+    {
+      "id": "02",
+      "name": "Non-Ferrous Metal Recycling & Manufacturing",
+      "core_website_message": "Convert recyclable feedstock into controlled secondary metal products, including lead, aluminium, copper and brass products, subject to approved specifications.",
+      "primary_cta": "BUY RECYCLED METALS"
+    },
+    {
+      "id": "03",
+      "name": "Ferrous & Non-Ferrous Scrap Trading, Processing & Resource Recovery",
+      "core_website_message": "Procure, inspect, grade, process and recover value from approved industrial scrap materials.",
+      "primary_cta": "SELL YOUR SCRAP"
+    }
+  ],
+  "pillar_01_industrial_dismantling": {
+    "url": "/our-business/industrial-dismantling/",
+    "h1": "INDUSTRIAL DISMANTLING, DEMOLITION & DECOMMISSIONING",
+    "description": "We approach industrial dismantling as more than the removal of structures and equipment. Our model connects project execution with material segregation, recovery and downstream resource utilisation, subject to the scope and requirements of each project. From initial site assessment and planning through dismantling, segregation, recovery and final reporting, our objective is to execute projects in a controlled and responsible manner while identifying recoverable industrial materials.",
+    "services": [
+      "Industrial Plant Dismantling",
+      "Factory Dismantling",
+      "Industrial Demolition",
+      "Plant Decommissioning",
+      "Structural Dismantling",
+      "Equipment Dismantling",
+      "Tank Dismantling",
+      "Pipeline Dismantling",
+      "Commercial Demolition",
+      "Site Clearance",
+      "Asset Recovery",
+      "Scrap Recovery",
+      "Material Segregation",
+      "Transportation",
+      "Post-Dismantling Recovery"
+    ],
+    "project_delivery_process": [
+      "PROJECT SURVEY",
+      "ENGINEERING / PLANNING",
+      "RISK ASSESSMENT",
+      "METHOD STATEMENT",
+      "SITE PREPARATION",
+      "DISMANTLING",
+      "SEGREGATION RESOURCE RECOVERY SCRAP PROCESSING",
+      "FINAL REPORTING"
+    ],
+    "potential_industries": [
+      "Oil & Gas",
+      "Petrochemical",
+      "Power",
+      "Manufacturing",
+      "Infrastructure",
+      "Construction",
+      "Marine",
+      "Commercial",
+      "Government/Institutional"
+    ],
+    "cta": "START AN INDUSTRIAL PROJECT",
+    "dismantling_page_sections": {
+      "why_al_thail": "Explain the connection between dismantling execution and resource recovery. Avoid unsupported superlatives.",
+      "capabilities": "Display only verified services from the approved service list.",
+      "project_methodology": "Survey → Planning → Risk Assessment → Method Statement → Execution → Segregation → Recovery → Reporting.",
+      "hse": "Use only approved company HSE policies, procedures and statistics.",
+      "recovered_materials": "Show material categories only when supported by project records.",
+      "case_studies": "Link to approved project case studies with before/during/after evidence where available.",
+      "cta": "START AN INDUSTRIAL PROJECT"
+    }
+  },
+  "pillar_02_metal_recycling_and_manufacturing": {
+    "url": "/our-business/metal-recycling-manufacturing/",
+    "h1": "NON-FERROUS METAL RECYCLING & MANUFACTURING",
+    "description": "We connect the recovery of non-ferrous materials with secondary metal manufacturing. Through sorting, processing, melting, refining, alloying, casting and quality control, recyclable feedstock can be transformed into industrial metal products according to approved product specifications. Our current management-provided product direction includes lead, aluminium, copper and brass products, with customised alloy capability subject to technical and production approval.",
+    "metals_and_product_families": [
+      {
+        "metal": "LEAD",
+        "products": [
+          "Remelted Lead Ingots",
+          "Refined Lead Ingots",
+          "Lead Alloy Ingots",
+          "Custom Lead Alloys"
+        ],
+        "status_control": "Technical specifications, standards and capacities require Production/QC verification."
+      },
+      {
+        "metal": "ALUMINIUM",
+        "products": [
+          "Aluminium Ingots",
+          "Aluminium Alloy Ingots",
+          "Custom Alloys"
+        ],
+        "examples": ["6063", "AK5M2", "ADC12", "3105", "AC4B"],
+        "status_control": "Management-provided examples: 6063, AK5M2, ADC12, 3105, AC4B. Verify grade naming/specifications before publication."
+      },
+      {
+        "metal": "COPPER",
+        "products": [
+          "Copper Ingots",
+          "Approved recycled copper products"
+        ],
+        "status_control": "Manufacturing route and product specifications require technical verification."
+      },
+      {
+        "metal": "BRASS",
+        "products": [
+          "Brass Ingots",
+          "Approved brass products"
+        ],
+        "status_control": "Alloy specifications and applications require technical verification."
+      },
+      {
+        "metal": "STEEL",
+        "products": [
+          "Future Steel Products"
+        ],
+        "status_control": "Samail development; present as upcoming until officially operational."
+      }
+    ],
+    "manufacturing_processes": {
+      "lead": [
+        "FEEDSTOCK",
+        "PROCESSING",
+        "SMELTING",
+        "REFINING ALLOYING",
+        "CASTING",
+        "QUALITY TESTING",
+        "FINISHED INGOTS"
+      ],
+      "aluminium": [
+        "ALUMINIUM SCRAP",
+        "SORTING PROCESSING",
+        "MELTING",
+        "ALLOYING",
+        "CASTING",
+        "TESTING",
+        "FINISHED INGOTS"
+      ],
+      "copper_brass": [
+        "SCRAP FEEDSTOCK",
+        "SORTING",
+        "PROCESSING / RECOVERY",
+        "MELTING / ALLOYING",
+        "CASTING",
+        "QUALITY CONTROL"
+      ]
+    },
+    "key_message": "Recycling and manufacturing are presented as connected stages of one industrial resource-recovery ecosystem. The developer must not imply that every scrap grade is suitable for every product or alloy.",
+    "ctas": [
+      "VIEW OUR PRODUCTS",
+      "REQUEST A METAL QUOTATION"
+    ],
+    "content_modules": {
+      "feedstock": "Explain approved recycled feedstock categories without publishing unsupported acceptance criteria.",
+      "processing": "Show actual plant/process stages using verified terminology and photographs.",
+      "alloying": "Explain controlled alloying at a high level; chemical compositions only after QC approval.",
+      "casting": "Show ingot casting and finished-product presentation using actual facility images.",
+      "quality": "Incoming inspection, sampling, chemical analysis, production controls, batch traceability and final inspection where actually performed.",
+      "applications": "List end-use sectors/applications only where technically and commercially approved.",
+      "rfq": "Product, grade, quantity, specification, delivery location, packaging and technical requirements."
+    }
+  },
+  "pillar_03_scrap_trading_processing_resource_recovery": {
+    "url": "/our-business/scrap-trading-processing/",
+    "h1": "SCRAP TRADING, PROCESSING & RESOURCE RECOVERY",
+    "description": "We source and process approved ferrous and non-ferrous scrap materials through our operating network. Our approach combines procurement, inspection, material segregation, processing and resource recovery to prepare materials for responsible downstream use. The website should make a clear distinction between materials Al Thail purchases, materials it processes and materials it uses as manufacturing feedstock. These categories may overlap, but they must not be treated as automatically identical.",
+    "core_material_categories": [
+      "Ferrous Scrap",
+      "Non-Ferrous Scrap",
+      "Aluminium Scrap",
+      "Copper Scrap",
+      "Brass Scrap",
+      "Lead Scrap",
+      "Zinc Scrap",
+      "Stainless Steel",
+      "Cables",
+      "Motors",
+      "Batteries",
+      "Electrical Materials",
+      "Industrial Scrap",
+      "Demolition Scrap",
+      "E-Waste/WEEE",
+      "Other Approved Materials"
+    ],
+    "material_handling_and_processing_journey": [
+      "SOURCE COLLECTION",
+      "INSPECTION",
+      "SORTING PROCESSING",
+      "RESOURCE RECOVERY",
+      "STORAGE/DISPATCH"
+    ],
+    "processing_capabilities": [
+      "In-house material processing",
+      "Shredding",
+      "Briquetting",
+      "Shearing",
+      "Battery breaking/separation"
+    ],
+    "cta": "SELL YOUR SCRAP",
+    "scrap_buying_form_fields": [
+      {
+        "field": "Material",
+        "requirement": "Select approved material category."
+      },
+      {
+        "field": "Grade",
+        "requirement": "Select approved grade or 'Grade to be confirmed.'"
+      },
+      {
+        "field": "Quantity",
+        "requirement": "Numeric quantity + unit."
+      },
+      {
+        "field": "Location",
+        "requirement": "Pickup/delivery location."
+      },
+      {
+        "field": "Photos",
+        "requirement": "Allow multiple material photographs."
+      },
+      {
+        "field": "Pickup",
+        "requirement": "Yes/No."
+      },
+      {
+        "field": "Additional information",
+        "requirement": "Free-text field."
+      },
+      {
+        "field": "CTA",
+        "requirement": "REQUEST SCRAP QUOTATION"
+      }
+    ]
+  },
+  "integrated_business_model": {
+    "concept": "From Scrap to Sky",
+    "flow": [
+      "INDUSTRIAL ASSET / MATERIAL SOURCE",
+      "DISMANTLING OR SCRAP PROCUREMEMT",
+      "COLLECTION & INSPECTION",
+      "SORTING & PROCESSING",
+      "RESOURCE RECOVERY",
+      "RECYCLING / REFINING",
+      "SECONDARY METAL MANUFACTURING",
+      "QUALITY CONTROL",
+      "INDUSTRIAL SUPPLY NEXT PRODUCTIVE USE"
+    ]
+  },
+  "facilities_and_operating_capability": {
+    "key_hub": "Sohar",
+    "oman_locations": [
+      "Misfah",
+      "Jifnain",
+      "Nizwa",
+      "Salalah",
+      "Sohar",
+      "OHI Yard",
+      "Ghala",
+      "Gadafan Yard",
+      "Duqm"
+    ],
+    "website_treatment": [
+      {
+        "facility_location": "Sohar / Oman Yard Network",
+        "treatment": "Premium industrial hub page. Show verified battery recycling, lead manufacturing, aluminium/copper/brass recycling/manufacturing and processing capabilities only where confirmed. Interactive map with facility type, services, materials, equipment, photos and contact information."
+      },
+      {
+        "facility_location": "UAE",
+        "treatment": "Show current verified companies, yards, facilities, locations and trading/processing activities."
+      },
+      {
+        "facility_location": "Samail 2027",
+        "treatment": "Upcoming steel recycling/manufacturing development; clearly label as future / under development / expected 2027 until operational."
+      }
+    ]
+  },
+  "industries_served": [
+    "Oil & Gas",
+    "Petrochemical",
+    "Power & Utilities",
+    "Manufacturing",
+    "Construction",
+    "Infrastructure",
+    "Marine",
+    "Commercial & Industrial",
+    "Government / Institutional",
+    "Automotive",
+    "Electrical / Industrial Equipment"
+  ],
+  "quality_hse_and_operations": [
+    "Incoming material inspection and segregation",
+    "Production/process controls where applicable",
+    "Sampling and chemical analysis where performed",
+    "Batch identification and traceability where implemented",
+    "Final inspection and documentation",
+    "Risk assessment and method statements for applicable projects",
+    "Permit-to-work controls where applicable",
+    "PPE, training and emergency response",
+    "Environmental controls and responsible material management"
+  ],
+  "seo_architecture": [
+    {
+      "page": "Our Business",
+      "primary_keyword": "industrial recycling Oman",
+      "secondary_keywords": [
+        "metal recycling Oman",
+        "resource recovery Oman",
+        "scrap processing Oman"
+      ],
+      "search_intent": "Commercial/corporate"
+    },
+    {
+      "page": "Industrial Dismantling",
+      "primary_keyword": "industrial dismantling Oman",
+      "secondary_keywords": [
+        "industrial demolition Oman",
+        "plant dismantling Oman",
+        "decommissioning Oman"
+      ],
+      "search_intent": "Service"
+    },
+    {
+      "page": "Metal Recycling & Manufacturing",
+      "primary_keyword": "metal recycling Oman",
+      "secondary_keywords": [
+        "non-ferrous recycling Oman",
+        "aluminium recycling Oman",
+        "copper recycling Oman",
+        "lead recycling Oman"
+      ],
+      "search_intent": "Commercial"
+    },
+    {
+      "page": "Scrap Trading & Processing",
+      "primary_keyword": "scrap metal Oman",
+      "secondary_keywords": [
+        "scrap buyers Oman",
+        "scrap trading Oman",
+        "industrial scrap Oman"
+      ],
+      "search_intent": "Transactional"
+    },
+    {
+      "page": "Dismantling Projects",
+      "primary_keyword": "industrial dismantling projects Oman",
+      "secondary_keywords": [
+        "decommissioning projects Oman",
+        "industrial demolition projects"
+      ],
+      "search_intent": "Proof/commercial"
+    },
+    {
+      "page": "Metal Manufacturing",
+      "primary_keyword": "aluminium ingots Oman",
+      "secondary_keywords": [
+        "lead ingots Oman",
+        "copper ingots Oman",
+        "brass ingots Oman",
+        "alloy ingots Oman"
+      ],
+      "search_intent": "Product/commercial"
+    }
+  ],
+  "developer_page_specifications": [
+    {
+      "page": "Our Business",
+      "required_components": "Hero; 3 pillars; integrated ecosystem; facilities; industries; quality/HSE; featured projects; final CTA",
+      "cta": "SELL YOUR SCRAP / BUY METALS / START PROJECT",
+      "schema_tracking": "Organization + Breadcrumb; CTA click"
+    },
+    {
+      "page": "Industrial Dismantling",
+      "required_components": "Hero; services; methodology; sectors; HSE; projects; enquiry form",
+      "cta": "START AN INDUSTRIAL PROJECT",
+      "schema_tracking": "Service + Breadcrumb; form submit"
+    },
+    {
+      "page": "Metal Recycling & Manufacturing",
+      "required_components": "Hero; metals; processes; products; quality; facility link; RFQ",
+      "cta": "BUY RECYCLED METALS",
+      "schema_tracking": "Service/Product as appropriate; RFQ submit"
+    },
+    {
+      "page": "Scrap Trading & Processing",
+      "required_components": "Hero; materials; processing; sourcing; locations; buying workflow",
+      "cta": "SELL YOUR SCRAP",
+      "schema_tracking": "Service + Breadcrumb; scrap enquiry"
+    },
+    {
+      "page": "Business Overview",
+      "required_components": "Three-pillar cards with concise copy and links to detail pages",
+      "cta": "EXPLORE OUR BUSINESS",
+      "schema_tracking": "Internal-link analytics"
+    }
+  ],
+  "seo_faqs": [
+    {
+      "question": "What does Al Thail Group do?",
+      "answer": "Al Thail Group's core business positioning connects industrial dismantling, demolition and decommissioning; non-ferrous metal recycling and manufacturing; and ferrous and non-ferrous scrap trading, processing and resource recovery."
+    },
+    {
+      "question": "Does Al Thail buy scrap metal?",
+      "answer": "The Group's website should present approved ferrous and non-ferrous scrap purchasing categories and grades, subject to management-approved acceptance criteria and commercial terms."
+    },
+    {
+      "question": "What metals does Al Thail recycle and manufacture?",
+      "answer": "The current business brief identifies lead, aluminium, copper and brass as key non-ferrous recycling/manufacturing areas, with future steel development at Samail. Product grades and technical specifications require verification."
+    },
+    {
+      "question": "Does Al Thail provide industrial dismantling services?",
+      "answer": "Industrial dismantling, demolition and decommissioning is one of the three core business pillars. Specific services and sector experience should be supported by approved project records."
+    },
+    {
+      "question": "Where does Al Thail operate?",
+      "answer": "Al Thail has an Oman-based operating network and UAE presence. Facility pages should show the services and capabilities actually available at each location."
+    },
+    {
+      "question": "What is Al Thail's business philosophy?",
+      "answer": "The Group's 'From Scrap to Sky' concept connects scrap, resource recovery, processing, recycling, refining, manufacturing, quality and industrial supply into a circular-economy ecosystem."
+    }
+  ],
+  "management_verification_checklist": [
+    "Confirm exact list of services offered under Industrial Dismantling, Demolition & Decommissioning.",
+    "Confirm sectors in which Al Thail has documented project experience.",
+    "Confirm exact processing equipment by facility: shredders, shears, briquetting and other systems.",
+    "Confirm all scrap materials purchased and exact accepted grades.",
+    "Confirm battery categories and approved handling/processing claims.",
+    "Confirm active metal manufacturing products and grades.",
+    "Confirm aluminium grade list: 6063, AK5M2, ADC12, 3105, AC4B and any additional alloys.",
+    "Confirm lead, copper and brass product grades and specifications.",
+    "Confirm product applications and customer industries.",
+    "Confirm facility-by-facility capabilities and operating status.",
+    "Confirm UAE entities, locations and activities.",
+    "Confirm Samail 2027 project status, technology, products, capacity and official wording.",
+    "Confirm current certifications, permits and licences before publication.",
+    "Provide approved project case studies, photographs and publication permissions.",
+    "Provide official enquiry routing: Scrap Purchasing, Metal Sales, Projects and Management."
+  ],
+  "final_cta": {
+    "heading": "ONE INDUSTRIAL ECOSYSTEM. MULTIPLE PATHS TO VALUE.",
+    "options": [
+      {
+        "action": "Sell Scrap",
+        "description": "Have industrial scrap or recyclable material? Request a quotation."
+      },
+      {
+        "action": "Buy Recycled Metals",
+        "description": "Looking for secondary lead, aluminium, copper, brass or approved future steel products? Send an RFQ."
+      },
+      {
+        "action": "Start a Project",
+        "description": "Planning an industrial dismantling, demolition or decommissioning project? Submit the project details."
+      }
+    ],
+    "navigation_links": [
+      "MATERIALS WE BUY",
+      "OUR PRODUCTS",
+      "FACILITIES",
+      "PROJECTS",
+      "SUSTAINABILITY & ESG",
+      "CONTACT"
+    ]
+  }
+}

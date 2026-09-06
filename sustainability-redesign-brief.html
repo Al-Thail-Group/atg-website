@@ -1,0 +1,491 @@
+<title>Al Thail Sustainability Brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#eeede3;
+    --surface:#e4e2d4;
+    --surface-2:#dad7c6;
+    --ink:#211e1a;
+    --ink-soft:#5c5b52;
+    --border:#cdc9b8;
+    --accent:#3e6f62;
+    --accent-ink:#1f3c34;
+    --accent-soft:#dbe6de;
+    --rust:#a5502a;
+    --rust-soft:#ecdbc9;
+    --brass:#8c6b23;
+    --shadow: 0 1px 2px rgba(33,30,26,0.06), 0 8px 24px -12px rgba(33,30,26,0.18);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#16170f;
+      --surface:#1f2018;
+      --surface-2:#282a1f;
+      --ink:#ece7d9;
+      --ink-soft:#b3ae9d;
+      --border:#3a3b2d;
+      --accent:#74b69f;
+      --accent-ink:#c9e9dc;
+      --accent-soft:#233129;
+      --rust:#dd9163;
+      --rust-soft:#3a2a1e;
+      --brass:#d3b158;
+      --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 28px -12px rgba(0,0,0,0.55);
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#16170f;
+    --surface:#1f2018;
+    --surface-2:#282a1f;
+    --ink:#ece7d9;
+    --ink-soft:#b3ae9d;
+    --border:#3a3b2d;
+    --accent:#74b69f;
+    --accent-ink:#c9e9dc;
+    --accent-soft:#233129;
+    --rust:#dd9163;
+    --rust-soft:#3a2a1e;
+    --brass:#d3b158;
+    --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 28px -12px rgba(0,0,0,0.55);
+  }
+
+  *{ box-sizing:border-box; }
+  html{ background:var(--bg); }
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Source Serif 4", Georgia, "Times New Roman", serif;
+    font-optical-sizing:auto;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{ background:var(--accent); color:var(--bg); }
+  a{ color:var(--accent-ink); }
+  a:focus-visible, button:focus-visible{ outline:2px solid var(--accent); outline-offset:3px; }
+
+  .page{ max-width:920px; margin:0 auto; padding:0 28px 96px; }
+
+  h1,h2,h3{ font-family:"Big Shoulders Display", "Arial Narrow", sans-serif; text-wrap:balance; margin:0; }
+  .mono{ font-family:"IBM Plex Mono","SFMono-Regular",Consolas,monospace; }
+
+  /* ---------- Cover ---------- */
+  .cover{
+    padding:72px 0 44px;
+    border-bottom:1px solid var(--border);
+  }
+  .eyebrow{
+    font-family:"IBM Plex Mono", monospace;
+    font-size:12.5px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--rust);
+    font-weight:600;
+    margin-bottom:18px;
+  }
+  .cover h1{
+    font-size:clamp(48px, 9vw, 92px);
+    font-weight:800;
+    letter-spacing:-0.01em;
+    line-height:0.92;
+    color:var(--ink);
+  }
+  .cover .dek{
+    margin:22px 0 0;
+    max-width:58ch;
+    font-size:20px;
+    color:var(--ink-soft);
+    font-style:italic;
+  }
+  .meta{
+    display:flex;
+    flex-wrap:wrap;
+    gap:32px;
+    margin:40px 0 0;
+    padding:24px 0 0;
+    border-top:1px solid var(--border);
+  }
+  .meta > div{ display:flex; flex-direction:column; gap:4px; }
+  .meta dt{
+    font-family:"IBM Plex Mono", monospace;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+  }
+  .meta dd{ margin:0; font-size:15px; }
+
+  /* ---------- Stat strip ---------- */
+  .stat-strip{
+    display:grid;
+    grid-template-columns:repeat(3,auto) 1fr;
+    gap:28px;
+    align-items:center;
+    padding:30px 0;
+    border-bottom:1px solid var(--border);
+  }
+  .stat{ display:flex; flex-direction:column; gap:2px; }
+  .stat .num{
+    font-family:"IBM Plex Mono", monospace;
+    font-variant-numeric:tabular-nums;
+    font-size:30px;
+    font-weight:600;
+    color:var(--ink);
+  }
+  .stat .label{ font-size:12.5px; color:var(--ink-soft); font-family:"Source Serif 4",serif; }
+  .stat-note{
+    font-size:14px;
+    color:var(--ink-soft);
+    border-left:2px solid var(--rust);
+    padding-left:16px;
+    font-style:italic;
+  }
+  @media (max-width:720px){
+    .stat-strip{ grid-template-columns:1fr 1fr; }
+    .stat-note{ grid-column:1 / -1; border-left:none; border-top:2px solid var(--rust); padding-left:0; padding-top:12px; }
+  }
+
+  /* ---------- Sections ---------- */
+  .block{
+    display:grid;
+    grid-template-columns:64px 1fr;
+    gap:28px;
+    padding:56px 0;
+    border-bottom:1px solid var(--border);
+  }
+  .block:last-of-type{ border-bottom:none; }
+  .marker{
+    font-family:"IBM Plex Mono", monospace;
+    font-size:13px;
+    color:var(--ink-soft);
+    padding-top:8px;
+  }
+  .block h2{
+    font-size:clamp(28px,4vw,38px);
+    font-weight:700;
+    margin-bottom:22px;
+    max-width:20ch;
+  }
+  .block > div.content{ min-width:0; }
+  @media (max-width:640px){
+    .block{ grid-template-columns:1fr; gap:10px; }
+  }
+
+  .lede{ font-size:19px; max-width:62ch; }
+  p{ max-width:66ch; }
+  h3.sub{
+    font-family:"Source Serif 4", serif;
+    font-weight:700;
+    font-size:17px;
+    margin:32px 0 10px;
+    color:var(--ink);
+  }
+  h3.sub:first-child{ margin-top:0; }
+
+  blockquote{
+    margin:18px 0;
+    padding:4px 0 4px 20px;
+    border-left:3px solid var(--accent);
+    font-style:italic;
+    color:var(--ink);
+    max-width:60ch;
+  }
+  blockquote cite{
+    display:block;
+    margin-top:6px;
+    font-style:normal;
+    font-family:"IBM Plex Mono", monospace;
+    font-size:11.5px;
+    letter-spacing:0.04em;
+    color:var(--ink-soft);
+  }
+
+  ul.plain, ol.plain{ padding-left:0; list-style:none; margin:14px 0; }
+  ul.plain li, ol.plain li{
+    position:relative;
+    padding-left:22px;
+    margin-bottom:10px;
+    max-width:62ch;
+  }
+  ul.plain li::before{
+    content:"—";
+    position:absolute; left:0; color:var(--rust);
+  }
+
+  .flags{ display:flex; flex-direction:column; gap:10px; margin:16px 0; }
+  .flag{
+    display:flex; gap:12px; align-items:baseline;
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:6px;
+    padding:12px 16px;
+  }
+  .flag .tag{
+    font-family:"IBM Plex Mono", monospace;
+    font-size:10.5px;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    color:var(--rust);
+    background:var(--rust-soft);
+    padding:3px 8px;
+    border-radius:3px;
+    white-space:nowrap;
+  }
+  .flag p{ margin:0; font-size:14.5px; }
+
+  /* ---------- Table ---------- */
+  .table-wrap{ overflow-x:auto; margin:18px 0; border:1px solid var(--border); border-radius:8px; }
+  table{ border-collapse:collapse; width:100%; min-width:640px; font-size:14.5px; }
+  thead th{
+    text-align:left;
+    font-family:"IBM Plex Mono", monospace;
+    font-size:11px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+    background:var(--surface-2);
+    padding:12px 16px;
+    border-bottom:1px solid var(--border);
+  }
+  tbody td{
+    padding:14px 16px;
+    border-bottom:1px solid var(--border);
+    vertical-align:top;
+  }
+  tbody tr:last-child td{ border-bottom:none; }
+  tbody tr:nth-child(odd){ background:var(--surface); }
+  td.now{ color:var(--ink-soft); }
+  td.buried{ color:var(--ink); }
+
+  /* ---------- Palette swatches ---------- */
+  .swatches{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(130px,1fr));
+    gap:12px;
+    margin:20px 0 8px;
+  }
+  .swatch{ border-radius:8px; overflow:hidden; border:1px solid var(--border); box-shadow:var(--shadow); }
+  .swatch .chip{ height:64px; }
+  .swatch .info{ background:var(--surface); padding:9px 11px; }
+  .swatch .name{ font-size:12.5px; font-weight:600; font-family:"Source Serif 4",serif; }
+  .swatch .hex{ font-family:"IBM Plex Mono",monospace; font-size:10.5px; color:var(--ink-soft); }
+
+  /* ---------- Type sample ---------- */
+  .type-sample{
+    display:grid; gap:18px;
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:8px;
+    padding:22px 24px;
+    margin:20px 0;
+  }
+  .type-row .role{
+    font-family:"IBM Plex Mono",monospace; font-size:10.5px; letter-spacing:0.08em;
+    text-transform:uppercase; color:var(--ink-soft); margin-bottom:4px;
+  }
+  .type-row .sample-display{ font-family:"Big Shoulders Display",sans-serif; font-weight:800; font-size:30px; line-height:1; }
+  .type-row .sample-body{ font-family:"Source Serif 4",serif; font-size:17px; }
+  .type-row .sample-mono{ font-family:"IBM Plex Mono",monospace; font-size:15px; font-variant-numeric:tabular-nums; }
+
+  /* ---------- IA regroup ---------- */
+  .lens-grid{ display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:18px 0; }
+  .lens{ border:1px solid var(--border); border-radius:8px; padding:18px 20px; background:var(--surface); }
+  .lens.recover{ border-top:3px solid var(--accent); }
+  .lens.build{ border-top:3px solid var(--brass); }
+  .lens h4{
+    font-family:"IBM Plex Mono",monospace; font-size:12px; letter-spacing:0.06em;
+    text-transform:uppercase; margin:0 0 10px; color:var(--ink);
+  }
+  .lens ul{ margin:0; padding-left:18px; font-size:14px; }
+  .lens li{ margin-bottom:6px; }
+  @media (max-width:640px){ .lens-grid{ grid-template-columns:1fr; } }
+
+  /* ---------- Before/after ---------- */
+  .rewrite{ display:grid; gap:14px; margin:20px 0; }
+  .rewrite .card{ border-radius:8px; padding:18px 20px; border:1px solid var(--border); }
+  .rewrite .before{ background:var(--surface); }
+  .rewrite .after{ background:var(--accent-soft); border-color:var(--accent); }
+  .rewrite .label{
+    font-family:"IBM Plex Mono",monospace; font-size:10.5px; letter-spacing:0.08em;
+    text-transform:uppercase; color:var(--ink-soft); margin-bottom:8px; display:block;
+  }
+  .rewrite .headline{ font-family:"Big Shoulders Display",sans-serif; font-weight:700; font-size:22px; line-height:1.15; margin-bottom:6px; }
+  .rewrite .sub{ font-size:14px; color:var(--ink-soft); }
+
+  /* ---------- Roadmap ---------- */
+  .roadmap{ display:flex; flex-direction:column; gap:0; margin-top:8px; }
+  .step{ display:grid; grid-template-columns:40px 1fr; gap:16px; padding:18px 0; border-top:1px solid var(--border); }
+  .step:first-child{ border-top:none; }
+  .step .n{ font-family:"IBM Plex Mono",monospace; font-size:20px; font-weight:600; color:var(--accent-ink); }
+  .step h4{ font-family:"Source Serif 4",serif; font-weight:700; font-size:16px; margin:0 0 4px; }
+  .step p{ margin:0; font-size:14.5px; color:var(--ink-soft); }
+
+  footer{
+    padding:40px 0 0;
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;
+    font-size:12.5px; color:var(--ink-soft); font-family:"IBM Plex Mono",monospace;
+  }
+
+  @media (prefers-reduced-motion:no-preference){
+    .block, .cover{ animation:none; }
+  }
+</style>
+
+<div class="page">
+
+  <header class="cover">
+    <div class="eyebrow">Website Audit · Sustainability Repositioning</div>
+    <h1>Al Thail Group</h1>
+    <p class="dek">The business is already circular. The website is the last part of the company that hasn't caught up.</p>
+    <dl class="meta">
+      <div><dt>Subject</dt><dd>althailoman.com</dd></div>
+      <div><dt>Prepared</dt><dd>6 September 2026</dd></div>
+      <div><dt>Scope</dt><dd>Content audit · sustainability gap analysis · visual &amp; IA direction</dd></div>
+      <div><dt>Method</dt><dd>Direct review of live site &amp; subpages</dd></div>
+    </dl>
+  </header>
+
+  <section class="stat-strip" aria-label="What the homepage leads with today">
+    <div class="stat"><span class="num mono">27+</span><span class="label">Years in operation</span></div>
+    <div class="stat"><span class="num mono">1,500+</span><span class="label">Completed projects</span></div>
+    <div class="stat"><span class="num mono">1,000+</span><span class="label">Team members</span></div>
+    <div class="stat-note">These are the three numbers on the homepage today. None of them is a sustainability number — no tonnage, no diversion rate, no facility capacity. The company has all three; the site just isn't telling anyone.</div>
+  </section>
+
+  <main>
+
+    <section class="block" id="summary">
+      <div class="marker">01</div>
+      <div class="content">
+        <h2>The short version</h2>
+        <p class="lede">Al Thail already runs the business a sustainability-led brand would want to run. It operates a used lead-acid battery recycling plant that came online in 2023, has a steel melt shop and rolling mill scheduled to complete at Samail Industrial Estate, runs plastic and rubber recycling lines, and has a written vision that commits the company to being an <em>“environmental-centric enterprise.”</em></p>
+        <p>None of that reaches a first-time visitor. What they meet instead is a dark industrial template, a three-number stat banner about company size rather than impact, six generic “why choose us” bullets, and — in two places — placeholder Lorem&nbsp;ipsum copy still live in production. The redesign brief below isn't about inventing a sustainability story. It's about stopping the site from hiding the one that already exists.</p>
+      </div>
+    </section>
+
+    <section class="block" id="audit">
+      <div class="marker">02</div>
+      <div class="content">
+        <h2>What the site actually contains</h2>
+
+        <h3 class="sub">Structure today</h3>
+        <p>Home · About Us (Overview, Vision &amp; Mission, Our Companies, Clientele, Recognitions) · Business Verticals (9, listed flat) · Our Commitment (HSE, Quality Policy, Code of Ethics, Messages) · Media Room · Our Team · Career · Contact. The homepage runs a stat banner, an about blurb, six “why choose us” tiles, three founder testimonials, two client quotes, and a news grid.</p>
+
+        <h3 class="sub">The sustainability substance — three clicks deep</h3>
+        <p>It's genuinely there, just never surfaced. From <span class="mono">/vision-and-mission</span>:</p>
+        <blockquote>“To be an environmental-centric enterprise for ensuring quality of life for the society by providing sustainable environment-friendly processes for waste management and recycling.”<cite>Vision statement</cite></blockquote>
+        <p>From the HSE policy at <span class="mono">/hse</span>, which a homepage visitor has no reason to ever open:</p>
+        <blockquote>“Prevent wasteful use of natural resources and minimize any hazardous impact… eliminate or minimize workplace hazards as far as reasonably practicable.”<cite>HSE Policy</cite></blockquote>
+        <p>And from the Overview page: a Used Lead Acid Batteries (ULAB) recycling facility producing export-grade lead ingots, launched in early 2023; a steel melt shop and rolling mill at Samail Industrial Estate slated for completion by end of 2024; and active plastic recycling operations. Five of the nine business verticals — scrap processing, steel recycling, non-ferrous recycling, plastic/rubber recycling, and (implicitly) ULAB — are direct material-recovery businesses. The homepage treats all nine as equal-weight tiles in a grid.</p>
+
+        <h3 class="sub">Credibility gaps found live</h3>
+        <div class="flags">
+          <div class="flag"><span class="tag">Placeholder copy</span><p>A homepage testimonial attributed to “Daniel Smith, MD” is unreplaced Lorem ipsum.</p></div>
+          <div class="flag"><span class="tag">Placeholder copy</span><p>A news-grid article title and body are unreplaced Lorem ipsum, dated April 2024.</p></div>
+          <div class="flag"><span class="tag">Duplicate content</span><p>“Reinventing ‘Reuse’ and ‘Recycling’” is listed twice in the news section under two different URLs.</p></div>
+          <div class="flag"><span class="tag">No certification shown</span><p>The HSE policy cites MECA and OSHA compliance; no ISO 14001 or equivalent environmental-management certification is displayed anywhere on the site.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="gap">
+      <div class="marker">03</div>
+      <div class="content">
+        <h2>Where the story gets lost</h2>
+        <p>Laid side by side, the pattern is consistent: everything the redesign needs already exists on the site — just never on the page a visitor actually lands on.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>What the homepage shows</th><th>What's actually on the site, buried</th></tr></thead>
+            <tbody>
+              <tr><td class="now">“Grown from strength to strength” — generic founding narrative</td><td class="buried">A written vision statement committing to “environmental-centric” operations and circular-economy waste management</td></tr>
+              <tr><td class="now">27+ years / 1,500+ projects / 1,000+ members</td><td class="buried">A 2023 ULAB recycling plant, a 2024 steel melt shop &amp; rolling mill, active plastic recycling lines — none quantified anywhere</td></tr>
+              <tr><td class="now">Nine business-vertical tiles, equal visual weight, roughly alphabetical</td><td class="buried">Five of nine verticals are material-recovery businesses; the site doesn't distinguish recycling from general contracting</td></tr>
+              <tr><td class="now">No mention of HSE or environmental policy</td><td class="buried">A written HSE policy with explicit waste-minimization and resource-conservation commitments, filed under Our Commitment</td></tr>
+              <tr><td class="now">Two client testimonials</td><td class="buried">One is real; one is unreplaced placeholder text, still live</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="direction">
+      <div class="marker">04</div>
+      <div class="content">
+        <h2>Redesign direction</h2>
+
+        <h3 class="sub">Visual identity</h3>
+        <p>The current site uses a generic dark-industrial template — black backgrounds, white text, stock photography, decorative star and dot icons. It reads like a template, not like a metal-recycling company. The palette below is drawn from the material itself rather than from generic “eco green”: patina is literally what recovered copper turns; rust is literally what recovered steel looks like before it goes back into the melt shop.</p>
+        <div class="swatches">
+          <div class="swatch"><div class="chip" style="background:#3e6f62"></div><div class="info"><div class="name">Patina</div><div class="hex">#3E6F62</div></div></div>
+          <div class="swatch"><div class="chip" style="background:#a5502a"></div><div class="info"><div class="name">Furnace Rust</div><div class="hex">#A5502A</div></div></div>
+          <div class="swatch"><div class="chip" style="background:#8c6b23"></div><div class="info"><div class="name">Brass</div><div class="hex">#8C6B23</div></div></div>
+          <div class="swatch"><div class="chip" style="background:#eeede3;border-bottom:1px solid #cdc9b8"></div><div class="info"><div class="name">Quarry Sand</div><div class="hex">#EEEDE3</div></div></div>
+          <div class="swatch"><div class="chip" style="background:#211e1a"></div><div class="info"><div class="name">Ledger Ink</div><div class="hex">#211E1A</div></div></div>
+        </div>
+
+        <h3 class="sub">Typography</h3>
+        <p>A structural display face for headings, a serif body face for the credibility an annual report needs, and a monospace face reserved <em>only</em> for numbers — so every tonnage, percentage, and year reads visibly as data.</p>
+        <div class="type-sample">
+          <div class="type-row"><div class="role">Headings — Big Shoulders Display</div><div class="sample-display">DISMANTLE. RECOVER. REBUILD.</div></div>
+          <div class="type-row"><div class="role">Body — Source Serif 4</div><div class="sample-body">Since 1998, Al Thail has treated scrap not as waste but as unfinished material — recovered, processed, and returned to use.</div></div>
+          <div class="type-row"><div class="role">Data — IBM Plex Mono</div><div class="sample-mono">27 yrs&nbsp;&nbsp;·&nbsp;&nbsp;1,500 projects&nbsp;&nbsp;·&nbsp;&nbsp;9 verticals&nbsp;&nbsp;·&nbsp;&nbsp;2023 ULAB launch</div></div>
+        </div>
+
+        <h3 class="sub">Regroup the nine verticals into two lenses</h3>
+        <p>A flat nine-tile grid hides the fact that most of the business is recovery. Splitting it in two makes the circular-economy core legible before the general-contracting side.</p>
+        <div class="lens-grid">
+          <div class="lens recover">
+            <h4>Recovery &amp; Recycling</h4>
+            <ul>
+              <li>Scrap processing &amp; trading</li>
+              <li>Steel recycling &amp; manufacturing</li>
+              <li>Non-ferrous metal recycling</li>
+              <li>Plastic &amp; rubber recycling</li>
+              <li>ULAB (battery) recycling</li>
+            </ul>
+          </div>
+          <div class="lens build">
+            <h4>Build &amp; Deploy</h4>
+            <ul>
+              <li>Construction &amp; contracting</li>
+              <li>Building materials</li>
+              <li>Caravans &amp; porta cabins</li>
+              <li>Transport &amp; equipment rental</li>
+              <li>Dismantling &amp; decommissioning</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 class="sub">Rewrite the hero around proof, not adjectives</h3>
+        <div class="rewrite">
+          <div class="card before"><span class="label">On the site today</span><div class="headline">Grown from strength to strength since 1998.</div><div class="sub">Well-known &amp; respected enterprise specializing in ferrous/non-ferrous metal scrap trading…</div></div>
+          <div class="card after"><span class="label">Proposed</span><div class="headline">Since 1998, Oman's scrap hasn't gone to a landfill. It's gone through us.</div><div class="sub">A used-battery recycling plant since 2023. A steel melt shop coming online at Samail. Nine verticals, five of them recovery.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="roadmap">
+      <div class="marker">05</div>
+      <div class="content">
+        <h2>Build order</h2>
+        <p>Sequenced so credibility is fixed before visual investment, and substance is surfaced before it's restyled.</p>
+        <div class="roadmap">
+          <div class="step"><div class="n">1</div><div><h4>Fix what's live and false</h4><p>Replace the placeholder testimonial and blog post, and remove the duplicate news link. Zero design cost, immediate credibility repair — do this regardless of redesign timeline.</p></div></div>
+          <div class="step"><div class="n">2</div><div><h4>Rebuild the homepage hero and stat banner</h4><p>Lead with the vision-statement language verbatim and with real impact figures — tonnage processed, diversion rate, ULAB capacity — in place of headcount and years alone.</p></div></div>
+          <div class="step"><div class="n">3</div><div><h4>Regroup the business verticals</h4><p>Split into Recovery &amp; Recycling and Build &amp; Deploy. Give the ULAB plant and the steel melt shop their own page with real facility photography, not stock imagery.</p></div></div>
+          <div class="step"><div class="n">4</div><div><h4>Promote HSE to a top-level “Impact” section</h4><p>The environmental commitments are currently a sub-item under Our Commitment. They're strong enough to justify their own primary nav entry.</p></div></div>
+          <div class="step"><div class="n">5</div><div><h4>Pursue and display real certification</h4><p>If ISO 14001 (or equivalent) is attainable, pursuing it gives the new visual identity something verifiable to stand on rather than just design language.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <span>Al Thail Group — website audit</span>
+    <span>Prepared 6 Sept 2026</span>
+  </footer>
+
+</div>

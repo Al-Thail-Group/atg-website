@@ -1,0 +1,519 @@
+{
+  "document_info": {
+    "title": "AL THAIL GROUP OF COMPANIES - PROJECTS WEBSITE CONTENT",
+    "subtitle": "Industrial Project Portfolio & Case Study Framework",
+    "period": "2026-2027",
+    "tagline": "FROM SCRAP TO SKY",
+    "status": "PROJECT WEBSITE CONTENT DRAFT ALL PROJECT FACTS, CLIENT INFORMATION, QUANTITIES, HSE/ENVIRONMENTAL CLAIMS, IMAGES AND TESTIMONIALS REQUIRE VERIFICATION AND APPROVAL BEFORE PUBLICATION."
+  },
+  "projects_section": {
+    "strategic_purpose": "The Projects section must become proof of Al Thail's industrial capability[cite: 18]. It should not function as a simple photo gallery[cite: 18]. Every approved project should be presented as a structured case study showing the challenge, scope, approach, material recovery, HSE controls, environmental management and verified outcome[cite: 18].",
+    "core_principle": "FROM INDUSTRIAL ASSETS TO RECOVERED RESOURCES - EVERY PROJECT SHOULD SHOW HOW AL THAIL PLANS, EXECUTES, RECOVERS AND DELIVERS[cite: 18]."
+  },
+  "projects_hub": {
+    "eyebrow": "OUR PROJECTS",
+    "hero_copy": {
+      "h1": "INDUSTRIAL PROJECTS. RECOVERY WITH PURPOSE.",
+      "subheading": "From industrial dismantling and decommissioning to recycling and resource recovery, our projects connect disciplined execution with the responsible recovery of industrial materials.",
+      "body": "Explore selected projects that demonstrate our approach to planning, site execution, material segregation, recovery and downstream resource utilisation[cite: 18]. Each published case study is based on verified project information and approved visual evidence[cite: 18]."
+    },
+    "ctas": [
+      "START AN INDUSTRIAL PROJECT",
+      "EXPLORE OUR CAPABILITIES"
+    ]
+  },
+  "project_portfolio_filters": [
+    {
+      "filter": "All Projects",
+      "use": "Default portfolio view."
+    },
+    {
+      "filter": "Dismantling",
+      "use": "Industrial plant, factory, equipment and structural dismantling projects where verified."
+    },
+    {
+      "filter": "Demolition",
+      "use": "Approved demolition and site-clearance projects."
+    },
+    {
+      "filter": "Decommissioning",
+      "use": "Industrial asset/plant decommissioning projects where supported by records."
+    },
+    {
+      "filter": "Recycling",
+      "use": "Projects primarily involving material recovery/recycling."
+    },
+    {
+      "filter": "Resource Recovery",
+      "use": "Projects where recovery and segregation are a central outcome."
+    },
+    {
+      "filter": "Metal Manufacturing",
+      "use": "Approved manufacturing-related projects."
+    },
+    {
+      "filter": "Battery Recycling",
+      "use": "Approved battery-recycling project case studies."
+    },
+    {
+      "filter": "Other",
+      "use": "Other verified project categories."
+    }
+  ],
+  "featured_project_card_template": {
+    "project_title": "Short, specific project name approved for publication.",
+    "location": "City/region/country, subject to client and security approval.",
+    "industry": "Verified sector.",
+    "project_type": "Dismantling/Demolition/Decommissioning / Recycling / Resource Recovery / Manufacturing/Battery Recycling/Other.",
+    "one_line_summary": "A concise statement of the challenge and Al Thail's role.",
+    "key_result": "One or more verified outcomes; no estimates.",
+    "image": "Strong approved project image.",
+    "cta": "VIEW PROJECT CASE STUDY"
+  },
+  "standard_project_case_study_template": {
+    "suggested_url": "/projects/[project-slug]/",
+    "h1": "[PROJECT TITLE]",
+    "metadata_fields": [
+      "Client",
+      "Location",
+      "Year",
+      "Industry",
+      "Project Type"
+    ],
+    "case_study_sections": {
+      "project_overview": "A concise introduction explaining what the project involved and Al Thail's role.",
+      "the_challenge": "Describe the client's/site's requirement using verified facts. Do not disclose confidential information.",
+      "project_scope": "Define the actual dismantling, demolition, decommissioning, recovery, processing or manufacturing scope.",
+      "our_approach": "Explain planning, sequencing, equipment/resources and operational controls used.",
+      "project_delivery": "Show the major stages from survey/planning through execution and recovery.",
+      "material_recovery": "List material categories recovered and verified quantities only where approved.",
+      "hse_approach": "Describe the approved safety planning and execution controls relevant to the project.",
+      "environmental_management": "Describe approved segregation, recovery, storage, transport and environmental controls.",
+      "outcome": "State the verified project outcome. Avoid unsupported superlatives.",
+      "before_during_after": "Use an evidence-led visual timeline.",
+      "project_gallery": "Site, equipment, material and team images with captions.",
+      "client_testimonial": "Publish only with client permission.",
+      "related_services": "Link to the relevant dismantling, recycling, processing or manufacturing service.",
+      "next_step": "CTA to Start an Industrial Project."
+    }
+  },
+  "industrial_dismantling_project_story": {
+    "h1": "INDUSTRIAL DISMANTLING & DECOMMISSIONING PROJECTS",
+    "description": "Industrial dismantling requires more than physical removal[cite: 18]. Our project approach connects planning and controlled execution with segregation, material recovery and downstream resource utilisation, subject to the requirements and approved scope of each project[cite: 18].",
+    "workflow": [
+      "PROJECT SURVEY",
+      "ENGINEERING / PLANNING",
+      "RISK ASSESSMENT",
+      "METHOD STATEMENT",
+      "SITE PREPARATION",
+      "DISMANTLING",
+      "SEGREGATION",
+      "RESOURCE RECOVERY",
+      "SCRAP PROCESSING",
+      "FINAL REPORTING"
+    ],
+    "services_list": [
+      "Industrial Plant Dismantling",
+      "Factory Dismantling",
+      "Industrial Demolition",
+      "Plant Decommissioning",
+      "Structural Dismantling",
+      "Equipment Dismantling",
+      "Tank Dismantling",
+      "Pipeline Dismantling",
+      "Commercial Demolition",
+      "Site Clearance",
+      "Asset Recovery",
+      "Scrap Recovery",
+      "Material Segregation",
+      "Transportation",
+      "Post-Dismantling Recovery"
+    ]
+  },
+  "project_sectors_controlled_architecture": {
+    "rule": "Create sector landing pages only where Al Thail has sufficient verified project history to provide substantive content and case studies.",
+    "potential_sectors": [
+      {
+        "sector": "Oil & Gas",
+        "publication_rule": "Publish only with verified project evidence."
+      },
+      {
+        "sector": "Petrochemical",
+        "publication_rule": "Publish only with verified project evidence."
+      },
+      {
+        "sector": "Power",
+        "publication_rule": "Publish only with verified project evidence."
+      },
+      {
+        "sector": "Manufacturing",
+        "publication_rule": "Publish only with verified project evidence."
+      },
+      {
+        "sector": "Infrastructure",
+        "publication_rule": "Publish only with verified project evidence."
+      },
+      {
+        "sector": "Construction",
+        "publication_rule": "Publish only with verified project evidence."
+      },
+      {
+        "sector": "Marine",
+        "publication_rule": "Publish only with verified project evidence."
+      },
+      {
+        "sector": "Commercial",
+        "publication_rule": "Publish only with verified project evidence."
+      },
+      {
+        "sector": "Government/Institutional",
+        "publication_rule": "Publish only with verified project evidence and required permissions."
+      }
+    ]
+  },
+  "project_visual_storytelling": [
+    {
+      "stage": "Before",
+      "recommended_visual": "Original site/asset condition, where permission allows."
+    },
+    {
+      "stage": "Survey & Planning",
+      "recommended_visual": "Site survey, planning, engineering or approved documentation."
+    },
+    {
+      "stage": "Mobilisation",
+      "recommended_visual": "Equipment, site preparation and team mobilisation."
+    },
+    {
+      "stage": "Execution",
+      "recommended_visual": "Dismantling, demolition, segregation and material handling."
+    },
+    {
+      "stage": "Recovery",
+      "recommended_visual": "Separated material streams and recovery operations."
+    },
+    {
+      "stage": "Processing",
+      "recommended_visual": "Relevant processing activities where part of the project."
+    },
+    {
+      "stage": "After",
+      "recommended_visual": "Completed site/cleared area / recovered materials."
+    },
+    {
+      "stage": "Outcome",
+      "recommended_visual": "Finished result or approved customer handover evidence."
+    }
+  ],
+  "project_data_capture_form": [
+    {
+      "data_field": "Project ID",
+      "required_input": "Internal reference number."
+    },
+    {
+      "data_field": "Project title",
+      "required_input": "Approved public title."
+    },
+    {
+      "data_field": "Client",
+      "required_input": "Legal/client name; publication permission status."
+    },
+    {
+      "data_field": "Location",
+      "required_input": "Site, city, country, confidentiality/security review."
+    },
+    {
+      "data_field": "Year",
+      "required_input": "Project year."
+    },
+    {
+      "data_field": "Industry",
+      "required_input": "Verified sector."
+    },
+    {
+      "data_field": "Project type",
+      "required_input": "Controlled category."
+    },
+    {
+      "data_field": "Start/completion",
+      "required_input": "Dates where approved for publication."
+    },
+    {
+      "data_field": "Scope",
+      "required_input": "Detailed approved scope."
+    },
+    {
+      "data_field": "Equipment/resources",
+      "required_input": "Actual equipment and resources used."
+    },
+    {
+      "data_field": "Materials recovered",
+      "required_input": "Material categories + verified quantities where approved."
+    },
+    {
+      "data_field": "HSE",
+      "required_input": "Relevant approved controls and statistics if publishable."
+    },
+    {
+      "data_field": "Environmental management",
+      "required_input": "Approved measures and evidence."
+    },
+    {
+      "data_field": "Outcome",
+      "required_input": "Verified project outcome."
+    },
+    {
+      "data_field": "Images",
+      "required_input": "Original files + rights/approval."
+    },
+    {
+      "data_field": "Video",
+      "required_input": "Original/approved video + rights/approval."
+    },
+    {
+      "data_field": "Testimonial",
+      "required_input": "Written approval/permission."
+    },
+    {
+      "data_field": "Confidentiality",
+      "required_input": "Public/restricted/confidential."
+    },
+    {
+      "data_field": "Approval owner",
+      "required_input": "Department/person responsible."
+    },
+    {
+      "data_field": "Last verified",
+      "required_input": "Management date."
+    }
+  ],
+  "project_seo_architecture": [
+    {
+      "page": "Projects Hub",
+      "primary_seo_target": "industrial projects Oman; dismantling projects Oman",
+      "suggested_title": "Industrial Projects & Dismantling Portfolio | Al Thail Oman"
+    },
+    {
+      "page": "Dismantling Projects",
+      "primary_seo_target": "industrial dismantling Oman, plant dismantling Oman",
+      "suggested_title": "Industrial Dismantling Projects in Oman | Al Thail"
+    },
+    {
+      "page": "Decommissioning",
+      "primary_seo_target": "industrial decommissioning Oman",
+      "suggested_title": "Industrial Decommissioning Projects | Al Thail Oman"
+    },
+    {
+      "page": "Demolition",
+      "primary_seo_target": "industrial demolition Oman",
+      "suggested_title": "Industrial Demolition Projects | Al Thail Oman"
+    },
+    {
+      "page": "Recycling Projects",
+      "primary_seo_target": "recycling projects Oman; resource recovery Oman",
+      "suggested_title": "Recycling & Resource Recovery Projects | Al Thail"
+    },
+    {
+      "page": "Individual Case Study",
+      "primary_seo_target": "[project-specific keyword]",
+      "suggested_title": "[Project Title] | Al Thail Group"
+    }
+  ],
+  "project_page_meta_h1_template": {
+    "seo_title": "[Project Title] | Industrial Dismantling & Resource Recovery | Al Thail",
+    "meta_description": "Explore how Al Thail delivered [project type] at [location], covering verified scope, project approach, material recovery, HSE and outcome.",
+    "h1": "[PROJECT TITLE]",
+    "h2s": [
+      "Project Overview",
+      "The Challenge",
+      "Project Scope",
+      "Our Approach",
+      "Material Recovery",
+      "HSE",
+      "Environmental Management",
+      "Outcome",
+      "Project Gallery",
+      "Related Services"
+    ]
+  },
+  "project_schema_and_technical_seo": [
+    "Use clean project URLs and breadcrumbs.",
+    "Use appropriate structured data only where the content qualifies; do not create misleading schema.",
+    "Use Organization and relevant Service schema on surrounding corporate/service pages.",
+    "Use descriptive image filenames and accurate alt text.",
+    "Create internal links between project case studies and the corresponding business/service, materials and facility pages.",
+    "Preserve existing indexed project URLs during migration through a URL inventory and 301 redirect mapping.",
+    "Include publication and last-reviewed dates where useful for project freshness and governance.",
+    "Do not expose confidential client, project or site information through metadata, filenames or schema."
+  ],
+  "project_conversion_strategy": {
+    "strategy_goal": "Move a prospective industrial customer from proof of capability to an enquiry without forcing the visitor to search for contact information.",
+    "cta_placements": [
+      {
+        "placement": "Hero",
+        "cta": "START AN INDUSTRIAL PROJECT"
+      },
+      {
+        "placement": "After scope",
+        "cta": "DISCUSS YOUR PROJECT"
+      },
+      {
+        "placement": "After approach",
+        "cta": "VIEW OUR INDUSTRIAL DISMANTLING CAPABILITIES"
+      },
+      {
+        "placement": "After outcome",
+        "cta": "START A SIMILAR PROJECT"
+      },
+      {
+        "placement": "Bottom",
+        "cta": "REQUEST A PROJECT CONSULTATION"
+      }
+    ],
+    "enquiry_form_fields": [
+      "Company",
+      "Contact",
+      "Location",
+      "Project Type",
+      "Site",
+      "Industry",
+      "Estimated Scope",
+      "Expected Start",
+      "Expected Duration",
+      "Materials",
+      "Drawings",
+      "Photos",
+      "Documents",
+      "Additional Requirements"
+    ]
+  },
+  "project_seo_faqs": [
+    {
+      "question": "What types of industrial projects does Al Thail undertake?",
+      "answer": "The planned portfolio includes industrial dismantling, demolition, decommissioning, recycling, resource recovery, metal manufacturing and battery recycling categories, subject to verified project history."
+    },
+    {
+      "question": "How does Al Thail approach industrial dismantling?",
+      "answer": "The planned project workflow runs from project survey and planning through risk assessment, method statements, site preparation, dismantling, segregation, resource recovery, scrap processing and final reporting."
+    },
+    {
+      "question": "Does Al Thail recover materials from dismantling projects?",
+      "answer": "Material recovery is a core part of the proposed project model, subject to the scope and requirements of each project."
+    },
+    {
+      "question": "Can I see Al Thail's completed projects?",
+      "answer": "The Projects section is designed to present approved projects as detailed case studies with scope, approach, recovery, HSE, environmental management, outcome and visual evidence."
+    },
+    {
+      "question": "Can a company submit an industrial dismantling project enquiry?",
+      "answer": "Yes. The website should provide a Start an Industrial Project enquiry pathway with project details, photographs and supporting documents."
+    }
+  ],
+  "content_governance_projects": [
+    "No project should be published from photographs alone.",
+    "Verify project title, location, dates, scope and client identity.",
+    "Obtain client permission before publishing client name, logo, testimonial or identifiable confidential information.",
+    "Verify all recovered quantities before publication.",
+    "Verify all HSE statistics and environmental metrics.",
+    "Review project photographs for confidential information, personal data and unsafe/unapproved representations.",
+    "Technical/project claims must be reviewed by the Projects/Operations team.",
+    "HSE statements must be reviewed by HSE.",
+    "Environmental/ESG statements must be reviewed by the responsible ESG/environment function.",
+    "Management approval is required before final publication."
+  ],
+  "project_master_inventory_cms": [
+    {
+      "cms_field": "Project name / slug",
+      "purpose": "Public identity and URL"
+    },
+    {
+      "cms_field": "Category/sector",
+      "purpose": "Filtering and SEO."
+    },
+    {
+      "cms_field": "Status",
+      "purpose": "Draft/Verified/Approved / Published/Archived."
+    },
+    {
+      "cms_field": "Featured",
+      "purpose": "Yes/No."
+    },
+    {
+      "cms_field": "Client visibility",
+      "purpose": "Public/anonymised/restricted."
+    },
+    {
+      "cms_field": "Location visibility",
+      "purpose": "Full/city only/restricted."
+    },
+    {
+      "cms_field": "Dates",
+      "purpose": "Project timeline."
+    },
+    {
+      "cms_field": "Scope",
+      "purpose": "Approved case-study scope."
+    },
+    {
+      "cms_field": "Materials",
+      "purpose": "Controlled material taxonomy."
+    },
+    {
+      "cms_field": "Quantities",
+      "purpose": "Verified figures + unit + period."
+    },
+    {
+      "cms_field": "HSE content",
+      "purpose": "Approved safety information."
+    },
+    {
+      "cms_field": "Environmental content",
+      "purpose": "Approved environmental information."
+    },
+    {
+      "cms_field": "Media",
+      "purpose": "Images/videos/documents."
+    },
+    {
+      "cms_field": "Related facility",
+      "purpose": "Verified facility link."
+    },
+    {
+      "cms_field": "Related services",
+      "purpose": "Business pillar/service links."
+    },
+    {
+      "cms_field": "SEO fields",
+      "purpose": "Title, meta, H1, canonical, alt text."
+    },
+    {
+      "cms_field": "Owner/review date",
+      "purpose": "Governance and freshness."
+    }
+  ],
+  "management_project_data_request": [
+    "All completed, ongoing and publishable projects.",
+    "Project name, client, location, year, industry and project category.",
+    "Detailed scope and Al Thail's role.",
+    "Project duration and major milestones.",
+    "Equipment/resources deployed.",
+    "Material categories recovered and verified quantities where publishable.",
+    "HSE controls, approved safety statistics and incident information where publishable.",
+    "Environmental management measures and verified metrics.",
+    "Project outcome and client acceptance/handover information.",
+    "Before/during/after photographs and videos.",
+    "Client logos, names and testimonial permissions.",
+    "Confidentiality restrictions and site-security restrictions.",
+    "Relevant method statements, project summaries and completion reports for internal verification.",
+    "Responsible department and management approver."
+  ],
+  "final_projects_page_cta": {
+    "heading": "HAVE AN INDUSTRIAL ASSET, PLANT OR MATERIAL-RECOVERY REQUIREMENT? LET'S DISCUSS THE PROJECT.",
+    "ctas": [
+      "START AN INDUSTRIAL PROJECT",
+      "EXPLORE INDUSTRIAL DISMANTLING",
+      "SELL YOUR SCRAP",
+      "CONTACT AL THAIL"
+    ]
+  }
+}

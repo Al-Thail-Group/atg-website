@@ -1,0 +1,472 @@
+/**
+ * Walkthrough page outlines for the visual prototype.
+ *
+ * Every non-homepage route renders from this map via app/[...slug]/page.tsx.
+ * Content is a STRUCTURED OUTLINE taken from the client content docs
+ * (file2, file3, file8, file9, file10-file16) — not final copy.
+ *
+ * H1s are keyword-bearing (locked decision). "FROM SCRAP TO SKY" is eyebrow only.
+ */
+
+import { CTAS, type Cta } from "./site";
+
+export type OutlineSection = { title: string; note?: string };
+
+export type PageOutline = {
+  slug: string; // no leading slash
+  source: string; // which client doc this maps to
+  eyebrow: string;
+  h1: string; // keyword-bearing
+  lead: string;
+  sections: OutlineSection[];
+  ctas: Cta[];
+  parent?: { label: string; href: string };
+};
+
+const S = CTAS;
+
+export const PAGES: PageOutline[] = [
+  /* ---------------------------------------------------------------- ABOUT */
+  {
+    slug: "about",
+    source: "file3.json — About Us",
+    eyebrow: "About Al Thail",
+    h1: "About Al Thail Group — Industrial Recycling & Resource Recovery in Oman",
+    lead: "An Oman-based industrial group whose journey has evolved from trading into an integrated ecosystem of scrap trading, resource recovery, metal recycling, secondary metal manufacturing and industrial dismantling.",
+    sections: [
+      { title: "Who we are" },
+      { title: "What we stand for" },
+      { title: "Our story — from 1998 to the next chapter", note: "Visual timeline; management supplies verified milestone dates" },
+      { title: "Vision, Mission & Values", note: "Six value cards — brand approval required" },
+      { title: "Our core business identity — three pillars" },
+      { title: "Our presence — Oman & UAE", note: "Interactive map + location cards" },
+      { title: "Leadership & Chairman's Message", note: "Names, photos, bios — MANAGEMENT VERIFICATION REQUIRED" },
+      { title: "Our approach to ESG & responsible business" },
+      { title: "Why partner with Al Thail" },
+      { title: "Our Group — broader activities", note: "Group company list — management to supply" },
+      { title: "The next chapter — Samail 2027" },
+      { title: "Brand philosophy" },
+    ],
+    ctas: [S.buy, S.sell, S.project],
+  },
+
+  /* --------------------------------------------------------- OUR BUSINESS */
+  {
+    slug: "our-business",
+    source: "file8.json — Our Business",
+    eyebrow: "Our Business",
+    h1: "Our Business — Integrated Industrial Recycling in Oman",
+    lead: "An integrated industrial resource-recovery ecosystem: from industrial dismantling and scrap trading to resource recovery, recycling and secondary metal manufacturing.",
+    sections: [
+      { title: "The integrated ecosystem", note: "Scrap → Recovery → Processing → Recycling → Refining → Manufacturing → Supply → Circular economy" },
+      { title: "Pillar 01 — Industrial Dismantling, Demolition & Decommissioning" },
+      { title: "Pillar 02 — Non-Ferrous Metal Recycling & Manufacturing" },
+      { title: "Pillar 03 — Ferrous & Non-Ferrous Scrap Trading, Processing & Resource Recovery" },
+      { title: "Facilities & operating capability" },
+      { title: "Industries served" },
+      { title: "Quality, HSE & operations" },
+      { title: "Featured projects" },
+    ],
+    ctas: [S.sell, S.buy, S.project],
+  },
+  {
+    slug: "our-business/industrial-dismantling",
+    source: "file8.json — Pillar 01",
+    eyebrow: "Our Business",
+    h1: "Industrial Dismantling, Demolition & Decommissioning in Oman",
+    lead: "Project execution connected with material segregation, recovery and responsible downstream processing — from site assessment and planning through dismantling, segregation, recovery and final reporting.",
+    sections: [
+      { title: "Why Al Thail — dismantling connected to resource recovery" },
+      { title: "Capabilities", note: "15 services — publish only verified items" },
+      { title: "Project delivery methodology", note: "Survey → Planning → Risk assessment → Method statement → Execution → Segregation → Recovery → Reporting" },
+      { title: "Industries served", note: "Publish only sectors with documented project experience" },
+      { title: "HSE approach", note: "Approved policies and statistics only" },
+      { title: "Recovered materials" },
+      { title: "Project case studies" },
+    ],
+    ctas: [S.project, { label: "Explore our capabilities", href: "/projects" }],
+    parent: { label: "Our Business", href: "/our-business" },
+  },
+  {
+    slug: "our-business/metal-recycling-manufacturing",
+    source: "file8.json — Pillar 02",
+    eyebrow: "Our Business",
+    h1: "Non-Ferrous Metal Recycling & Manufacturing in Oman",
+    lead: "Recovering value from non-ferrous materials and transforming secondary raw materials into recycled metal products — lead, aluminium, copper and brass — subject to approved specifications and production capabilities.",
+    sections: [
+      { title: "Metals & product families — Lead, Aluminium, Copper, Brass, (Future) Steel" },
+      { title: "Manufacturing processes", note: "Feedstock → Processing → Melting/Refining → Alloying → Casting → Testing → Finished ingots" },
+      { title: "Feedstock" },
+      { title: "Alloying & casting", note: "Chemical compositions only after QC approval" },
+      { title: "Quality & testing" },
+      { title: "Applications", note: "End-use sectors only where technically and commercially approved" },
+      { title: "Request a metal quotation (RFQ)" },
+    ],
+    ctas: [{ label: "View our products", href: "/our-products" }, S.buy],
+    parent: { label: "Our Business", href: "/our-business" },
+  },
+  {
+    slug: "our-business/scrap-trading-processing",
+    source: "file8.json — Pillar 03",
+    eyebrow: "Our Business",
+    h1: "Scrap Trading, Processing & Resource Recovery in Oman",
+    lead: "Sourcing and processing approved ferrous and non-ferrous scrap through our operating network — procurement, inspection, segregation, processing and resource recovery.",
+    sections: [
+      { title: "Core material categories", note: "16 categories — clear distinction between purchased / processed / feedstock" },
+      { title: "Material handling & processing journey", note: "Source collection → Inspection → Sorting/Processing → Resource recovery → Storage/Dispatch" },
+      { title: "Processing capabilities", note: "Shredding, briquetting, shearing, battery breaking/separation — verified only" },
+      { title: "Sourcing & industries" },
+      { title: "Locations" },
+      { title: "Scrap buying workflow" },
+    ],
+    ctas: [S.sell, { label: "View materials we buy", href: "/materials-we-buy" }],
+    parent: { label: "Our Business", href: "/our-business" },
+  },
+
+  /* ---------------------------------------------------- MATERIALS WE BUY */
+  {
+    slug: "materials-we-buy",
+    source: "file10.json — Materials We Buy",
+    eyebrow: "Materials We Buy",
+    h1: "Scrap Metal Buyers in Oman — Ferrous & Non-Ferrous Materials We Purchase",
+    lead: "Al Thail purchases approved ferrous and non-ferrous industrial scrap across Oman — subject to material specification, quality, quantity, location and commercial terms.",
+    sections: [
+      { title: "Searchable / filterable material grid", note: "Filter by category, form, source type, location served" },
+      { title: "15 category pages", note: "Ferrous · Non-Ferrous · Aluminium · Copper · Brass · Lead · Zinc · Stainless · Cables · Motors · Batteries · Electrical · Industrial · Demolition · Other" },
+      { title: "How selling works", note: "Submit details → Material review → Quotation → Collection & payment" },
+      { title: "Grade pages", note: "Created only where Al Thail actually purchases that grade and purchasing approves the spec" },
+      { title: "Locations served" },
+      { title: "E-Waste / WEEE", note: "Held — LEGAL/COMPLIANCE REVIEW before any page" },
+    ],
+    ctas: [S.sell, { label: "Request scrap quotation", href: "/contact/sell-your-scrap" }],
+  },
+
+  /* ------------------------------------------------------- OUR PRODUCTS */
+  {
+    slug: "our-products",
+    source: "file11.json — Our Products",
+    eyebrow: "Our Products",
+    h1: "Recycled Metal Products from Oman — Lead, Aluminium, Copper & Brass Ingots",
+    lead: "Secondary metal products manufactured from recovered and processed raw materials. Grades, specifications and availability are subject to production and quality approval.",
+    sections: [
+      { title: "5 categories — Lead · Aluminium · Copper · Brass · Future Steel (2027)" },
+      { title: "How our products are made", note: "Feedstock → Processing → Melting/Refining → Alloying → Casting → Testing → Finished ingots" },
+      { title: "Product pages", note: "Spec sheet: grade, chemistry, standard, form, dimensions, packaging, QC, applications, MOQ, TDS — TECHNICAL VERIFICATION REQUIRED" },
+      { title: "Aluminium grades", note: "Examples: 6063, AK5M2, ADC12, 3105, AC4B — QC to confirm which are produced" },
+      { title: "Quality & testing" },
+      { title: "Buyer RFQ" },
+    ],
+    ctas: [S.buy, { label: "Request a metal quotation", href: "/contact/buy-recycled-metals" }],
+  },
+
+  /* --------------------------------------------------------- FACILITIES */
+  {
+    slug: "facilities",
+    source: "file2.json — Facilities",
+    eyebrow: "Our Facilities",
+    h1: "Recycling & Scrap Processing Facilities in Oman & the UAE",
+    lead: "A network built around access, recovery, processing and industrial value creation. Capabilities vary by location; each facility profile is presented according to its verified services, equipment, materials and operating status.",
+    sections: [
+      { title: "Interactive Oman & UAE map", note: "Marker categories + filter by service; verified pins only" },
+      { title: "Oman location directory", note: "Misfah · Jifnain · Nizwa · Salalah · Sohar · OHI · Ghala · Gadafan · Duqm" },
+      { title: "Flagship: Sohar Industrial Hub" },
+      { title: "Oman Yard Network" },
+      { title: "UAE presence", note: "MANAGEMENT VERIFICATION REQUIRED" },
+      { title: "Samail 2027 — future steel development" },
+    ],
+    ctas: [
+      { label: "View Sohar Industrial Hub", href: "/facilities/sohar" },
+      { label: "Contact the nearest facility", href: "/contact" },
+    ],
+  },
+  {
+    slug: "facilities/sohar",
+    source: "file2.json — §7 & §8",
+    eyebrow: "Our Facilities",
+    h1: "Sohar Industrial Hub — Metal Recycling & Manufacturing, Oman",
+    lead: "A strategic industrial hub connecting material sourcing, processing, resource recovery, recycling and secondary metal manufacturing.",
+    sections: [
+      { title: "Facility overview" },
+      { title: "Capabilities", note: "Battery recycling · Lead manufacturing · Aluminium/Copper/Brass recycling & alloy manufacturing — VERIFY each" },
+      { title: "Process narrative", note: "Sourcing → Receiving & inspection → Sorting → Processing → Recovery → Recycling/Refining → Manufacturing QC → Dispatch" },
+      { title: "Equipment · Processing · Production" },
+      { title: "Quality · HSE · Environmental management · Logistics" },
+      { title: "Battery Recycling & Lead Recovery module", note: "No capacity / licence / regulatory claims until verified" },
+      { title: "Gallery · Video · Enquiry" },
+    ],
+    ctas: [S.sell, S.buy, S.project],
+    parent: { label: "Facilities", href: "/facilities" },
+  },
+  {
+    slug: "facilities/oman-yards",
+    source: "file2.json — §9",
+    eyebrow: "Our Facilities",
+    h1: "Our Oman Yard Network — Scrap Yards Across the Sultanate",
+    lead: "Each yard plays a specific role within the wider resource-recovery ecosystem, with services and capabilities determined by its verified operating profile.",
+    sections: [
+      { title: "Yard directory", note: "Misfah · Duqm · Jifnain · Nizwa · Salalah · Sohar · OHI · Ghala · Gadafan" },
+      { title: "Standard facility page template", note: "Hero · Overview · Capabilities/Materials/Processing · Infrastructure · Quality · HSE · Logistics · Gallery · Location · CTA" },
+      { title: "Per-yard verification", note: "The site must not publish a service list for a specific yard until management confirms it" },
+    ],
+    ctas: [S.sell, { label: "Contact Al Thail", href: "/contact" }],
+    parent: { label: "Facilities", href: "/facilities" },
+  },
+  {
+    slug: "facilities/uae",
+    source: "file2.json — §10",
+    eyebrow: "Our Facilities",
+    h1: "Al Thail in the UAE — Trading, Sourcing & Processing",
+    lead: "Our UAE presence forms part of Al Thail's broader regional platform. This section must be built from current corporate records and management-approved information.",
+    sections: [
+      { title: "UAE entities & locations", note: "MANAGEMENT VERIFICATION REQUIRED — do not publish until legal entities, addresses, services and materials are confirmed" },
+      { title: "Verified role, services, materials, processing, contact per entity" },
+    ],
+    ctas: [{ label: "Contact Al Thail", href: "/contact" }],
+    parent: { label: "Facilities", href: "/facilities" },
+  },
+  {
+    slug: "facilities/samail-2027",
+    source: "file2.json — §11",
+    eyebrow: "The Next Chapter",
+    h1: "Samail Steel Recycling & Manufacturing — Expected 2027",
+    lead: "The Samail development represents the next stage of Al Thail's resource-recovery and manufacturing journey. Management has stated that the steel plant is expected to begin operations from January 2027.",
+    sections: [
+      { title: "Project vision & status", note: "Badges: UPCOMING DEVELOPMENT | EXPECTED 2027 · NOT A CURRENT OPERATING FACILITY" },
+      { title: "Location · Technology · Feedstock · Processing" },
+      { title: "Steel manufacturing · Products · Quality · HSE" },
+      { title: "Environmental controls · Local value creation · Employment · Future growth" },
+      { title: "Future-development vision film", note: "Clearly labelled as upcoming" },
+    ],
+    ctas: [{ label: "Contact Al Thail", href: "/contact" }],
+    parent: { label: "Facilities", href: "/facilities" },
+  },
+
+  /* ----------------------------------------------------------- PROJECTS */
+  {
+    slug: "projects",
+    source: "file9.json — Projects",
+    eyebrow: "Our Projects",
+    h1: "Industrial Projects & Dismantling Portfolio in Oman",
+    lead: "Projects that connect disciplined execution with the responsible recovery of industrial materials. Each published case study is based on verified project information and approved visual evidence.",
+    sections: [
+      { title: "Portfolio filters", note: "Dismantling · Demolition · Decommissioning · Recycling · Resource Recovery · Metal Manufacturing · Battery Recycling · Other" },
+      { title: "Featured project cards" },
+      { title: "Standard case-study template", note: "Overview · Challenge · Scope · Approach · Delivery · Material recovery · HSE · Environmental management · Outcome · Before/During/After · Gallery · Testimonial" },
+      { title: "Industrial dismantling project story" },
+      { title: "Sector landing pages", note: "Created only where verified project history supports substantive content" },
+      { title: "Project enquiry" },
+    ],
+    ctas: [S.project, { label: "Explore industrial dismantling", href: "/our-business/industrial-dismantling" }],
+  },
+
+  /* ----------------------------------------------------- SUSTAINABILITY */
+  {
+    slug: "sustainability",
+    source: "file12.json — Sustainability & ESG",
+    eyebrow: "Sustainability & ESG",
+    h1: "Sustainability & ESG — Circular Economy Recycling in Oman",
+    lead: "Sustainability is embedded in how Al Thail thinks about materials, resources and industrial operations. Our circular-economy model recovers value, reduces resource loss and supports responsible industrial development.",
+    sections: [
+      { title: "Turning waste into resources. Turning resources into value." },
+      { title: "The circular economy explained" },
+      { title: "Three ESG pillars — Environment · Social · Governance" },
+      { title: "Our Impact preview", note: "Metrics show DATA COLLECTION IN PROGRESS until verified" },
+      { title: "Framework alignment", note: "GRI · ISSB/IFRS · SASB · UN SDGs · Oman Vision 2040 — only where genuine and approved" },
+      { title: "Oman Vision 2040 & local value creation" },
+      { title: "Governance & claim control", note: "No 'net zero' / 'carbon neutral' / 'zero waste' without independent verification" },
+    ],
+    ctas: [{ label: "View our impact", href: "/sustainability/our-impact" }, { label: "Contact Al Thail", href: "/contact" }],
+  },
+  {
+    slug: "sustainability/environment",
+    source: "file12.json — Environment pillar",
+    eyebrow: "Sustainability & ESG",
+    h1: "Environmental Responsibility — Resource Recovery & Recycling in Oman",
+    lead: "Resource recovery, recycling, responsible waste management, resource efficiency, energy and water management, emissions management and pollution prevention.",
+    sections: [
+      { title: "Approach narrative" },
+      { title: "Operational controls in place", note: "VERIFY" },
+      { title: "Environmental metrics", note: "Placeholders — DATA COLLECTION IN PROGRESS" },
+      { title: "Related facilities & projects" },
+    ],
+    ctas: [{ label: "View our impact", href: "/sustainability/our-impact" }],
+    parent: { label: "Sustainability", href: "/sustainability" },
+  },
+  {
+    slug: "sustainability/social",
+    source: "file12.json — Social pillar",
+    eyebrow: "Sustainability & ESG",
+    h1: "Our People & Communities — Safety, Skills & Local Employment",
+    lead: "Health and safety, employee welfare, skills development, training, local employment, community engagement and responsible workforce practices.",
+    sections: [
+      { title: "Approach narrative" },
+      { title: "HSE summary", note: "Links to Quality → HSE" },
+      { title: "Training & skills programmes", note: "VERIFY" },
+      { title: "Omanisation / local workforce", note: "Figures — MANAGEMENT VERIFICATION REQUIRED" },
+      { title: "Community initiatives", note: "Evidence-backed only" },
+    ],
+    ctas: [{ label: "Careers at Al Thail", href: "/careers" }],
+    parent: { label: "Sustainability", href: "/sustainability" },
+  },
+  {
+    slug: "sustainability/governance",
+    source: "file12.json — Governance pillar",
+    eyebrow: "Sustainability & ESG",
+    h1: "Governance, Ethics & Compliance at Al Thail",
+    lead: "Ethics, compliance, responsible procurement, risk management, quality, HSE governance, supplier responsibility and management accountability.",
+    sections: [
+      { title: "Governance approach" },
+      { title: "Policies in place", note: "List only approved, published policies" },
+      { title: "Responsible procurement", note: "VERIFY" },
+      { title: "Grievance / whistleblowing channel", note: "LEGAL REVIEW before publishing any mechanism" },
+      { title: "Board & management accountability" },
+    ],
+    ctas: [{ label: "Contact Al Thail", href: "/contact" }],
+    parent: { label: "Sustainability", href: "/sustainability" },
+  },
+  {
+    slug: "sustainability/our-impact",
+    source: "file12.json — Our Impact",
+    eyebrow: "Sustainability & ESG",
+    h1: "Our Impact — Recycling & Resource Recovery Metrics",
+    lead: "A data page that renders verified, approved metrics and shows 'DATA COLLECTION IN PROGRESS' for the rest. Built to be populated over time.",
+    sections: [
+      { title: "Headline indicators", note: "Tonnes Recycled · Waste Diverted · CO₂e Impact · Local Employment" },
+      { title: "Impact dashboard", note: "22 metric slots — each shows value + unit + period + methodology, or DATA COLLECTION IN PROGRESS" },
+      { title: "Reporting period & baseline", note: "Management to confirm before any figure is shown" },
+      { title: "Targets", note: "Published only after Management + Legal approval" },
+    ],
+    ctas: [{ label: "Contact Al Thail", href: "/contact" }],
+    parent: { label: "Sustainability", href: "/sustainability" },
+  },
+  {
+    slug: "sustainability/oman-vision-2040",
+    source: "file12.json — Oman Vision 2040",
+    eyebrow: "Sustainability & ESG",
+    h1: "Contributing to Oman Vision 2040 — Circular Economy & Local Industry",
+    lead: "How Al Thail's model supports circular economy, resource efficiency, industrial development, economic diversification, local manufacturing, employment and sustainable resource management.",
+    sections: [
+      { title: "Alignment with each Vision 2040 focus area" },
+      { title: "Local value creation evidence", note: "VERIFY — actual figures only" },
+      { title: "Samail 2027 as a Vision 2040-aligned development" },
+    ],
+    ctas: [{ label: "The Samail 2027 project", href: "/facilities/samail-2027" }],
+    parent: { label: "Sustainability", href: "/sustainability" },
+  },
+
+  /* ------------------------------------------------------------ QUALITY */
+  {
+    slug: "quality",
+    source: "file13.json — Quality, HSE & Certifications",
+    eyebrow: "Quality & HSE",
+    h1: "Quality, Safety & Traceability at Al Thail",
+    lead: "How Al Thail controls material quality, production, health & safety and traceability across its recycling, manufacturing and industrial dismantling operations.",
+    sections: [
+      { title: "Quality & Testing", note: "Incoming inspection → Sorting → Segregation → Production controls → Sampling → Chemical analysis → Batch traceability → Testing → Final inspection → CoA → Dispatch" },
+      { title: "HSE", note: "Risk assessment · Permit to work · Method statements · PPE · Training · Emergency response — performance statistics only if HSE-approved" },
+      { title: "Certifications", note: "ISO 9001 / 14001 / 45001 referenced in company material — number, scope, issuer, expiry all MANAGEMENT VERIFICATION REQUIRED; page renders verified certificates only" },
+      { title: "Traceability", note: "Source → Collection → Inspection → Sorting → Processing → Storage → Batch ID → Testing → Manufacturing → Dispatch" },
+    ],
+    ctas: [{ label: "Request a metal quotation", href: "/contact/buy-recycled-metals" }, S.project],
+  },
+
+  /* ----------------------------------------------------------- INSIGHTS */
+  {
+    slug: "insights",
+    source: "file14.json — Insights & Knowledge Centre",
+    eyebrow: "Insights",
+    h1: "Insights & Knowledge Centre — Metal Recycling & the Circular Economy",
+    lead: "Guides and updates on metal recycling, scrap processing, industrial dismantling, the circular economy and Oman's resource-recovery industry.",
+    sections: [
+      { title: "Knowledge Centre", note: "Evergreen guides — answer-first, each links to a commercial page" },
+      { title: "News", note: "Dated company updates — no placeholder items in production" },
+      { title: "Category taxonomy", note: "16 categories" },
+      { title: "Seed topic list", note: "20 articles with target keywords and internal-link targets" },
+      { title: "Editorial governance", note: "SME + management review; no AI filler; named sources for figures" },
+    ],
+    ctas: [S.sell, S.buy, S.project],
+  },
+
+  /* ------------------------------------------------------------ CAREERS */
+  {
+    slug: "careers",
+    source: "file15.json — Careers",
+    eyebrow: "Careers",
+    h1: "Careers at Al Thail Group — Recycling & Industrial Jobs in Oman",
+    lead: "Industrial recycling, metal manufacturing, scrap operations and project roles across Oman and the UAE.",
+    sections: [
+      { title: "Why work with us", note: "Proposition cards — HR to approve every claim" },
+      { title: "Life at Al Thail" },
+      { title: "Training & development", note: "Programmes that genuinely exist — VERIFY" },
+      { title: "Omanisation / local workforce statement", note: "HR VERIFY" },
+      { title: "Current vacancies", note: "Live list — JobPosting schema only for genuine open roles; no fake listings" },
+      { title: "Application form", note: "Approved privacy notice, consent, retention required before launch" },
+    ],
+    ctas: [
+      { label: "View current vacancies", href: "/careers" },
+      { label: "Contact HR", href: "/contact" },
+    ],
+  },
+
+  /* ------------------------------------------------------------ CONTACT */
+  {
+    slug: "contact",
+    source: "file16.json — Contact & Conversion",
+    eyebrow: "Contact",
+    h1: "Contact Al Thail Group — Scrap, Recycled Metals & Project Enquiries",
+    lead: "A fast route to the right team — Scrap Purchasing, Metal Sales or Projects — plus general, HR and press contact.",
+    sections: [
+      { title: "Three primary actions", note: "Sell Your Scrap · Buy Recycled Metals · Start an Industrial Project" },
+      { title: "General enquiry form" },
+      { title: "Department directory", note: "Routing emails / phone / WhatsApp — MANAGEMENT VERIFICATION REQUIRED" },
+      { title: "Head office & interactive map", note: "Verified NAP and coordinates only" },
+      { title: "Facility contact list" },
+      { title: "Official social links", note: "Verified accounts only" },
+    ],
+    ctas: [S.sell, S.buy, S.project],
+  },
+  {
+    slug: "contact/sell-your-scrap",
+    source: "file16.json — Conversion: Sell Your Scrap",
+    eyebrow: "Contact",
+    h1: "Sell Your Scrap Metal in Oman — Request a Quotation",
+    lead: "Submit material, grade, quantity and location details and the Scrap Purchasing team will respond with a quotation.",
+    sections: [
+      { title: "Form", note: "Company · Contact · Phone · Email · Location · Material · Grade · Quantity · Unit · Photos · Pickup required · Additional info" },
+      { title: "What happens next", note: "Enquiry → Material review → Quotation → Collection & payment (response time VERIFY)" },
+      { title: "Routing", note: "Scrap Purchasing · conversion event: scrap_enquiry_submit" },
+    ],
+    ctas: [{ label: "View materials we buy", href: "/materials-we-buy" }],
+    parent: { label: "Contact", href: "/contact" },
+  },
+  {
+    slug: "contact/buy-recycled-metals",
+    source: "file16.json — Conversion: Buy Recycled Metals",
+    eyebrow: "Contact",
+    h1: "Buy Recycled Metals from Oman — Lead, Aluminium, Copper & Brass",
+    lead: "Tell us your product, grade, quantity and technical requirements. RFQ document upload supported.",
+    sections: [
+      { title: "Form", note: "Company · Country · Product · Grade · Quantity · Specification · Delivery location · Delivery date · Packaging · RFQ upload" },
+      { title: "Routing", note: "Metal Sales · conversion event: metal_rfq_submit" },
+    ],
+    ctas: [{ label: "View our products", href: "/our-products" }],
+    parent: { label: "Contact", href: "/contact" },
+  },
+  {
+    slug: "contact/start-a-project",
+    source: "file16.json — Conversion: Start an Industrial Project",
+    eyebrow: "Contact",
+    h1: "Start an Industrial Dismantling or Decommissioning Project in Oman",
+    lead: "Share project location, scope, site information and required services. Drawings, photos and documents upload supported.",
+    sections: [
+      { title: "Form", note: "Company · Contact · Location · Project type · Site · Industry · Estimated scope · Expected start · Duration · Materials · Drawings · Photos · Documents · Additional requirements" },
+      { title: "Routing", note: "Projects · conversion event: project_enquiry_submit" },
+    ],
+    ctas: [{ label: "Explore industrial dismantling", href: "/our-business/industrial-dismantling" }],
+    parent: { label: "Contact", href: "/contact" },
+  },
+];
+
+export const PAGE_MAP: Record<string, PageOutline> = Object.fromEntries(
+  PAGES.map((p) => [p.slug, p]),
+);

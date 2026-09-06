@@ -1,0 +1,1009 @@
+{
+  "document_info": {
+    "organization": "AL THAIL GROUP OF COMPANIES",
+    "document_title": "SEO & KEYWORD MASTER GUIDE",
+    "sub_title": "Developer Implementation Document | Oman UAE GCC International B2B",
+    "period": "2026-2027",
+    "core_vision": "FROM SCRAP TO SKY",
+    "purpose": "give the web developer, SEO agency and content team a single practical keyword architecture for the new Al Thail website. This document is designed to be implemented page-by-page rather than treated as a generic keyword list.",
+    "important_notes": [
+      "rankings cannot be guaranteed.",
+      "The objective is to build topical authority, strong local relevance, useful original content, technically crawlable pages and clear commercial conversion paths.",
+      "Google's current guidance states that SEO best practices remain relevant for its generative AI search experiences, and emphasizes unique, useful content."
+    ]
+  },
+  "seo_positioning": {
+    "core_concept": "The new website should establish Al Thail as an integrated industrial resource recovery, recycling and metal manufacturing group-not merely a scrap dealer. The SEO architecture must therefore cover the complete commercial ecosystem: scrap purchasing, processing, recycling, manufacturing, industrial dismantling, projects, facilities, products, ESG and industrial knowledge.",
+    "search_clusters": [
+      {
+        "search_cluster": "Scrap Metal",
+        "primary_intent": "Commercial-sell scrap",
+        "target": "Oman first; GCC expansion"
+      },
+      {
+        "search_cluster": "Metal Recycling",
+        "primary_intent": "Commercial/service",
+        "target": "Oman + GCC"
+      },
+      {
+        "search_cluster": "Metal Manufacturing",
+        "primary_intent": "Commercial-buy metals",
+        "target": "Oman + GCC + export markets"
+      },
+      {
+        "search_cluster": "Industrial Dismantling",
+        "primary_intent": "Commercial project enquiry",
+        "target": "Oman + UAE + GCC"
+      },
+      {
+        "search_cluster": "Facilities/Yards",
+        "primary_intent": "Local discovery",
+        "target": "Oman + UAE"
+      },
+      {
+        "search_cluster": "ESG/Circular Economy",
+        "primary_intent": "Informational/corporate",
+        "target": "Oman + GCC + international"
+      },
+      {
+        "search_cluster": "Projects",
+        "primary_intent": "Trust/commercial validation",
+        "target": "Oman + GCC"
+      },
+      {
+        "search_cluster": "Insights/Knowledge",
+        "primary_intent": "Informational/topical authority",
+        "target": "Oman + GCC + international"
+      }
+    ]
+  },
+  "primary_keyword_master_list": {
+    "Core": [
+      "scrap metal Oman",
+      "metal scrap Oman",
+      "scrap metal company Oman",
+      "metal recycling Oman",
+      "scrap metal recycling Oman",
+      "scrap buyers Oman",
+      "industrial scrap Oman",
+      "scrap trading Oman",
+      "scrap processing Oman"
+    ],
+    "Ferrous": [
+      "ferrous scrap Oman",
+      "ferrous scrap buyers Oman",
+      "steel scrap Oman",
+      "steel scrap recycling Oman",
+      "HMS scrap Oman",
+      "heavy melting scrap Oman",
+      "steel recycling Oman"
+    ],
+    "Non-ferrous": [
+      "non ferrous scrap Oman",
+      "non-ferrous metal recycling Oman",
+      "non ferrous scrap buyers Oman"
+    ],
+    "Aluminium": [
+      "aluminium scrap Oman",
+      "aluminium scrap buyers Oman",
+      "aluminium recycling Oman",
+      "aluminium alloy ingots Oman",
+      "aluminium ingots Oman",
+      "aluminium manufacturing Oman"
+    ],
+    "Copper": [
+      "copper scrap Oman",
+      "copper scrap buyers Oman",
+      "copper recycling Oman",
+      "copper ingots Oman",
+      "copper recycling Sohar"
+    ],
+    "Brass": [
+      "brass scrap Oman",
+      "brass scrap buyers Oman",
+      "brass recycling Oman",
+      "brass ingots Oman"
+    ],
+    "Lead": [
+      "lead scrap Oman",
+      "lead recycling Oman",
+      "lead recycling Sohar",
+      "lead ingots Oman",
+      "refined lead ingots Oman",
+      "remelted lead ingots Oman",
+      "lead alloy ingots Oman"
+    ],
+    "Zinc/stainless": [
+      "zinc scrap Oman",
+      "zinc recycling Oman",
+      "stainless steel scrap Oman",
+      "stainless steel scrap buyers Oman"
+    ],
+    "Batteries": [
+      "battery recycling Oman",
+      "battery recycling Sohar",
+      "lead battery recycling Oman",
+      "battery processing Oman"
+    ],
+    "Dismantling": [
+      "industrial dismantling Oman",
+      "industrial demolition Oman",
+      "plant dismantling Oman",
+      "industrial decommissioning Oman",
+      "plant decommissioning Oman",
+      "factory dismantling Oman",
+      "industrial demolition contractor Oman"
+    ],
+    "Trading": [
+      "scrap metal trading Oman",
+      "metal trading Oman",
+      "ferrous scrap trading Oman",
+      "non ferrous scrap trading Oman",
+      "recycled metals Oman"
+    ],
+    "ESG": [
+      "sustainability Oman",
+      "recycling ESG Oman",
+      "recycling circular economy Oman",
+      "resource recovery Oman",
+      "sustainable recycling Oman",
+      "industrial sustainability Oman"
+    ],
+    "Future steel": [
+      "steel recycling Samail",
+      "steel plant Samail",
+      "steel manufacturing Oman",
+      "steel recycling Oman Samail steel project"
+    ]
+  },
+  "high_priority_commercial_keywords": [
+    {
+      "priority": "P1",
+      "keyword_topic": "scrap metal Oman",
+      "landing_page": "/scrap-metal-oman/"
+    },
+    {
+      "priority": "P1",
+      "keyword_topic": "scrap metal buyers Oman",
+      "landing_page": "/scrap-buyers-oman/"
+    },
+    {
+      "priority": "P1",
+      "keyword_topic": "metal recycling Oman",
+      "landing_page": "/metal-recycling-oman/"
+    },
+    {
+      "priority": "P1",
+      "keyword_topic": "industrial dismantling Oman",
+      "landing_page": "/industrialdismantling--oman/"
+    },
+    {
+      "priority": "P1",
+      "keyword_topic": "aluminium scrap Oman",
+      "landing_page": "/scrap-metal/aluminium/"
+    },
+    {
+      "priority": "P1",
+      "keyword_topic": "copper scrap Oman",
+      "landing_page": "/scrap-metal/copper/"
+    },
+    {
+      "priority": "P1",
+      "keyword_topic": "lead recycling Oman",
+      "landing_page": "/recycling/lead/ or approved lead page"
+    },
+    {
+      "priority": "P1",
+      "keyword_topic": "battery recycling Sohar",
+      "landing_page": "/battery-recycling-sohar/"
+    },
+    {
+      "priority": "P1",
+      "keyword_topic": "aluminium ingots Oman",
+      "landing_page": "/products/aluminium-ingots/"
+    },
+    {
+      "priority": "P1",
+      "keyword_topic": "lead ingots Oman",
+      "landing_page": "/products/lead-ingots/"
+    },
+    {
+      "priority": "P1",
+      "keyword_topic": "copper ingots Oman",
+      "landing_page": "/products/copper-ingots/"
+    },
+    {
+      "priority": "P1",
+      "keyword_topic": "brass ingots Oman",
+      "landing_page": "/products/brass-ingots/"
+    },
+    {
+      "priority": "P1",
+      "keyword_topic": "industrial demolition Oman",
+      "landing_page": "/industrialdemolition--oman/"
+    },
+    {
+      "priority": "P1",
+      "keyword_topic": "plant decommissioning Oman",
+      "landing_page": "/decommissioning-oman/"
+    },
+    {
+      "priority": "P1",
+      "keyword_topic": "steel recycling Oman",
+      "landing_page": "/steel-recycling-oman/"
+    },
+    {
+      "priority": "P2",
+      "keyword_topic": "steel recycling Samail",
+      "landing_page": "/facilities/samail-2027/"
+    },
+    {
+      "priority": "P2",
+      "keyword_topic": "metal recycling Sohar",
+      "landing_page": "/metal-recycling-sohar/"
+    },
+    {
+      "priority": "P2",
+      "keyword_topic": "scrap metal Sohar",
+      "landing_page": "/scrap-metal-sohar/"
+    },
+    {
+      "priority": "P2",
+      "keyword_topic": "scrap metal Salalah",
+      "landing_page": "/scrap-metal-salalah/"
+    },
+    {
+      "priority": "P2",
+      "keyword_topic": "scrap metal Nizwa",
+      "landing_page": "/scrap-metal-nizwa/"
+    },
+    {
+      "priority": "P2",
+      "keyword_topic": "scrap metal Duqm",
+      "landing_page": "/scrap-metal-duqm/"
+    }
+  ],
+  "homepage_seo": {
+    "seo_title": "Al Thail Group | Metal Recycling, Scrap Trading & Industrial Dismantling in Oman",
+    "h1": "Industrial Recycling, Metal Manufacturing & Dismantling in Oman",
+    "primary_topics": "metal recycling Oman; scrap metal Oman; metal manufacturing Oman; industrial dismantling Oman",
+    "secondary_topics": "resource recovery; non-ferrous metals, ferrous scrap; circular economy; ESG; Sohar, UAE",
+    "meta_description": "Al Thail Group of Companies operates across industrial recycling, scrap trading, metal manufacturing, resource recovery and dismantling in Oman and the UAE.",
+    "primary_ctas": "SELL YOUR SCRAP | BUY RECYCLED METALS | START AN INDUSTRIAL PROJECT",
+    "internal_links": "About; Our Business; Materials; Products; Facilities; Projects; Sustainability & ESG; Insights; Contact"
+  },
+  "about_us_seo": {
+    "seo_title": "About Al Thail Group | Oman Industrial Recycling & Resource Recovery",
+    "h1": "About Al Thail Group of Companies",
+    "primary_keywords": "Al Thail Oman; recycling company Oman; industrial group Oman; metal recycling company Oman",
+    "content_topics": "history from 1998; Oman roots; Oman & UAE presence; group evolution; recycling manufacturing trading, dismantling",
+    "internal_links": "Our Business; Facilities; Projects; ESG; Leadership; Contact"
+  },
+  "our_business_keyword_silo": [
+    {
+      "business_page": "Industrial Dismantling",
+      "primary_keyword": "industrial dismantling Oman",
+      "secondary_topics": "industrial demolition; plant dismantling decommissioning; factory dismantling"
+    },
+    {
+      "business_page": "Metal Recycling & Manufacturing",
+      "primary_keyword": "metal recycling Oman",
+      "secondary_topics": "secondary metals aluminium; copper brass; lead resource recovery"
+    },
+    {
+      "business_page": "Scrap Trading & Processing",
+      "primary_keyword": "scrap trading Oman",
+      "secondary_topics": "scrap buyers; scrap processing; ferrous; non-ferrous"
+    },
+    {
+      "business_page": "Scrap Processing",
+      "primary_keyword": "scrap processing Oman",
+      "secondary_topics": "sorting; shredding; shearing briquetting, material recovery"
+    },
+    {
+      "business_page": "Metal Manufacturing",
+      "primary_keyword": "metal manufacturing Oman",
+      "secondary_topics": "lead ingots; aluminium ingots; copper ingots; brass ingots; alloys"
+    }
+  ],
+  "materials_we_buy": {
+    "developer_rule": "only create a dedicated grade page when Al Thail actually purchases that grade and management approves the specification. Avoid thin pages created solely to capture keyword variants.",
+    "pages": [
+      {
+        "page": "Ferrous",
+        "primary_keyword": "ferrous scrap Oman",
+        "supporting_terms": "steel scrap; HMS; ferrous scrap buyers"
+      },
+      {
+        "page": "Non-ferrous",
+        "primary_keyword": "non ferrous scrap Oman",
+        "supporting_terms": "non-ferrous scrap buyers; metal scrap"
+      },
+      {
+        "page": "Aluminium",
+        "primary_keyword": "aluminium scrap Oman",
+        "supporting_terms": "aluminium scrap buyers; aluminium recycling"
+      },
+      {
+        "page": "Copper",
+        "primary_keyword": "copper scrap Oman",
+        "supporting_terms": "copper scrap buyers; copper recycling"
+      },
+      {
+        "page": "Brass",
+        "primary_keyword": "brass scrap Oman",
+        "supporting_terms": "brass scrap buyers; brass recycling"
+      },
+      {
+        "page": "Lead",
+        "primary_keyword": "lead scrap Oman",
+        "supporting_terms": "lead recycling lead scrap buyers"
+      },
+      {
+        "page": "Zinc",
+        "primary_keyword": "zinc scrap Oman",
+        "supporting_terms": "zinc scrap buyers; zinc recycling"
+      },
+      {
+        "page": "Stainless",
+        "primary_keyword": "stainless steel scrap Oman",
+        "supporting_terms": "stainless scrap buyers"
+      },
+      {
+        "page": "Cables",
+        "primary_keyword": "scrap cable Oman",
+        "supporting_terms": "copper cable recycling; cable scrap"
+      },
+      {
+        "page": "Motors",
+        "primary_keyword": "electric motor scrap Oman",
+        "supporting_terms": "motor recycling non-ferrous recovery"
+      },
+      {
+        "page": "Batteries",
+        "primary_keyword": "battery recycling Oman",
+        "supporting_terms": "battery recycling Sohar; lead recovery"
+      },
+      {
+        "page": "Industrial Scrap",
+        "primary_keyword": "industrial scrap Oman",
+        "supporting_terms": "factory scrap; manufacturing scrap"
+      },
+      {
+        "page": "Demolition Scrap",
+        "primary_keyword": "demolition scrap Oman",
+        "supporting_terms": "construction scrap; structural scrap"
+      }
+    ]
+  },
+  "product_seo_silo": [
+    {
+      "product_page": "Lead Ingots",
+      "primary_keyword": "lead ingots Oman"
+    },
+    {
+      "product_page": "Remelted Lead",
+      "primary_keyword": "remelted lead ingots Oman"
+    },
+    {
+      "product_page": "Refined Lead",
+      "primary_keyword": "refined lead ingots Oman"
+    },
+    {
+      "product_page": "Lead Alloys",
+      "primary_keyword": "lead alloy ingots Oman"
+    },
+    {
+      "product_page": "Aluminium Ingots",
+      "primary_keyword": "aluminium ingots Oman"
+    },
+    {
+      "product_page": "Aluminium 6063",
+      "primary_keyword": "aluminium 6063 Oman"
+    },
+    {
+      "product_page": "Aluminium ADC12",
+      "primary_keyword": "ADC12 aluminium Oman"
+    },
+    {
+      "product_page": "Aluminium 3105",
+      "primary_keyword": "aluminium 3105 Oman"
+    },
+    {
+      "product_page": "Copper Ingots",
+      "primary_keyword": "copper ingots Oman"
+    },
+    {
+      "product_page": "Brass Ingots",
+      "primary_keyword": "brass ingots Oman"
+    },
+    {
+      "product_page": "Custom Alloys",
+      "primary_keyword": "custom aluminium alloys Oman/custom metal alloys Oman"
+    },
+    {
+      "product_page": "Future Steel",
+      "primary_keyword": "steel products Oman / steel recycling Samail"
+    }
+  ],
+  "location_seo": {
+    "guidelines": "Create location pages only when there is a genuine service/facility connection. Each page should contain unique facility information, services, materials, photographs, directions/contact information and relevant project evidence. Do not mass-produce near-identical location pages.",
+    "oman_locations": [
+      {
+        "location": "Muscat",
+        "keyword_clusters": "scrap metal Muscat; scrap buyers Muscat; metal recycling Muscat; industrial scrap Muscat"
+      },
+      {
+        "location": "Sohar",
+        "keyword_clusters": "scrap metal Sohar; metal recycling Sohar; battery recycling Sohar; lead recycling Sohar aluminium recycling Sohar"
+      },
+      {
+        "location": "Salalah",
+        "keyword_clusters": "scrap metal Salalah; scrap buyers Salalah; metal recycling Salalah"
+      },
+      {
+        "location": "Nizwa",
+        "keyword_clusters": "scrap metal Nizwa; scrap buyers Nizwa; metal recycling Nizwa"
+      },
+      {
+        "location": "Duqm",
+        "keyword_clusters": "scrap metal Duqm; industrial scrap Duqm; scrap buyers Duqm"
+      },
+      {
+        "location": "Samail",
+        "keyword_clusters": "steel recycling Samail; steel plant Samail; steel manufacturing Samail"
+      },
+      {
+        "location": "Misfah",
+        "keyword_clusters": "scrap yard Misfah; scrap metal Misfah"
+      },
+      {
+        "location": "Jifnain",
+        "keyword_clusters": "scrap yard Jifnain; scrap metal Jifnain"
+      },
+      {
+        "location": "Ghala",
+        "keyword_clusters": "scrap yard Ghala; scrap metal Ghala"
+      },
+      {
+        "location": "Gadafan",
+        "keyword_clusters": "scrap yard Gadafan; scrap metal Gadafan"
+      },
+      {
+        "location": "OHI",
+        "keyword_clusters": "OHI scrap yard; scrap metal OHI"
+      }
+    ]
+  },
+  "uae_seo": {
+    "guidelines": "The UAE section should be built around verified company/facility information. Do not publish UAE location pages until the exact operating entities, addresses, services and materials are confirmed.",
+    "clusters": [
+      {
+        "cluster": "UAE core",
+        "keywords_to_develop_after_verification": "scrap metal UAE; metal recycling UAE; scrap buyers UAE; industrial scrap UAE"
+      },
+      {
+        "cluster": "Abu Dhabi",
+        "keywords_to_develop_after_verification": "scrap metal Abu Dhabi; scrap buyers Abu Dhabi; metal recycling Abu Dhabi"
+      },
+      {
+        "cluster": "Dubai",
+        "keywords_to_develop_after_verification": "scrap metal Dubai; scrap buyers Dubai; metal recycling Dubai"
+      },
+      {
+        "cluster": "Industrial services",
+        "keywords_to_develop_after_verification": "industrial dismantling UAE; industrial demolition UAE; plant decommissioning UAE"
+      }
+    ]
+  },
+  "gcc_expansion_keyword_framework": {
+    "guidelines": "Do not create hundreds of GCC pages immediately. First establish Oman topical authority, then build verified regional landing pages around real commercial coverage.",
+    "markets": [
+      {
+        "market": "UAE",
+        "example_clusters": "scrap metal UAE; metal recycling UAE; industrial dismantling UAE"
+      },
+      {
+        "market": "Saudi Arabia",
+        "example_clusters": "scrap metal Saudi Arabia; metal recycling Saudi Arabia; industrial scrap Saudi Arabia"
+      },
+      {
+        "market": "Qatar",
+        "example_clusters": "scrap metal Qatar; metal recycling Qatar; industrial scrap Qatar"
+      },
+      {
+        "market": "Kuwait",
+        "example_clusters": "scrap metal Kuwait; metal recycling Kuwait; industrial scrap Kuwait"
+      },
+      {
+        "market": "Bahrain",
+        "example_clusters": "scrap metal Bahrain; metal recycling Bahrain industrial scrap Bahrain"
+      },
+      {
+        "market": "GCC general",
+        "example_clusters": "GCC metal recycling; GCC scrap trading; GCC industrial recycling"
+      }
+    ]
+  },
+  "project_seo": [
+    {
+      "project_page_element": "Project title",
+      "seo_requirement": "Use the actual project name where publication is permitted."
+    },
+    {
+      "project_page_element": "Location",
+      "seo_requirement": "City + country."
+    },
+    {
+      "project_page_element": "Industry",
+      "seo_requirement": "Only verified industry sector."
+    },
+    {
+      "project_page_element": "Scope",
+      "seo_requirement": "Dismantling/demolition // decommissioning/recycling/recovery."
+    },
+    {
+      "project_page_element": "Materials",
+      "seo_requirement": "Verified recovered material categories."
+    },
+    {
+      "project_page_element": "Outcome",
+      "seo_requirement": "Evidence-based project outcome."
+    },
+    {
+      "project_page_element": "Images",
+      "seo_requirement": "Unique project photography with descriptive filenames and alt text."
+    },
+    {
+      "project_page_element": "Internal links.",
+      "seo_requirement": "Relevant service + facility + material pages."
+    },
+    {
+      "project_page_element": "Schema",
+      "seo_requirement": "Use appropriate structured data; do not invent review/rating data."
+    }
+  ],
+  "insights_and_knowledge_centre_keywords": [
+    {
+      "topic_cluster": "Metal recycling",
+      "article_ideas": "What is metal recycling?; how scrap metal is processed; benefits of secondary metals"
+    },
+    {
+      "topic_cluster": "Aluminium",
+      "article_ideas": "types of aluminium scrap; aluminium recycling process; recycled aluminium ingots"
+    },
+    {
+      "topic_cluster": "Copper",
+      "article_ideas": "types of copper scrap; copper recycling process; copper recovery"
+    },
+    {
+      "topic_cluster": "Lead",
+      "article_ideas": "lead recycling process; remelted vs refined lead; lead alloy manufacturing"
+    },
+    {
+      "topic_cluster": "Batteries",
+      "article_ideas": "battery recycling process; lead battery recycling; responsible battery recovery"
+    },
+    {
+      "topic_cluster": "Ferrous",
+      "article_ideas": "HMS scrap explained ferrous vs non-ferrous scrap; steel scrap recycling"
+    },
+    {
+      "topic_cluster": "Dismantling",
+      "article_ideas": "industrial dismantling process; plant decommissioning; industrial demolition planning"
+    },
+    {
+      "topic_cluster": "Circular economy",
+      "article_ideas": "what is circular economy; resource recovery; metals circular economy"
+    },
+    {
+      "topic_cluster": "Oman",
+      "article_ideas": "recycling in Oman industrial resource recovery in Oman; local value creation"
+    },
+    {
+      "topic_cluster": "ESG",
+      "article_ideas": "ESG in recycling; sustainability in metal recycling; responsible resource recovery"
+    }
+  ],
+  "internal_linking_strategy": {
+    "guidelines": "The developer must implement a deliberate topic-cluster structure. Every major commercial page should receive internal links from relevant high-authority pages, and every content article should link back to a commercial/service page where natural.",
+    "links": [
+      {
+        "hub": "Home",
+        "link_to": "All three business pillars; key materials; products; facilities projects; ESG"
+      },
+      {
+        "hub": "Scrap hub",
+        "link_to": "All material categories + Sell Your Scrap"
+      },
+      {
+        "hub": "Product hub",
+        "link_to": "All products + Buy Recycled Metals"
+      },
+      {
+        "hub": "Dismantling hub",
+        "link_to": "Services + Projects + Start a Project"
+      },
+      {
+        "hub": "Facilities hub",
+        "link_to": "Each verified location + relevant services"
+      },
+      {
+        "hub": "Projects hub",
+        "link_to": "Service pages + facilities + materials"
+      },
+      {
+        "hub": "ESG hub",
+        "link_to": "Circular economy + facilities + projects + insights"
+      },
+      {
+        "hub": "Insights",
+        "link_to": "Relevant service/product/material pages"
+      }
+    ]
+  },
+  "on_page_rules_for_every_page": [
+    {
+      "element": "URL",
+      "rule": "Short, readable, descriptive, lowercase, hyphen-separated."
+    },
+    {
+      "element": "Title tag",
+      "rule": "Unique; describe page and main intent; avoid keyword stuffing."
+    },
+    {
+      "element": "H1",
+      "rule": "One clear primary topic."
+    },
+    {
+      "element": "H2/H3",
+      "rule": "Use natural subtopics and questions."
+    },
+    {
+      "element": "Body content",
+      "rule": "Original, useful, specific to Al Thail."
+    },
+    {
+      "element": "Images",
+      "rule": "Unique images where possible; descriptive filenames; accurate alt text."
+    },
+    {
+      "element": "CTA",
+      "rule": "One primary commercial action relevant to page."
+    },
+    {
+      "element": "Internal links.",
+      "rule": "Use descriptive anchor text."
+    },
+    {
+      "element": "Canonical",
+      "rule": "Self-canonical unless a documented reason exists otherwise."
+    },
+    {
+      "element": "Indexing",
+      "rule": "Index valuable pages, avoid indexable thin/filterduplicate /URLs."
+    }
+  ],
+  "technical_seo_checklist_for_developer": [
+    {
+      "area": "HTTPS",
+      "implementation": "Entire website served securely."
+    },
+    {
+      "area": "Mobile-first",
+      "implementation": "Responsive layout and equivalent core content on mobile."
+    },
+    {
+      "area": "Core Web Vitals",
+      "implementation": "Optimise performance, layout stability and interaction responsiveness."
+    },
+    {
+      "area": "XML sitemap",
+      "implementation": "Generate and submit current canonical URLs."
+    },
+    {
+      "area": "Robots.txt",
+      "implementation": "Allow crawling of valuable public content, block only what should not be crawled."
+    },
+    {
+      "area": "Canonical",
+      "implementation": "Implement correctly across page templates."
+    },
+    {
+      "area": "301 redirects",
+      "implementation": "Map all important old URLs to the most relevant new URL."
+    },
+    {
+      "area": "404",
+      "implementation": "Useful branded 404 with navigation and search/CTA."
+    },
+    {
+      "area": "Breadcrumbs",
+      "implementation": "Implement visible breadcrumbs on deep pages."
+    },
+    {
+      "area": "Schema",
+      "implementation": "Use valid, page-relevant structured data."
+    },
+    {
+      "area": "Open Graph",
+      "implementation": "Unique title, description and image for share previews."
+    },
+    {
+      "area": "Images",
+      "implementation": "Compressed modern formats, dimensions specified, lazy loading where appropriate."
+    },
+    {
+      "area": "Search Console",
+      "implementation": "Set up, verify domain, monitor indexing and performance."
+    },
+    {
+      "area": "Analytics",
+      "implementation": "Track organic leads, calls, WhatsApp, formsdownloads , and RFQs."
+    }
+  ],
+  "structured_data": [
+    {
+      "schema": "Organization",
+      "use": "Group identity, legal/brand information and corporate relationships where supported."
+    },
+    {
+      "schema": "LocalBusiness",
+      "use": "Only for genuine local facility/business entities with accurate information."
+    },
+    {
+      "schema": "Product",
+      "use": "Product pages where product markup is appropriate and data is accurate."
+    },
+    {
+      "schema": "Service",
+      "use": "Relevant service pages where supported."
+    },
+    {
+      "schema": "Article",
+      "use": "Insights/knowledge articles."
+    },
+    {
+      "schema": "BreadcrumbList",
+      "use": "Deep page navigation."
+    },
+    {
+      "schema": "WebSite",
+      "use": "Site identity and search-related context where applicable."
+    },
+    {
+      "schema": "Job Posting",
+      "use": "current vacancies if implemented."
+    },
+    {
+      "schema": "FAQPage",
+      "use": "Do not promise an FAQ rich result. Use structured FAQ content only where useful and eligible; Google's FAQ rich-result documentation was removed in 2026."
+    }
+  ],
+  "ai_search_geo_requirements": {
+    "guidelines": "Do not treat GEO/AEO as a separate trick. Build the site so search engines and AI systems can understand the company, services, locations, products, projects and evidence clearly. Google's current guidance says normal SEO remains important for generative AI search experiences and emphasizes unique, useful content.",
+    "actions": [
+      {
+        "requirement": "Entity clarity",
+        "developer_content_action": "State clearly who Al Thail is, what it does and where it operates."
+      },
+      {
+        "requirement": "Answer-first sections",
+        "developer_content_action": "Answer important customer questions directly in concise paragraphs."
+      },
+      {
+        "requirement": "Unique evidence",
+        "developer_content_action": "Use original facility, project and manufacturing information."
+      },
+      {
+        "requirement": "Definitions",
+        "developer_content_action": "Explain material categories, processes and products clearly."
+      },
+      {
+        "requirement": "Project evidence",
+        "developer_content_action": "Create detailed, unique case studies."
+      },
+      {
+        "requirement": "Location evidence",
+        "developer_content_action": "Give real facility/service information, not doorway pages"
+      },
+      {
+        "requirement": "Structured data",
+        "developer_content_action": "Use relevant valid schema and keep it consistent with visible content."
+      },
+      {
+        "requirement": "Freshness",
+        "developer_content_action": "Show dates on news, projects, reports and metrics where appropriate."
+      },
+      {
+        "requirement": "Authority",
+        "developer_content_action": "Build deep topical coverage rather than thousands of thin keyword pages."
+      }
+    ]
+  },
+  "local_seo_google_business_profile": {
+    "guidelines": "The website and each genuine operating location should maintain consistent business information. Facility names, addresses, phone numbers, categories, opening information and service descriptions must match approved company records.",
+    "items": [
+      {
+        "item": "NAP",
+        "requirement": "Name, address and phone consistency across website and approved business listings."
+      },
+      {
+        "item": "Location page",
+        "requirement": "Unique page for genuine location/service presence."
+      },
+      {
+        "item": "Map",
+        "requirement": "Interactive map with accurate coordinates."
+      },
+      {
+        "item": "Photos",
+        "requirement": "Current real facility photographs."
+      },
+      {
+        "item": "Services",
+        "requirement": "Only services genuinely offered at that location."
+      },
+      {
+        "item": "Reviews",
+        "requirement": "Use authentic customer reviews only; never manufacture or incentivise misleading reviews."
+      },
+      {
+        "item": "Local content",
+        "requirement": "Projects and operational information relevant to that location."
+      }
+    ]
+  },
+  "content_depth_and_quality": {
+    "guidelines": "Do not set arbitrary word counts as the main SEO objective. A page should be as comprehensive as required to satisfy the user's commercial or informational intent. Avoid repeating the same paragraphs across Oman, city and material pages. Google's current spam guidance continues to discourage low-value, copied or cookie-cutter content.",
+    "good": [
+      "Original Al Thail facility information",
+      "Actual project evidence",
+      "Verified grades and products",
+      "Useful processing explanations",
+      "Unique location details",
+      "Evidence-backed ESG metrics",
+      "Helpful educational articles"
+    ],
+    "avoid": [
+      "Copied competitor text",
+      "Generic project descriptions",
+      "Invented technical specifications",
+      "Keyword stuffing",
+      "Near-identical city pages",
+      "Unsupported green claims",
+      "AI-generated filler without added value"
+    ]
+  },
+  "content_keyword_governance": [
+    {
+      "status": "VERIFIED",
+      "meaning": "Supported by approved Al Thail source/record."
+    },
+    {
+      "status": "MANAGEMENT VERIFICATION REQUIRED",
+      "meaning": "Needs confirmation before publication."
+    },
+    {
+      "status": "TECHNICAL VERIFICATION REQUIRED",
+      "meaning": "Production/QC/engineering confirmation required."
+    },
+    {
+      "status": "LEGAL/COMPLIANCE REVIEW",
+      "meaning": "Claim or regulatory sensitivity requires review."
+    },
+    {
+      "status": "FUTURE",
+      "meaning": "Planned project or future capability; never present as current."
+    },
+    {
+      "status": "PUBLISHED",
+      "meaning": "Approved and live; retain last-review date."
+    }
+  ],
+  "12_month_seo_kpi_dashboard": [
+    {
+      "kpi": "Organic visibility",
+      "track": "Impressions, clicks, CTR, average position by page/topic."
+    },
+    {
+      "kpi": "Keyword coverage",
+      "track": "Number of target topics with indexed dedicated pages."
+    },
+    {
+      "kpi": "Local visibility",
+      "track": "Oman location queries and local discovery."
+    },
+    {
+      "kpi": "Commercial leads",
+      "track": "Scrap quotation forms, metal RFQs, project enquiries."
+    },
+    {
+      "kpi": "Calls",
+      "track": "Organic phone-call conversions."
+    },
+    {
+      "kpi": "WhatsApp",
+      "track": "Organic WhatsApp enquiry conversions."
+    },
+    {
+      "kpi": "Indexation",
+      "track": "Valid indexed pages, excluded pages and errors."
+    },
+    {
+      "kpi": "Technical health",
+      "track": "Core Web Vitals, crawl/indexation issues, broken links."
+    },
+    {
+      "kpi": "Content",
+      "track": "Organic traffic and conversions by article/topic cluster."
+    },
+    {
+      "kpi": "AI search visibility",
+      "track": "Track branded/entity mentions and referral/visibility signals where measurable; do not promise a ranking metric."
+    }
+  ],
+  "developer_handover_required_deliverables": [
+    {
+      "deliverable": "Keyword mapping",
+      "must_be_provided": "Every indexable page mapped to one primary topic + secondary cluster."
+    },
+    {
+      "deliverable": "URL map",
+      "must_be_provided": "Old URL new URL redirect mapping."
+    },
+    {
+      "deliverable": "SEO fields",
+      "must_be_provided": "Editable title, meta description, canonical, OG title/description/image."
+    },
+    {
+      "deliverable": "Heading system",
+      "must_be_provided": "Editable H1/H2/H3 structure."
+    },
+    {
+      "deliverable": "Alt text",
+      "must_be_provided": "Editable image alt text"
+    },
+    {
+      "deliverable": "Schema",
+      "must_be_provided": "Templatebased -valid structured data."
+    },
+    {
+      "deliverable": "Sitemap",
+      "must_be_provided": "XML sitemap generated from canonical indexable pages."
+    },
+    {
+      "deliverable": "Robots",
+      "must_be_provided": "Production robots.txt."
+    },
+    {
+      "deliverable": "Analytics",
+      "must_be_provided": "GA4/approved analytics + Search Console + conversion events."
+    },
+    {
+      "deliverable": "CMS",
+      "must_be_provided": "SEO fields editable by authorised staff."
+    },
+    {
+      "deliverable": "Redirect manager",
+      "must_be_provided": "Ability to manage 301 redirects."
+    },
+    {
+      "deliverable": "Reporting",
+      "must_be_provided": "Monthly SEO dashboard with organic leads and technical health."
+    }
+  ],
+  "final_priority": {
+    "what_the_developer_must_understand": [
+      "1. Build the information architecture around real business services, materials, products, facilities and projects.",
+      "2. Make Oman the primary geographic authority before aggressive GCC expansion.",
+      "3. Create dedicated pages only where Al Thail has real capability, supply, purchasing or service relevance.",
+      "4. Make every important page commercially useful and connected to a clear CTA.",
+      "5. Use original Al Thail evidence facilities, projects, processes, products and people to create differentiation.",
+      "6. Keep all technical specifications, certifications, ESG metrics, capacities and future projects under the required verification workflow.",
+      "7. Build for Google Search, local discovery and AI search through the same foundation: useful, original, technically sound content."
+    ],
+    "core_seo_objective": "when a customer in Oman or the GCC searches for a material, recycling service, industrial dismantling service, facility, recycled metal product or related industrial topic that Al Thail genuinely serves, the website should have a specific, authoritative and conversion-ready page capable of answering that intent.",
+    "final_note": "This document is an implementation brief, not a ranking guarantee."
+  }
+}

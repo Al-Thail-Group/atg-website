@@ -1,0 +1,198 @@
+{
+  "document_info": {
+    "title": "AL THAIL GROUP OF COMPANIES - QUALITY, HSE & CERTIFICATIONS WEBSITE CONTENT",
+    "type": "Developer Copy-Paste Master Content (Structure & Slots)",
+    "period": "2026-2027",
+    "tagline": "FROM SCRAP TO SKY",
+    "status": "STRUCTURE DRAFT - ALL QUALITY PROCESSES, TEST METHODS, HSE STATISTICS, CERTIFICATE NUMBERS / SCOPES / ISSUING BODIES / EXPIRY DATES AND TRACEABILITY CLAIMS REQUIRE QUALITY + HSE + MANAGEMENT VERIFICATION BEFORE PUBLICATION."
+  },
+  "confirmed_directions": {
+    "visual_direction": "Green mockup approved (Main Theme.png): light industrial style, green accent. Process/flow diagrams in the green system. Certificate display is factual, not decorative.",
+    "url_architecture": "SILOED. Hub at /quality/. Sub-pages: /quality/quality-testing/, /quality/hse/, /quality/certifications/, /quality/traceability/. Top-level nav 'Quality'. Note: file4/file7 also list HSE and Certifications under About sub-nav - resolve to a SINGLE canonical home under /quality/ with a cross-link from About, not duplicate pages.",
+    "h1_policy": "KEYWORD H1 (e.g. 'Quality Control & Material Testing at Al Thail'). 'FROM SCRAP TO SKY' as eyebrow only.",
+    "content_status": "Structure, process flows, field lists, CMS model and verification checklist only. Narrative, statistics and certificate data to be supplied later."
+  },
+  "page_purpose_and_source_control": {
+    "purpose": "Give commercial buyers, project clients and auditors a single, credible view of how Al Thail controls incoming material, production, safety and traceability, and where its certifications stand.",
+    "control_rule": "DO NOT PUBLISH A CERTIFICATION LOGO, CERTIFICATE NUMBER, SCOPE OR CLAIM UNTIL A CURRENT CERTIFICATE IS VERIFIED. Do not publish HSE statistics until HSE confirms them. Do not describe a quality or traceability control that is not actually performed.",
+    "iso_vs_esg_note": "ISO certification is not ESG certification. This section owns ISO/permit/licence data; the Sustainability section (file12) references it by link only.",
+    "certifications_status_note": "Existing company material references ISO 9001, ISO 14001 and ISO 45001. These are NOT confirmed as current. Treat every certificate as MANAGEMENT VERIFICATION REQUIRED until Quality/HSE provides certificate number, scope, issuing body, issue date and expiry date."
+  },
+  "quality_hub": {
+    "suggested_url": "/quality/",
+    "eyebrow": "QUALITY & HSE",
+    "h1_keyword": "Quality, Safety & Traceability at Al Thail - Recycling & Metal Manufacturing",
+    "seo_title": "Quality Control, HSE & Certifications | Al Thail Group Oman",
+    "meta_description": "How Al Thail controls material quality, production, health & safety and traceability across its recycling, manufacturing and industrial dismantling operations in Oman.",
+    "primary_keyword": "quality control metal recycling Oman",
+    "secondary_keywords": ["HSE recycling Oman", "ISO certified recycling Oman", "material traceability Oman", "quality testing metal Oman"],
+    "intro_slot": "SLOT: 2-3 sentences. Structured quality, inspection, safety and environmental processes appropriate to each activity, supported by current approved policies and certifications.",
+    "hub_components": [
+      "Hero (eyebrow, keyword H1, intro slot)",
+      "4 sub-section cards: Quality & Testing / HSE / Certifications / Traceability",
+      "Quality flow diagram (see quality_testing_flow)",
+      "Certifications strip (renders only verified, current certificates; otherwise hidden)",
+      "HSE commitment statement slot",
+      "Related: Our Products, Facilities, Projects, Sustainability & ESG",
+      "Final CTA band"
+    ],
+    "primary_cta": "CONTACT AL THAIL",
+    "secondary_cta": "REQUEST A METAL QUOTATION"
+  },
+  "quality_testing_page": {
+    "url": "/quality/quality-testing/",
+    "h1_keyword": "Quality Control & Material Testing at Al Thail",
+    "primary_keyword": "metal quality testing Oman",
+    "quality_testing_flow": [
+      "INCOMING INSPECTION",
+      "MATERIAL SORTING",
+      "MATERIAL SEGREGATION",
+      "PRODUCTION / PROCESS CONTROLS",
+      "SAMPLING",
+      "CHEMICAL ANALYSIS",
+      "BATCH TRACEABILITY",
+      "QUALITY TESTING",
+      "FINAL INSPECTION",
+      "CERTIFICATE OF ANALYSIS",
+      "PACKING",
+      "DISPATCH"
+    ],
+    "content_slots": [
+      {"topic": "Incoming material control", "slot": "SLOT (VERIFY): how incoming scrap is inspected, graded and segregated."},
+      {"topic": "Production / process controls", "slot": "SLOT (VERIFY): controls applied during melting/refining/alloying/casting - only where performed."},
+      {"topic": "Sampling & chemical analysis", "slot": "SLOT (QC VERIFY): sampling method, analysis technique (e.g. spectrometer) - only if actually used."},
+      {"topic": "Batch identification & traceability", "slot": "SLOT (VERIFY): how batches are identified and records kept - link to /quality/traceability/."},
+      {"topic": "Final inspection & Certificate of Analysis", "slot": "SLOT (QC VERIFY): what is checked, whether a CoA is issued and for which products."},
+      {"topic": "Packing & dispatch", "slot": "SLOT: marking, packaging and dispatch documentation."}
+    ],
+    "rule": "Each flow step is shown only if that control is genuinely performed. Do not present an aspirational quality system as current."
+  },
+  "hse_page": {
+    "url": "/quality/hse/",
+    "h1_keyword": "Health, Safety & Environment (HSE) at Al Thail",
+    "primary_keyword": "HSE recycling Oman",
+    "secondary_keywords": ["industrial safety Oman", "permit to work Oman", "method statement dismantling Oman"],
+    "hse_pillars": [
+      "Safety first culture",
+      "Risk assessment",
+      "Permit to work",
+      "Method statements",
+      "PPE",
+      "Training",
+      "Emergency response",
+      "Incident management",
+      "Environmental controls",
+      "Continuous improvement"
+    ],
+    "content_slots": [
+      {"topic": "HSE policy", "slot": "SLOT: publish only the current approved HSE policy statement (link to signed policy document)."},
+      {"topic": "Project HSE", "slot": "SLOT (VERIFY): risk assessment / method statement / permit-to-work approach for dismantling & decommissioning projects - link to file8 / file9."},
+      {"topic": "Facility HSE", "slot": "SLOT (VERIFY): facility-level controls - link to facility pages."},
+      {"topic": "Training & competence", "slot": "SLOT (HR/HSE VERIFY): training programmes actually run."},
+      {"topic": "HSE performance", "slot": "SLOT (HSE VERIFICATION REQUIRED): only publish LTIFR/TRIFR or similar statistics that HSE confirms, with reporting period. Otherwise omit entirely - do NOT show 'DATA TO BE PROVIDED' here."}
+    ],
+    "regulatory_note": "The existing HSE policy cites MECA and OSHA references. Confirm current wording and regulatory references with HSE/Legal before publication."
+  },
+  "certifications_page": {
+    "url": "/quality/certifications/",
+    "h1_keyword": "Certifications & Compliance - Al Thail Group",
+    "primary_keyword": "ISO certified recycling company Oman",
+    "secondary_keywords": ["ISO 9001 Oman recycling", "ISO 14001 Oman", "ISO 45001 Oman"],
+    "display_rule": "The page renders ONLY certificates with a complete, verified record (below). If none are verified at launch, the page states that certifications are being confirmed and provides a contact route - it does NOT show placeholder logos.",
+    "certificate_record_fields": [
+      "Certification name / standard",
+      "Certificate number",
+      "Scope of certification (exact wording from certificate)",
+      "Issuing body / registrar",
+      "Accreditation body",
+      "Issue date",
+      "Expiry date",
+      "Covered site(s) / entity",
+      "Certificate PDF (upload)",
+      "Verification status (Draft / Verified / Published)",
+      "Owner (Quality / HSE)",
+      "Last verified date"
+    ],
+    "candidate_certificates_VERIFY": [
+      {"standard": "ISO 9001 (Quality Management)", "status": "MANAGEMENT VERIFICATION REQUIRED"},
+      {"standard": "ISO 14001 (Environmental Management)", "status": "MANAGEMENT VERIFICATION REQUIRED"},
+      {"standard": "ISO 45001 (Occupational Health & Safety)", "status": "MANAGEMENT VERIFICATION REQUIRED"}
+    ],
+    "other_credentials": "Permits, licences, product certifications, environmental approvals and trade memberships each follow the same record structure and the same 'verified or not shown' rule. Battery-recycling permits/licences: see file2 section 8 controls.",
+    "expiry_control": "CMS flags certificates approaching expiry; an expired certificate is automatically unpublished and the owner alerted."
+  },
+  "traceability_page": {
+    "url": "/quality/traceability/",
+    "h1_keyword": "Material Traceability & Responsible Material Management",
+    "primary_keyword": "material traceability recycling Oman",
+    "lifecycle_flow": [
+      "SOURCE",
+      "COLLECTION",
+      "INSPECTION",
+      "SORTING",
+      "PROCESSING",
+      "STORAGE",
+      "BATCH IDENTIFICATION",
+      "QUALITY TESTING",
+      "MANUFACTURING",
+      "DISPATCH"
+    ],
+    "cms_data_object_schema": [
+      "Material / Product ID",
+      "Grade",
+      "Source category",
+      "Processing location",
+      "Batch",
+      "Production date",
+      "QC status",
+      "Document status",
+      "Approval owner",
+      "Last updated"
+    ],
+    "content_slots": [
+      {"topic": "Current traceability practice", "slot": "SLOT (VERIFY): what is recorded today - batch records, CoA linkage, source categorisation."},
+      {"topic": "Responsible sourcing", "slot": "SLOT (VERIFY): approved supplier / source controls."},
+      {"topic": "Future digital traceability", "slot": "SLOT: state intent to develop digital traceability where technically feasible - clearly future-tense (file4 section 16)."}
+    ]
+  },
+  "cms_data_model": {
+    "certificate": "See certificate_record_fields above; single collection reused wherever a certificate is referenced (facility pages, product pages, footer).",
+    "policy_document": ["Name", "Type (HSE / Quality / Ethics / Environmental)", "Summary", "Document file", "Approved for publication (bool)", "Owner", "Last reviewed", "Next review"],
+    "quality_process_step": ["Name", "Description", "Applies to (Scrap / Production / Project)", "Performed (bool)", "Owner", "Last verified"],
+    "hse_statistic": ["Metric", "Value", "Unit", "Reporting period", "HSE approved (bool)", "Publish (bool)"]
+  },
+  "seo_faqs": [
+    {"question": "Is Al Thail ISO certified?", "answer_slot": "SLOT (VERIFY): state only certifications with a current verified certificate; otherwise say certifications are being confirmed."},
+    {"question": "How does Al Thail control the quality of its recycled metals?", "answer_slot": "SLOT: summarise incoming inspection -> production controls -> sampling & analysis -> final inspection -> CoA, for controls actually performed."},
+    {"question": "Does Al Thail issue a Certificate of Analysis?", "answer_slot": "SLOT (QC VERIFY): confirm by product."},
+    {"question": "How does Al Thail manage health and safety on dismantling projects?", "answer_slot": "SLOT: risk assessment, method statements, permit to work, PPE, training, emergency response - link to HSE page."},
+    {"question": "Can Al Thail trace where recovered material came from?", "answer_slot": "SLOT (VERIFY): describe current batch identification and record-keeping."}
+  ],
+  "final_cta": {
+    "heading": "CONTROLLED MATERIAL. CONTROLLED PROCESS. CONTROLLED CLAIMS.",
+    "ctas": ["REQUEST A METAL QUOTATION", "START AN INDUSTRIAL PROJECT", "VIEW OUR FACILITIES", "CONTACT AL THAIL"]
+  },
+  "management_verification_checklist": [
+    "Provide current ISO 9001 / 14001 / 45001 certificates: number, scope wording, issuing body, accreditation body, issue & expiry dates, covered sites.",
+    "Provide any other permits, licences, product certifications, environmental approvals and their expiry dates.",
+    "Confirm which quality-process steps are genuinely performed and where (scrap vs production vs project).",
+    "Confirm sampling and chemical-analysis methods and equipment.",
+    "Confirm whether a Certificate of Analysis is issued, and for which products.",
+    "HSE to confirm the current HSE policy wording and regulatory references (MECA / OSHA / other).",
+    "HSE to confirm any performance statistics and reporting period - or confirm none are to be published.",
+    "Confirm current batch identification and traceability practice.",
+    "Legal review of any compliance / regulatory statements.",
+    "Assign Quality and HSE owners and review dates to every record; enable expiry alerts on certificates."
+  ],
+  "developer_implementation_notes": [
+    "Single 'certificate' CMS collection, reused by relation on facility pages, product pages and the footer; the certifications page is just a filtered view of it.",
+    "Certificate rendering is gated on a complete verified record AND a non-expired date; expired = auto-unpublish + owner alert.",
+    "Never ship placeholder certification logos. If nothing is verified at launch, the page shows a short 'being confirmed' statement.",
+    "Quality and traceability flow diagrams render step-by-step from CMS 'performed' flags - unperformed steps are omitted, not greyed out.",
+    "HSE statistics: publish only HSE-approved values with a period; if none, the performance block does not render at all.",
+    "Consolidate HSE and Certifications to a single canonical URL under /quality/; About links to them, does not duplicate them.",
+    "Keyword H1 on every page; 'FROM SCRAP TO SKY' as eyebrow only.",
+    "Green mockup visual system for diagrams and section styling.",
+    "Show last-reviewed dates on every page for audit credibility."
+  ]
+}

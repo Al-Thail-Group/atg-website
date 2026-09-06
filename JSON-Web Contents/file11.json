@@ -1,0 +1,184 @@
+{
+  "document_info": {
+    "title": "AL THAIL GROUP OF COMPANIES - OUR PRODUCTS WEBSITE CONTENT",
+    "type": "Developer Copy-Paste Master Content (Structure & Slots)",
+    "period": "2026-2027",
+    "tagline": "FROM SCRAP TO SKY",
+    "status": "STRUCTURE DRAFT - ALL ALLOY NAMES, CHEMICAL SPECIFICATIONS, STANDARDS, DIMENSIONS, PACKAGING, CAPACITIES, MOQ, APPLICATIONS AND TEST METHODS REQUIRE PRODUCTION / QC TECHNICAL VERIFICATION BEFORE PUBLICATION."
+  },
+  "confirmed_directions": {
+    "visual_direction": "Green mockup approved (Main Theme.png). Product cards use real ingot/product photography on a light ground with green accent. Supersedes 'dark industrial / yellow-gold' language in file4 and file7 for this section.",
+    "url_architecture": "SILOED. Hub at /our-products/. Category overviews at /our-products/[metal]/ (lead, aluminium, copper, brass, future-steel). Product pages at /our-products/[product-slug]/. file1 product URLs like /products/aluminium-ingots/ are re-based to /our-products/aluminium-ingots/; SEO agency to reconcile file1 and 301-map.",
+    "h1_policy": "KEYWORD H1 (e.g. 'Recycled Lead Ingots - Manufacturer & Supplier in Oman'). 'FROM SCRAP TO SKY' as eyebrow only.",
+    "content_status": "Structure, SEO fields, spec-sheet field list, CMS model and verification checklist only. Technical content to be supplied by Production/QC and inserted into the marked slots later."
+  },
+  "page_purpose_and_source_control": {
+    "purpose": "Provide the structure and governed slots for the 'Our Products' section: present Al Thail's secondary metal manufacturing output as controlled industrial products, route buyers to an RFQ, and support product/commercial search intent.",
+    "positioning": "Products are manufactured from recovered and processed secondary raw materials. Grades, specifications and availability are subject to production and quality approval. Recycling and manufacturing are two connected stages of one ecosystem.",
+    "control_rule": "NO CHEMICAL COMPOSITION, STANDARD REFERENCE, MECHANICAL PROPERTY, CAPACITY, MOQ OR APPLICATION MAY BE PUBLISHED WITHOUT PRODUCTION/QC SIGN-OFF. Do not imply every scrap grade is suitable for every product or alloy.",
+    "future_steel_rule": "Future Steel content is presented as UPCOMING / EXPECTED 2027 only. Never present Samail steel output as current production."
+  },
+  "products_hub": {
+    "suggested_url": "/our-products/",
+    "eyebrow": "OUR PRODUCTS",
+    "h1_keyword": "Recycled Metal Products from Oman - Lead, Aluminium, Copper & Brass Ingots",
+    "seo_title": "Recycled Metal Products Oman | Lead, Aluminium, Copper & Brass Ingots | Al Thail",
+    "meta_description": "Al Thail manufactures recycled lead, aluminium, copper and brass ingots and alloys in Oman from recovered secondary raw materials. Request a product quotation (RFQ).",
+    "primary_keyword": "recycled metal products Oman",
+    "secondary_keywords": ["aluminium ingots Oman", "lead ingots Oman", "copper ingots Oman", "brass ingots Oman", "aluminium alloy ingots Oman", "secondary metals Oman"],
+    "hero_body_slot": "SLOT: 2-3 sentences. State that products are made from recovered secondary raw materials, that grades and availability are subject to production/QC approval, and that buyers receive a quotation against a technical requirement.",
+    "primary_cta": "BUY RECYCLED METALS",
+    "secondary_cta": "REQUEST A METAL QUOTATION",
+    "hub_components": [
+      "Hero (eyebrow, keyword H1, intro slot, CTA)",
+      "5 category cards: Lead / Aluminium / Copper / Brass / Future Steel (2027)",
+      "'How our products are made' strip: Feedstock -> Processing -> Melting/Refining -> Alloying -> Casting -> Testing -> Finished Ingots (structure; wording slot)",
+      "Quality & testing summary slot (links to /quality/)",
+      "Buyer RFQ block",
+      "Related: Materials We Buy (feedstock), Facilities (Sohar), Quality",
+      "Final CTA band"
+    ]
+  },
+  "product_page_spec_fields": {
+    "note": "From file4 section 6 + file7 section 22. Every product page renders from this field set; blank / TECHNICAL VERIFICATION REQUIRED fields are hidden, not shown empty.",
+    "fields": [
+      "Product name", "Metal", "Grade / alloy designation", "Chemical specification (element ranges)",
+      "Applicable standard(s)", "Physical form", "Typical dimensions / weight", "Tolerances",
+      "Packaging", "Marking / traceability", "Quality control & testing performed", "Certificate of Analysis (Yes/No)",
+      "Typical applications / end-use sectors", "Available quantity / production basis", "MOQ (where applicable)",
+      "Customisation options", "Technical data sheet (download)", "Related feedstock (materials silo link)",
+      "Related facility", "Related projects", "Last verified", "Approval owner (Production/QC)"
+    ]
+  },
+  "product_silo": [
+    {
+      "category": "Lead",
+      "category_url": "/our-products/lead/",
+      "category_h1_keyword": "Recycled Lead Ingots & Lead Alloys - Manufacturer in Oman",
+      "category_primary_keyword": "lead ingots Oman",
+      "process_flow": ["FEEDSTOCK", "PROCESSING", "SMELTING", "REFINING / ALLOYING", "CASTING", "QUALITY TESTING", "FINISHED INGOTS"],
+      "related_feedstock": "/materials-we-buy/lead-scrap/",
+      "products": [
+        {"product": "Remelted Lead Ingots", "url": "/our-products/remelted-lead-ingots/", "h1_keyword": "Remelted Lead Ingots - Supplier in Oman", "primary_keyword": "remelted lead ingots Oman", "spec_status": "TECHNICAL VERIFICATION REQUIRED - purity range, standard, ingot weight, packaging"},
+        {"product": "Refined Lead Ingots", "url": "/our-products/refined-lead-ingots/", "h1_keyword": "Refined Lead Ingots - Manufacturer in Oman", "primary_keyword": "refined lead ingots Oman", "spec_status": "TECHNICAL VERIFICATION REQUIRED - min purity %, standard reference, CoA"},
+        {"product": "Lead Alloy Ingots", "url": "/our-products/lead-alloy-ingots/", "h1_keyword": "Lead Alloy Ingots - Supplier in Oman", "primary_keyword": "lead alloy ingots Oman", "spec_status": "TECHNICAL VERIFICATION REQUIRED - alloy systems (e.g. Pb-Sb, Pb-Ca-Sn), element ranges"},
+        {"product": "Custom Lead Alloys", "url": "/our-products/custom-lead-alloys/", "h1_keyword": "Custom Lead Alloys to Specification - Oman", "primary_keyword": "custom lead alloys Oman", "spec_status": "Positioned as made-to-spec; state capability, not fixed composition"}
+      ]
+    },
+    {
+      "category": "Aluminium",
+      "category_url": "/our-products/aluminium/",
+      "category_h1_keyword": "Recycled Aluminium Ingots & Alloys - Manufacturer in Oman",
+      "category_primary_keyword": "aluminium ingots Oman",
+      "process_flow": ["ALUMINIUM SCRAP", "SORTING / PROCESSING", "MELTING", "ALLOYING", "CASTING", "TESTING", "FINISHED INGOTS"],
+      "related_feedstock": "/materials-we-buy/aluminium-scrap/",
+      "grade_note": "Management-provided examples: 6063, AK5M2, ADC12, 3105, AC4B. Grade naming, chemistry and standards to be confirmed by Production/QC before any grade page is published.",
+      "products": [
+        {"product": "Aluminium Ingots", "url": "/our-products/aluminium-ingots/", "h1_keyword": "Recycled Aluminium Ingots - Supplier in Oman", "primary_keyword": "aluminium ingots Oman", "spec_status": "TECHNICAL VERIFICATION REQUIRED"},
+        {"product": "Aluminium Alloy Ingots", "url": "/our-products/aluminium-alloy-ingots/", "h1_keyword": "Aluminium Alloy Ingots - Manufacturer in Oman", "primary_keyword": "aluminium alloy ingots Oman", "spec_status": "TECHNICAL VERIFICATION REQUIRED"},
+        {"product": "Aluminium 6063", "url": "/our-products/aluminium-6063/", "h1_keyword": "6063 Aluminium Alloy Ingots - Oman", "primary_keyword": "aluminium 6063 Oman", "spec_status": "Create ONLY after QC confirms 6063 is produced and approves composition"},
+        {"product": "Aluminium ADC12", "url": "/our-products/aluminium-adc12/", "h1_keyword": "ADC12 Aluminium Alloy Ingots - Oman", "primary_keyword": "ADC12 aluminium Oman", "spec_status": "Create ONLY after QC confirmation"},
+        {"product": "Aluminium 3105", "url": "/our-products/aluminium-3105/", "h1_keyword": "3105 Aluminium Alloy Ingots - Oman", "primary_keyword": "aluminium 3105 Oman", "spec_status": "Create ONLY after QC confirmation"},
+        {"product": "Custom Aluminium Alloys", "url": "/our-products/custom-aluminium-alloys/", "h1_keyword": "Custom Aluminium Alloys to Specification - Oman", "primary_keyword": "custom aluminium alloys Oman", "spec_status": "Capability statement"}
+      ]
+    },
+    {
+      "category": "Copper",
+      "category_url": "/our-products/copper/",
+      "category_h1_keyword": "Recycled Copper Ingots - Manufacturer in Oman",
+      "category_primary_keyword": "copper ingots Oman",
+      "process_flow": ["COPPER SCRAP", "SORTING", "PROCESSING / RECOVERY", "MELTING / PROCESSING", "CASTING", "QUALITY CONTROL"],
+      "related_feedstock": "/materials-we-buy/copper-scrap/",
+      "products": [
+        {"product": "Copper Ingots", "url": "/our-products/copper-ingots/", "h1_keyword": "Recycled Copper Ingots - Supplier in Oman", "primary_keyword": "copper ingots Oman", "spec_status": "TECHNICAL VERIFICATION REQUIRED - copper content %, form, standard, manufacturing route"}
+      ]
+    },
+    {
+      "category": "Brass",
+      "category_url": "/our-products/brass/",
+      "category_h1_keyword": "Recycled Brass Ingots - Manufacturer in Oman",
+      "category_primary_keyword": "brass ingots Oman",
+      "process_flow": ["BRASS SCRAP", "SORTING", "PROCESSING", "MELTING / ALLOYING", "CASTING", "BRASS INGOTS"],
+      "related_feedstock": "/materials-we-buy/brass-scrap/",
+      "products": [
+        {"product": "Brass Ingots", "url": "/our-products/brass-ingots/", "h1_keyword": "Recycled Brass Ingots - Supplier in Oman", "primary_keyword": "brass ingots Oman", "spec_status": "TECHNICAL VERIFICATION REQUIRED - alloy designation, element ranges, applications"}
+      ]
+    },
+    {
+      "category": "Future Steel",
+      "category_url": "/our-products/future-steel/",
+      "category_h1_keyword": "Future Steel Products - Samail Steel Recycling & Manufacturing, Oman",
+      "category_primary_keyword": "steel products Oman",
+      "secondary_keywords": ["steel recycling Samail", "steel manufacturing Oman", "Samail steel plant"],
+      "status_badge": "UPCOMING DEVELOPMENT | EXPECTED 2027",
+      "related_facility": "/facilities/samail-2027/",
+      "content_rule": "Vision and intended product direction only. No grades, capacity, dimensions or availability. Every statement future-tense and clearly labelled. Links to Samail 2027 facility page and Oman Vision 2040.",
+      "products": [
+        {"product": "Future Steel Products", "url": "/our-products/future-steel-products/", "h1_keyword": "Steel Recycling & Manufacturing at Samail - Al Thail's Next Chapter", "primary_keyword": "steel recycling Samail", "spec_status": "FUTURE - no specifications; upcoming-development narrative only"}
+      ]
+    }
+  ],
+  "buy_recycled_metals_rfq_form": {
+    "note": "Shared with file8 pillar_02 and file16 Contact. One canonical RFQ component, pre-filterable by product.",
+    "fields": [
+      {"field": "Company", "required": true},
+      {"field": "Country", "required": true},
+      {"field": "Contact person", "required": true},
+      {"field": "Email", "required": true},
+      {"field": "Phone", "required": false},
+      {"field": "Product", "required": true, "note": "Select from published product list"},
+      {"field": "Grade", "required": false},
+      {"field": "Quantity", "required": true, "note": "Numeric + unit"},
+      {"field": "Specification / technical requirement", "required": false, "note": "Free text"},
+      {"field": "Delivery location", "required": true},
+      {"field": "Required delivery date", "required": false},
+      {"field": "Packaging requirement", "required": false},
+      {"field": "RFQ / spec upload", "required": false, "note": "Allow document upload"}
+    ],
+    "submit_cta": "SUBMIT RFQ",
+    "routing": "Metal Sales team; capture product, country and quantity for CRM.",
+    "conversion_event": "metal_rfq_submit"
+  },
+  "cms_data_model": {
+    "product_category": ["Name", "Slug", "Metal", "Process flow steps", "Overview copy", "Related feedstock (relation)", "Related facility (relation)", "Status", "Owner", "Last updated", "SEO fields"],
+    "product": ["Parent category (relation)", "Product name", "Slug", "Grade / alloy designation", "Chemical spec (repeatable element/min/max)", "Standards (repeatable)", "Physical form", "Dimensions / weight", "Packaging", "QC & testing", "CoA (bool)", "Applications (repeatable)", "Production basis / availability", "MOQ", "Customisation", "Technical data sheet (file)", "Status (Draft/Technical review/QC approved/Published)", "Approval owner", "Last verified", "SEO fields", "Product schema eligible (bool)"],
+    "controlled_vocabularies": ["Metals", "Standards register", "Application sectors", "Packaging types"]
+  },
+  "seo_faqs": [
+    {"question": "What metal products does Al Thail manufacture?", "answer_slot": "SLOT: list confirmed products - recycled lead, aluminium, copper and brass ingots/alloys; future steel at Samail from 2027."},
+    {"question": "Are Al Thail's metals recycled?", "answer_slot": "SLOT: yes - manufactured from recovered and processed secondary raw materials."},
+    {"question": "Which aluminium alloy grades does Al Thail produce?", "answer_slot": "SLOT (QC VERIFY): confirm which of 6063 / AK5M2 / ADC12 / 3105 / AC4B and any others are actually produced."},
+    {"question": "Can Al Thail supply custom alloys?", "answer_slot": "SLOT: state made-to-specification capability, subject to technical and commercial approval."},
+    {"question": "How do I request a product quotation?", "answer_slot": "SLOT: describe the RFQ form and Metal Sales response process."},
+    {"question": "Does Al Thail provide a Certificate of Analysis?", "answer_slot": "SLOT (QC VERIFY): confirm CoA availability by product."}
+  ],
+  "final_cta": {
+    "heading": "RECOVERED MATERIALS. INDUSTRIAL-GRADE PRODUCTS.",
+    "ctas": ["BUY RECYCLED METALS", "REQUEST A METAL QUOTATION", "VIEW MATERIALS WE BUY", "CONTACT METAL SALES"]
+  },
+  "management_verification_checklist": [
+    "Confirm which products are currently manufactured and available.",
+    "Confirm grade / alloy designations and local naming.",
+    "Production/QC to approve every chemical composition and standard reference before publication.",
+    "Confirm ingot weights, dimensions, tolerances and packaging.",
+    "Confirm testing performed and whether a Certificate of Analysis is issued.",
+    "Confirm typical applications / customer sectors that may be stated publicly.",
+    "Confirm production basis / availability language and any MOQ.",
+    "Confirm customisation capability wording.",
+    "Approve any technical data sheets for download.",
+    "Confirm Samail future-steel public wording and that it is labelled upcoming only.",
+    "Confirm Metal Sales RFQ routing and response commitment.",
+    "Assign a Production/QC owner and review date to every product record."
+  ],
+  "developer_implementation_notes": [
+    "Build products as CMS entries with a structured spec field set; hide unverified fields rather than showing blanks.",
+    "One canonical 'Buy Recycled Metals' RFQ form, pre-filterable by product; every submission is a tracked conversion event.",
+    "Use Product schema ONLY on pages where the visible spec content is real and QC-approved; never add price/availability/review data that is not on the page.",
+    "Product category pages are the canonical target for '[metal] ingots Oman'; individual grade pages only after QC confirms the grade is produced.",
+    "Future Steel pages must carry the UPCOMING badge and use future tense throughout; exclude from any 'products available now' schema.",
+    "Cross-link every product to its feedstock category in the Materials silo and to the producing facility.",
+    "Keyword H1 on every page; 'FROM SCRAP TO SKY' as eyebrow only.",
+    "Green mockup visual system: real product photography, light ground, green accent; consistent ingot card layout.",
+    "Technical data sheets: gated or open per management decision; track downloads as an event."
+  ]
+}

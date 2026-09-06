@@ -1,0 +1,519 @@
+{
+  "document_title": "AL THAIL GROUP OF COMPANIES FACILITIES WEBSITE CONTENT 2026-2027",
+  "document_subtitle": "Developer Copy-Paste Master Content | FROM SCRAP TO SKY",
+  "document_status": "FACILITIES WEBSITE CONTENT DRAFT - FACILITY-BY-FACILITY MANAGEMENT, OPERATIONS, HSE, LEGAL AND TECHNICAL VERIFICATION REQUIRED BEFORE PUBLICATION.",
+  "sections": [
+    {
+      "section_number": 1,
+      "title": "FACILITIES SECTION",
+      "purpose": "The Facilities section must turn Al Thail's geographic footprint into a clear operating map: where the Group is present, what type of facility is located there, what services are actually available, what materials are handled and how customers can contact the relevant team. The approved website brief identifies an Oman network of Misfah, Jifnain, Nizwa, Salalah, Sohar, OHI Yard, Ghala, Gadafan Yard and Duqm, together with UAE presence and the future Samail steel development. Each location must have its own verified profile; the website must not assume that all yards have identical capabilities.",
+      "callout": "FACILITIES ARE NOT JUST LOCATIONS. THEY ARE THE PHYSICAL INFRASTRUCTURE BEHIND AL THAIL'S RESOURCE-RECOVERY ECOSYSTEM."
+    },
+    {
+      "section_number": 2,
+      "title": "FACILITIES HUB - SEO SETTINGS",
+      "seo_settings": {
+        "page": "Facilities",
+        "suggested_url": "/facilities/",
+        "primary_keyword": "Recycling facilities Oman",
+        "secondary_keywords": [
+          "scrap yard Oman",
+          "metal recycling facilities Oman",
+          "scrap processing Oman",
+          "Sohar recycling facility",
+          "metal recycling Sohar",
+          "Oman scrap yards",
+          "industrial recycling Oman",
+          "metal processing Oman"
+        ],
+        "seo_title": "Al Thail Facilities | Recycling, Scrap Processing & Metal Manufacturing Oman",
+        "meta_description": "Explore Al Thail's facilities and yard network across Oman and the UAE, including Sohar operations, material processing and the upcoming Samail steel development.",
+        "h1": "OUR INDUSTRIAL FOOTPRINT",
+        "primary_cta": "VIEW SOHAR INDUSTRIAL HUB",
+        "secondary_cta": "CONTACT THE NEAREST FACILITY"
+      }
+    },
+    {
+      "section_number": 3,
+      "title": "FACILITIES HUB",
+      "eyebrow": "OUR FACILITIES",
+      "hero_copy": {
+        "h1": "OUR INDUSTRIAL FOOTPRINT",
+        "body": "A network built around access, recovery, processing and industrial value creation. From strategic industrial operations to regional scrap yards and future manufacturing developments, our facilities support the movement of materials from collection and processing toward recovery, recycling and productive use. Our facility network is designed to support customers across Oman and the wider region. Capabilities vary by location, and each facility profile is presented according to its verified services, equipment, materials and operating status.",
+        "ctas": [
+          "EXPLORE OUR LOCATIONS",
+          "CONTACT AL THAIL"
+        ]
+      }
+    },
+    {
+      "section_number": 4,
+      "title": "INTERACTIVE OMAN & UAE MAP",
+      "description": "Create a full-width interactive map immediately below the Facilities hero. Oman should be the primary geographic focus, with UAE locations/operations shown after management verifies current entities and facility details.",
+      "features": [
+        "Interactive location markers with facility name and city.",
+        "Marker categories: Recycling / Processing, Scrap Yard, Manufacturing, Office / Commercial, Future Development use only where verified.",
+        "Filter by service: Scrap Purchasing, Processing, Recycling, Manufacturing, Dismantling/Project Support and Other.",
+        "Clicking a marker opens a facility card with services, materials, operating status, photographs, contact and directions.",
+        "Mobile version should use a location list beneath the map for usability.",
+        "Do not display exact coordinates, operating hours or directions until verified."
+      ]
+    },
+    {
+      "section_number": 5,
+      "title": "OMAN LOCATION DIRECTORY",
+      "locations": [
+        {
+          "location": "MISFAH",
+          "planned_website_role": "Oman location / yard",
+          "publication_control": "Facility type, materials, services, processing equipment and contact details require management verification."
+        },
+        {
+          "location": "JIFNAIN",
+          "planned_website_role": "Oman location / yard",
+          "publication_control": "Facility type, materials, services, processing equipment and contact details require management verification."
+        },
+        {
+          "location": "NIZWA",
+          "planned_website_role": "Oman location/yard",
+          "publication_control": "Facility type, materials, services, processing equipment and contact details require management verification."
+        },
+        {
+          "location": "SALALAH",
+          "planned_website_role": "Oman location/yard",
+          "publication_control": "Facility type, materials, services, processing equipment and contact details require management verification."
+        },
+        {
+          "location": "SOHAR",
+          "planned_website_role": "Major industrial hub",
+          "publication_control": "Present as a flagship industrial location. Verify exact recycling, manufacturing, battery and processing capabilities."
+        },
+        {
+          "location": "OHI YARD",
+          "planned_website_role": "Oman location/yard",
+          "publication_control": "Facility type, materials, services, processing equipment and contact details require management verification."
+        },
+        {
+          "location": "GHALA",
+          "planned_website_role": "Oman location / yard",
+          "publication_control": "Facility type, materials, services, processing equipment and contact details require management verification."
+        },
+        {
+          "location": "GADAFAN YARD",
+          "planned_website_role": "Oman location/yard",
+          "publication_control": "Facility type, materials, services, processing equipment and contact details require management verification."
+        },
+        {
+          "location": "DUQM",
+          "planned_website_role": "Oman location / yard",
+          "publication_control": "Facility type, materials, services, processing equipment and contact details require management verification."
+        }
+      ],
+      "note": "These nine Oman locations are provided by management in the website transformation brief. The website should not publish a service list for a specific yard until management confirms it."
+    },
+    {
+      "section_number": 6,
+      "title": "STANDARD INDIVIDUAL FACILITY PAGE TEMPLATE",
+      "description": "Every operating facility page should follow one consistent structure while using unique, location-specific content.",
+      "template_structure": [
+        {
+          "section": "Hero",
+          "copy_data_requirement": "Facility name + city/country + one verified positioning line + facility status badge."
+        },
+        {
+          "section": "Facility Overview",
+          "copy_data_requirement": "2-4 paragraphs explaining the facility's role within Al Thail's network."
+        },
+        {
+          "section": "Capabilities / Materials / Processing",
+          "copy_data_requirement": "Only verified services, processes and manufacturing capabilities. Approved materials actually handled at the location. Actual equipment/processes used at the location."
+        },
+        {
+          "section": "Infrastructure",
+          "copy_data_requirement": "Yards, warehouses, processing areas, manufacturing areas, testing areas, loading/dispatch only if verified."
+        },
+        {
+          "section": "Quality",
+          "copy_data_requirement": "Actual inspection/testing/traceability controls applicable to the facility."
+        },
+        {
+          "section": "HSE & Environment",
+          "copy_data_requirement": "Approved policies and factual operational controls; no unsupported claims."
+        },
+        {
+          "section": "Logistics",
+          "copy_data_requirement": "Road/port/export access only where verified."
+        },
+        {
+          "section": "Gallery",
+          "copy_data_requirement": "Professional facility, equipment, material and people/PPE photography."
+        },
+        {
+          "section": "Video",
+          "copy_data_requirement": "Facility walkthrough/process video if available."
+        },
+        {
+          "section": "Location",
+          "copy_data_requirement": "Map, address, contact and directions after verification."
+        },
+        {
+          "section": "CTA",
+          "copy_data_requirement": "SELL YOUR SCRAP/BUY RECYCLED METALS/START A PROJECT, according to facility role."
+        }
+      ]
+    },
+    {
+      "section_number": 7,
+      "title": "FLAGSHIP FACILITY - SOHAR INDUSTRIAL HUB",
+      "suggested_url": "/facilities/sohar/",
+      "h1": "SOHAR INDUSTRIAL HUB",
+      "subtitle": "A strategic industrial hub connecting material sourcing, processing, resource recovery, recycling and secondary metal manufacturing.",
+      "description": "Sohar should be the flagship facility page because the website brief identifies it as a key industrial and manufacturing location. The page should demonstrate the connection between recovered feedstock, processing, recycling and manufacturing using actual facility photography and process-led storytelling.",
+      "capabilities_to_verify": [
+        "Battery Recycling",
+        "Lead Manufacturing",
+        "Aluminium Recycling",
+        "Aluminium Alloy Manufacturing",
+        "Copper Recycling",
+        "Brass Recycling",
+        "Material Processing",
+        "Resource Recovery"
+      ],
+      "process_narrative": [
+        "MATERIAL SOURCING",
+        "RECEIVING & INSPECTION",
+        "SORTING",
+        "PROCESSING",
+        "RESOURCE RECOVERY",
+        "RECYCLING/REFINING",
+        "MANUFACTURING QUALITY CONTROL",
+        "DISPATCH"
+      ],
+      "facility_sections_to_cover": [
+        "Facility Overview",
+        "Equipment",
+        "Processing",
+        "Production",
+        "Quality",
+        "HSE",
+        "Environmental Management",
+        "Logistics",
+        "Gallery",
+        "Video",
+        "Enquiry"
+      ],
+      "note": "The transformation brief specifically requires these capabilities to be verified before publication and calls for real facility photography rather than generic stock imagery."
+    },
+    {
+      "section_number": 8,
+      "title": "SOHAR BATTERY RECYCLING DEDICATED FACILITY MODULE",
+      "suggested_url": "/facilities/sohar/battery-recycling/ or /battery-recycling-sohar/ after SEO/URL review.",
+      "h1": "BATTERY RECYCLING & LEAD RECOVERY",
+      "description": "Al Thail's battery recycling operation in Sohar should be presented as a controlled resource-recovery process that connects end-of-life batteries with lead recovery and secondary lead production.",
+      "high_level_process": [
+        "COLLECTION",
+        "SAFE HANDLING",
+        "BATTERY BREAKING",
+        "SEPARATION",
+        "LEAD RECOVERY",
+        "PROCESSING / REFINING",
+        "LEAD PRODUCTION",
+        "INDUSTRIAL SUPPLY"
+      ],
+      "control_note": "Do not publish capacity, licences, hazardous-waste classifications, environmental performance or regulatory claims until current documents are verified. The source brief explicitly requires this control."
+    },
+    {
+      "section_number": 9,
+      "title": "OMAN YARD NETWORK PAGE COPY",
+      "h1": "OUR OMAN YARD NETWORK",
+      "body": "Our Oman network brings Al Thail closer to industrial material sources, suppliers and customers across key locations. Each yard plays a specific role within the wider resource-recovery ecosystem, with services and capabilities determined by its verified operating profile. From scrap collection and trading to material handling, processing and regional logistics, our locations support the movement of industrial materials toward responsible recovery and productive use. Select a location below to view its verified services, materials, processing capabilities and contact information.",
+      "locations": [
+        "MISFAH",
+        "DUQM",
+        "JIFNAIN",
+        "NIZWA",
+        "SALALAH",
+        "SOHAR",
+        "OHI",
+        "GHALA",
+        "GADAFAN"
+      ]
+    },
+    {
+      "section_number": 10,
+      "title": "UAE PRESENCE",
+      "h1": "AL THAIL IN THE UAE",
+      "body": "Our UAE presence forms part of Al Thail's broader regional platform, supporting verified trading, material sourcing, processing and other industrial activities as applicable. The UAE section must be built from current corporate records and management-approved information. Each company, yard and facility should have its own verified role, location, services, materials, processing capabilities and contact details.",
+      "warning": "UAE PRESENCE - CURRENT COMPANY, YARD, FACILITY AND SERVICE INFORMATION: MANAGEMENT VERIFICATION REQUIRED."
+    },
+    {
+      "section_number": 11,
+      "title": "SAMAIL 2027 - FUTURE STEEL DEVELOPMENT",
+      "suggested_url": "/facilities/samail-2027/",
+      "h1": "THE NEXT CHAPTER - STEEL RECYCLING & MANUFACTURING",
+      "location": "Samail, Oman",
+      "status": "UPCOMING / UNDER DEVELOPMENT / EXPECTED 2027",
+      "description": "The Samail development represents the next stage of Al Thail's resource-recovery and manufacturing journey. Management has stated that the steel plant is expected to begin operations from January 2027. Until operations officially begin, the page must clearly distinguish planned capabilities from current operating facilities.",
+      "future_content_scope": [
+        "Project vision",
+        "Technology",
+        "Feedstock",
+        "Processing",
+        "Steel manufacturing",
+        "Products",
+        "Quality",
+        "HSE",
+        "Environmental controls",
+        "Local value creation",
+        "Employment",
+        "Future growth"
+      ],
+      "badges": [
+        "UPCOMING DEVELOPMENT | EXPECTED 2027",
+        "NOT A CURRENT OPERATING FACILITY"
+      ]
+    },
+    {
+      "section_number": 12,
+      "title": "FACILITY DIRECTORY CMS DATA MODEL",
+      "fields": [
+        {
+          "cms_field": "Facility Name",
+          "required_data": "Official public facility name"
+        },
+        {
+          "cms_field": "Country / City",
+          "required_data": "Oman or UAE + city"
+        },
+        {
+          "cms_field": "Address",
+          "required_data": "Approved public address"
+        },
+        {
+          "cms_field": "Facility Type",
+          "required_data": "Yard/Recycling/Processing/Manufacturing/Office / Future Development"
+        },
+        {
+          "cms_field": "Operating Status",
+          "required_data": "Operational/Temporarily Closed / Under Development/Upcoming/Other approved status"
+        },
+        {
+          "cms_field": "Services",
+          "required_data": "Controlled multi-select from approved services"
+        },
+        {
+          "cms_field": "Materials",
+          "required_data": "Controlled multi-select from approved material catalogue"
+        },
+        {
+          "cms_field": "Processing",
+          "required_data": "Controlled list of verified equipment/processes"
+        },
+        {
+          "cms_field": "Manufacturing",
+          "required_data": "Products/grades manufactured at this location, if applicable"
+        },
+        {
+          "cms_field": "Capacity",
+          "required_data": "Verified figure + unit + reporting period, if approved"
+        },
+        {
+          "cms_field": "HSE",
+          "required_data": "Approved facility-level HSE content"
+        },
+        {
+          "cms_field": "Environmental",
+          "required_data": "Approved environmental controls/metrics"
+        },
+        {
+          "cms_field": "Photos",
+          "required_data": "Original file, caption, alt text, rights/approval"
+        },
+        {
+          "cms_field": "Video",
+          "required_data": "Approved facility/process video"
+        },
+        {
+          "cms_field": "Contact",
+          "required_data": "Department, phone, email, WhatsApp if applicable"
+        },
+        {
+          "cms_field": "Map",
+          "required_data": "Verified map pin/coordinates"
+        },
+        {
+          "cms_field": "Last Updated",
+          "required_data": "Date"
+        },
+        {
+          "cms_field": "Owner",
+          "required_data": "Responsible department/person"
+        },
+        {
+          "cms_field": "Approval Status",
+          "required_data": "Draft/Verified / Management Approved / Published"
+        },
+        {
+          "cms_field": "Expiry",
+          "required_data": "Where applicable for permits/certificates/documents"
+        }
+      ]
+    },
+    {
+      "section_number": 13,
+      "title": "FACILITY PHOTOGRAPHY REQUIREMENTS",
+      "requirements": [
+        "Exterior / entrance and branded facility view",
+        "Aerial / drone establishing shot where permitted",
+        "Yard layout and material storage areas",
+        "Material receiving and inspection",
+        "Sorting and segregation",
+        "Shredders",
+        "Shearing equipment",
+        "Briquetting equipment",
+        "Battery breaking and separation equipment where applicable",
+        "Furnaces/melting areas where applicable",
+        "Casting and finished ingots",
+        "Laboratory / testing areas where applicable",
+        "Warehouses and dispatch areas",
+        "Workers using approved PPE",
+        "Heavy equipment and material-handling equipment",
+        "Before / during / after views for relevant industrial projects",
+        "Transport and loading operations",
+        "Environmental controls / housekeeping areas where appropriate"
+      ],
+      "note": "Use actual Al Thail photography wherever possible. Avoid generic recycling stock imagery on facility pages."
+    },
+    {
+      "section_number": 14,
+      "title": "FACILITY VIDEO STRATEGY",
+      "video_items": [
+        "Sohar Industrial Hub 60-120 second facility film",
+        "Battery Recycling high-level process film without uncontrolled safety detail",
+        "Metal Manufacturing - material-to-ingot process story",
+        "Oman Yard Network - short regional presence film",
+        "Samail 2027 future-development vision film, clearly labelled as upcoming"
+      ],
+      "note": "Every video should be factual, professionally produced and approved before publication."
+    },
+    {
+      "section_number": 15,
+      "title": "LOCAL SEO",
+      "seo_mappings": [
+        {
+          "facilities_location_page": "/facilities/sohar/",
+          "primary_seo_target": "recycling facility Sohar metal recycling Sohar",
+          "important_internal_links": [
+            "Battery Recycling",
+            "Lead",
+            "Aluminium",
+            "Copper",
+            "Brass",
+            "Projects",
+            "Contact"
+          ]
+        },
+        {
+          "facilities_location_page": "/facilities/oman/",
+          "primary_seo_target": "scrap yards Oman; recycling facilities Oman",
+          "important_internal_links": [
+            "All verified Oman locations"
+          ]
+        },
+        {
+          "facilities_location_page": "/facilities/samail-2027/",
+          "primary_seo_target": "steel recycling Samail; steel plant Samail",
+          "important_internal_links": [
+            "Future Steel",
+            "ESG",
+            "Oman Vision 2040"
+          ]
+        },
+        {
+          "facilities_location_page": "/facilities/uae/",
+          "primary_seo_target": "scrap recycling UAE; metal trading UAE",
+          "important_internal_links": [
+            "UAE locations",
+            "Materials",
+            "Products",
+            "Contact"
+          ]
+        }
+      ],
+      "note": "Create city/location pages only when there is a real service/facility relationship. Avoid thin location pages created solely to capture keywords."
+    },
+    {
+      "section_number": 16,
+      "title": "FACILITIES UX / UI REQUIREMENTS",
+      "requirements": [
+        "Use a premium light industrial visual style with white space, dark industrial typography and Al Thail yellow/gold accents.",
+        "Make the map interactive but keep a fast, accessible list view for mobile users.",
+        "Use facility cards with one strong photograph, location, facility type, 2-4 verified capabilities and a clear arrow CTA.",
+        "Show operating status prominently: OPERATIONAL/UPCOMING/UNDER DEVELOPMENT / OTHER VERIFIED STATUS.",
+        "Use filters for country, city, facility type and service.",
+        "Do not show unverified capacities or certification badges.",
+        "Provide clear routes from each facility page to Sell Your Scrap, Buy Metals and Start a Project.",
+        "Use structured data where appropriate; only mark up factual visible content."
+      ]
+    },
+    {
+      "section_number": 17,
+      "title": "FACILITIES - SEO FAQ",
+      "faqs": [
+        {
+          "question": "Where are Al Thail facilities located?",
+          "answer": "Al Thail's website planning currently includes a network of Oman locations - Misfah, Jifnain, Nizwa, Salalah, Sohar, OHI, Ghala, Gadafan and Duqm- together with a wider UAE presence. Individual facility capabilities are subject to verification."
+        },
+        {
+          "question": "What is the Al Thail Sohar facility?",
+          "answer": "Sohar is planned as a flagship industrial hub connecting material sourcing, processing, resource recovery, recycling and secondary metal manufacturing, with exact capabilities to be confirmed by management."
+        },
+        {
+          "question": "Does Al Thail have scrap yards in Oman?",
+          "answer": "The Group has identified multiple Oman locations for its facility and yard network. Each location page should state only the services and material categories actually verified for that location."
+        },
+        {
+          "question": "What is the Samail 2027 project?",
+          "answer": "Samail is an upcoming steel recycling and manufacturing development in Oman. Management has stated that the plant is expected to begin operations from January 2027."
+        },
+        {
+          "question": "Can I sell scrap to an Al Thail facility?",
+          "answer": "Customers can use the Sell Your Scrap enquiry pathway. The website should route the enquiry to the appropriate purchasing team and facility based on material, location and other commercial details."
+        }
+      ]
+    },
+    {
+      "section_number": 18,
+      "title": "MANAGEMENT VERIFICATION CHECKLIST",
+      "checklist_items": [
+        "Confirm official name, address and operating status of every Oman facility.",
+        "Confirm exact facility type for each location.",
+        "Confirm services offered at each location.",
+        "Confirm materials purchased/handled at each location.",
+        "Confirm processing equipment at each location.",
+        "Confirm manufacturing activity and product grades at Sohar and other relevant sites.",
+        "Confirm UAE companies, locations, yards and activities from current records.",
+        "Confirm all public contact numbers, emails and WhatsApp routing.",
+        "Confirm map pins / coordinates and public directions.",
+        "Confirm facility photographs and usage rights.",
+        "Confirm operating capacities and reporting periods before publication.",
+        "Confirm current permits/licences/certifications relevant to each facility before displaying them.",
+        "Confirm battery-recycling claims and current regulatory documentation.",
+        "Confirm Samail 2027 project status, technology, capacity, products, investment and environmental controls.",
+        "Assign a responsible owner and review date to every facility profile."
+      ]
+    },
+    {
+      "section_number": 19,
+      "title": "FINAL FACILITIES CTA",
+      "heading": "FIND THE AL THAIL FACILITY THAT CONNECTS YOUR MATERIALS TO THEIR NEXT USE.",
+      "ctas": [
+        "CTA 1: VIEW ALL LOCATIONS",
+        "CTA 2: SELL YOUR SCRAP",
+        "CTA 3: BUY RECYCLED METALS",
+        "CTA 4: START AN INDUSTRIAL PROJECT",
+        "CTA 5: CONTACT AL THAIL"
+      ]
+    }
+  ]
+}

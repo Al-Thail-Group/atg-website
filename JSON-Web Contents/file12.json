@@ -1,0 +1,174 @@
+{
+  "document_info": {
+    "title": "AL THAIL GROUP OF COMPANIES - SUSTAINABILITY & ESG WEBSITE CONTENT",
+    "type": "Developer Copy-Paste Master Content (Structure & Slots)",
+    "period": "2026-2027",
+    "tagline": "FROM SCRAP TO SKY",
+    "status": "STRUCTURE DRAFT - ALL ESG METRICS, TARGETS, FRAMEWORK ALIGNMENTS, POLICY STATEMENTS AND OMANISATION / LOCAL-VALUE FIGURES REQUIRE ESG + MANAGEMENT + LEGAL/COMPLIANCE VERIFICATION BEFORE PUBLICATION."
+  },
+  "confirmed_directions": {
+    "visual_direction": "Green mockup approved (Main Theme.png). The ESG section is where the green system is strongest: pale green panels, circular-economy diagram, impact tiles. Still avoid unsupported 'eco' claims - the restraint is in the wording, not the colour.",
+    "url_architecture": "SILOED. Hub at /sustainability/. Sub-pages: /sustainability/environment/, /sustainability/social/, /sustainability/governance/, /sustainability/our-impact/, /sustainability/oman-vision-2040/, /sustainability/local-value/. Nav label 'Sustainability' (top-level).",
+    "h1_policy": "KEYWORD H1 (e.g. 'Sustainability & ESG - Circular Economy Recycling in Oman'). 'FROM SCRAP TO SKY' as eyebrow only.",
+    "content_status": "Structure, framework, metric placeholders, claim-control rules, CMS model and verification checklist only. Narrative and data to be supplied later."
+  },
+  "page_purpose_and_source_control": {
+    "purpose": "Present ESG as a core corporate function, not a decorative page. Explain how resource recovery, recycling and secondary manufacturing form a circular industrial model, and build a measurable impact framework that can be populated as data becomes available.",
+    "core_principle": "ESG must be a core corporate function, not a decorative page (file4 section 13).",
+    "claim_control": "NEVER publish 'Zero Waste', 'Carbon Neutral', 'Net Zero', '100% Sustainable', 'Zero Emission', 'Greenest Company', 'Number One' or 'Market Leader' without independent verification and Legal/Compliance approval. Every metric must have a source, owner, period, methodology and approval status. Separate operational recycling activity from quantified environmental impact calculations.",
+    "data_fallback": "Where a metric is not yet measured or approved, display 'DATA COLLECTION IN PROGRESS' - never an estimate.",
+    "iso_vs_esg_note": "Do not confuse ISO certification with ESG certification (file4 section 15). ISO certificates live in the Quality section (file13); reference them here, do not restate them as ESG credentials."
+  },
+  "sustainability_hub": {
+    "suggested_url": "/sustainability/",
+    "eyebrow": "SUSTAINABILITY & ESG",
+    "h1_keyword": "Sustainability & ESG at Al Thail - Circular Economy Recycling in Oman",
+    "seo_title": "Sustainability & ESG | Circular Economy Metal Recycling in Oman | Al Thail",
+    "meta_description": "How Al Thail approaches sustainability and ESG - recovering value from industrial materials, reducing resource loss and supporting responsible industrial development in Oman.",
+    "primary_keyword": "sustainability Oman recycling",
+    "secondary_keywords": ["circular economy Oman", "recycling ESG Oman", "resource recovery Oman", "sustainable recycling Oman", "industrial sustainability Oman"],
+    "headline": "TURNING WASTE INTO RESOURCES. TURNING RESOURCES INTO VALUE.",
+    "intro_slot": "SLOT: 2-3 sentences. Sustainability is embedded in how Al Thail thinks about materials, resources and industrial operations; the circular-economy model recovers value, reduces resource loss and supports responsible industrial development. No unsupported claims.",
+    "hub_components": [
+      "Hero (eyebrow, keyword H1, headline, intro slot)",
+      "Circular economy explainer: SOURCE -> COLLECT -> INSPECT -> SORT -> PROCESS -> RECOVER -> RECYCLE -> REFINE -> MANUFACTURE -> QUALITY CONTROL -> INDUSTRIAL SUPPLY (diagram; caption slot)",
+      "Three ESG pillar cards: Environment / Social / Governance (link to sub-pages)",
+      "Our Impact preview: 4 headline indicators (placeholders) linking to /sustainability/our-impact/",
+      "Framework alignment strip (logos/labels only where alignment is genuine and approved)",
+      "Oman Vision 2040 contribution teaser -> /sustainability/oman-vision-2040/",
+      "Local value creation teaser -> /sustainability/local-value/",
+      "Governance & claim-control statement slot (short, plain-language)",
+      "Related: Quality & Certifications, Facilities, Projects, Insights (ESG category)",
+      "Final CTA band"
+    ],
+    "primary_cta": "VIEW OUR IMPACT",
+    "secondary_cta": "CONTACT AL THAIL"
+  },
+  "esg_pillar_pages": [
+    {
+      "pillar": "Environment",
+      "url": "/sustainability/environment/",
+      "h1_keyword": "Environmental Responsibility - Resource Recovery & Recycling in Oman",
+      "primary_keyword": "resource recovery Oman",
+      "scope_topics": ["Resource recovery", "Recycling", "Waste reduction", "Circular economy", "Energy efficiency", "Water management", "Emissions management", "Pollution prevention", "Responsible waste management", "Resource efficiency"],
+      "content_slots": ["Approach narrative", "Operational controls actually in place (VERIFY)", "Environmental metrics (placeholders - see impact_dashboard)", "Related facility environmental-management links", "Related projects (environmental management sections)"]
+    },
+    {
+      "pillar": "Social",
+      "url": "/sustainability/social/",
+      "h1_keyword": "Our People & Communities - Health, Safety & Local Employment in Oman",
+      "primary_keyword": "workplace safety recycling Oman",
+      "scope_topics": ["HSE", "Employee welfare", "Training", "Skills development", "Local employment", "Omanisation", "Community engagement", "Human rights", "Worker welfare", "Supplier responsibility"],
+      "content_slots": ["Approach narrative", "HSE summary (link to /quality/hse/)", "Training & skills programmes (VERIFY)", "Omanisation / local workforce statement + figures (MANAGEMENT VERIFICATION REQUIRED)", "Community initiatives (VERIFY, evidence-backed only)"]
+    },
+    {
+      "pillar": "Governance",
+      "url": "/sustainability/governance/",
+      "h1_keyword": "Governance, Ethics & Compliance at Al Thail",
+      "primary_keyword": "corporate governance Oman industrial",
+      "scope_topics": ["Ethics", "Compliance", "Anti-bribery", "Anti-corruption", "Responsible procurement", "Risk management", "Quality & environmental management", "HSE governance", "Supplier governance", "Grievance mechanism", "Management accountability"],
+      "content_slots": ["Governance approach narrative", "Policies in place (list only approved, published policies)", "Responsible procurement statement (VERIFY)", "Grievance / whistleblowing channel (LEGAL REVIEW before publishing any mechanism)", "Board / management accountability statement"]
+    }
+  ],
+  "our_impact_page": {
+    "url": "/sustainability/our-impact/",
+    "h1_keyword": "Our Impact - Recycling & Resource Recovery Metrics",
+    "primary_keyword": "recycling impact Oman",
+    "description": "A data page that renders whatever metrics are verified and approved, and shows 'DATA COLLECTION IN PROGRESS' for the rest. Built to be populated over time.",
+    "homepage_headline_indicators": ["Tonnes Recycled", "Waste Diverted", "CO2e Impact", "Local Employment"],
+    "impact_dashboard_metric_slots": [
+      {"metric": "Tonnes processed", "unit": "t / period", "status": "DATA COLLECTION IN PROGRESS", "owner": "Operations"},
+      {"metric": "Tonnes recycled", "unit": "t / period", "status": "DATA COLLECTION IN PROGRESS", "owner": "Operations"},
+      {"metric": "Tonnes recovered", "unit": "t / period", "status": "DATA COLLECTION IN PROGRESS", "owner": "Operations"},
+      {"metric": "Ferrous recovered", "unit": "t / period", "status": "DATA COLLECTION IN PROGRESS", "owner": "Operations"},
+      {"metric": "Aluminium recovered", "unit": "t / period", "status": "DATA COLLECTION IN PROGRESS", "owner": "Operations"},
+      {"metric": "Copper recovered", "unit": "t / period", "status": "DATA COLLECTION IN PROGRESS", "owner": "Operations"},
+      {"metric": "Lead recovered", "unit": "t / period", "status": "DATA COLLECTION IN PROGRESS", "owner": "Operations"},
+      {"metric": "Batteries processed", "unit": "units or t / period", "status": "DATA COLLECTION IN PROGRESS", "owner": "Operations"},
+      {"metric": "Secondary metal produced", "unit": "t / period", "status": "DATA COLLECTION IN PROGRESS", "owner": "Production"},
+      {"metric": "Waste diverted from landfill", "unit": "t or %", "status": "DATA COLLECTION IN PROGRESS", "owner": "ESG / Operations", "note": "Methodology required before publication"},
+      {"metric": "Energy consumption", "unit": "MWh / period", "status": "DATA COLLECTION IN PROGRESS", "owner": "ESG / Finance"},
+      {"metric": "Renewable energy share", "unit": "%", "status": "DATA COLLECTION IN PROGRESS", "owner": "ESG"},
+      {"metric": "Water use", "unit": "m3 / period", "status": "DATA COLLECTION IN PROGRESS", "owner": "ESG / Operations"},
+      {"metric": "GHG emissions (Scope 1)", "unit": "tCO2e", "status": "DATA COLLECTION IN PROGRESS", "owner": "ESG", "note": "Do NOT publish without methodology + approval"},
+      {"metric": "GHG emissions (Scope 2)", "unit": "tCO2e", "status": "DATA COLLECTION IN PROGRESS", "owner": "ESG"},
+      {"metric": "Avoided emissions from recycling vs primary", "unit": "tCO2e", "status": "DATA COLLECTION IN PROGRESS", "owner": "ESG", "note": "Claim-sensitive - independent methodology + legal review required"},
+      {"metric": "Employees", "unit": "count", "status": "MANAGEMENT VERIFICATION REQUIRED", "owner": "HR"},
+      {"metric": "Training hours", "unit": "hours / period", "status": "DATA COLLECTION IN PROGRESS", "owner": "HR"},
+      {"metric": "Safety statistics (LTIFR / TRIFR)", "unit": "rate", "status": "HSE VERIFICATION REQUIRED", "owner": "HSE"},
+      {"metric": "Local employment share", "unit": "%", "status": "MANAGEMENT VERIFICATION REQUIRED", "owner": "HR"},
+      {"metric": "Local procurement spend", "unit": "% or value", "status": "MANAGEMENT VERIFICATION REQUIRED", "owner": "Finance / Procurement"},
+      {"metric": "Community initiatives", "unit": "count / description", "status": "DATA COLLECTION IN PROGRESS", "owner": "ESG / Marketing"}
+    ],
+    "metric_render_rule": "Each metric renders as: value + unit + reporting period + last-updated + methodology note (if any). If status != approved, render the label with 'DATA COLLECTION IN PROGRESS' and no number.",
+    "reporting_period_note": "Management to confirm reporting period and baseline year before any figure is shown. Targets are published only after Management + Legal approval."
+  },
+  "framework_alignment": {
+    "url_or_section": "/sustainability/ (strip) + expanded on relevant sub-pages",
+    "rule": "Show alignment ONLY where genuine and approved. Do not claim formal compliance or certification without evidence.",
+    "candidate_frameworks": [
+      {"framework": "GRI Standards", "use": "Reporting structure reference", "status": "ALIGNMENT TBC"},
+      {"framework": "ISSB / IFRS Sustainability", "use": "Disclosure architecture reference", "status": "ALIGNMENT TBC"},
+      {"framework": "SASB (relevant industry metrics)", "use": "Metric selection reference", "status": "ALIGNMENT TBC"},
+      {"framework": "UN SDGs", "use": "Map SDG 8, 9, 12, 13, 17 where genuinely relevant", "status": "MAP ONLY WHERE REAL"},
+      {"framework": "Oman Vision 2040", "use": "National alignment - see dedicated page", "status": "APPROVED THEME"},
+      {"framework": "ISO management systems", "use": "Reference the Quality section; do not restate as ESG certification", "status": "SEE FILE13"}
+    ]
+  },
+  "oman_vision_2040_page": {
+    "url": "/sustainability/oman-vision-2040/",
+    "h1_keyword": "Contributing to Oman Vision 2040 - Circular Economy & Local Industry",
+    "primary_keyword": "Oman Vision 2040 circular economy",
+    "secondary_keywords": ["economic diversification Oman", "local manufacturing Oman", "In-Country Value Oman"],
+    "focus_areas": ["Circular economy", "Resource efficiency", "Industrial development", "Economic diversification", "Local manufacturing", "Local value creation", "Employment", "Technology", "Waste recovery", "Recycling", "Regional trade", "Sustainable resource management"],
+    "content_slots": ["How Al Thail's model supports each focus area (narrative)", "Local value creation evidence (VERIFY - actual figures only)", "Samail 2027 as a Vision 2040-aligned development (link to /facilities/samail-2027/)"]
+  },
+  "local_value_page": {
+    "url": "/sustainability/local-value/",
+    "h1_keyword": "Local Value Creation in Oman - Processing, Manufacturing & Jobs",
+    "primary_keyword": "local value creation Oman recycling",
+    "pillars": ["Local processing", "Local manufacturing", "Local employment", "Local procurement", "Domestic supply chains", "Value-added products", "Exports", "Skills development"],
+    "content_rule": "Use actual statistics only. Where none are approved, describe the intent qualitatively and mark figures 'DATA COLLECTION IN PROGRESS'."
+  },
+  "cms_data_model": {
+    "esg_metric": ["Name", "Category (E/S/G/Impact/Local)", "Value", "Unit", "Reporting period", "Baseline year", "Methodology note", "Source", "Owner", "Approval status (Draft/ESG review/Management approved/Legal cleared/Published)", "Last updated", "Show on homepage (bool)", "Show on Our Impact (bool)"],
+    "esg_policy": ["Policy name", "Summary", "Document (file)", "Owner", "Approved for publication (bool)", "Last reviewed", "Next review"],
+    "framework_alignment": ["Framework", "Alignment description", "Evidence", "Approved (bool)"],
+    "claim_register": ["Claim text", "Type (MARKETING/ESG METRIC/LEGAL)", "Evidence reference", "Owner", "Legal cleared (bool)", "Status"]
+  },
+  "seo_faqs": [
+    {"question": "What is Al Thail's approach to sustainability?", "answer_slot": "SLOT: circular-economy model - recover value from industrial materials, reduce resource loss, support responsible industrial development. No unsupported claims."},
+    {"question": "How does metal recycling support the circular economy?", "answer_slot": "SLOT: explain keeping materials in circulation vs primary extraction, at a general and factual level."},
+    {"question": "Does Al Thail publish ESG data?", "answer_slot": "SLOT: state that a measurable impact framework is being built and data is published as it is verified; 'DATA COLLECTION IN PROGRESS' where not yet available."},
+    {"question": "How does Al Thail contribute to Oman Vision 2040?", "answer_slot": "SLOT: circular economy, local manufacturing, employment, diversification - link to the Vision 2040 page."},
+    {"question": "Is Al Thail carbon neutral / zero waste?", "answer_slot": "SLOT: NO such claim. State the company does not make unverified environmental claims and describe what it actually does."}
+  ],
+  "final_cta": {
+    "heading": "A CIRCULAR MODEL, MEASURED HONESTLY.",
+    "ctas": ["VIEW OUR IMPACT", "EXPLORE OUR FACILITIES", "READ OUR INSIGHTS", "CONTACT AL THAIL"]
+  },
+  "management_verification_checklist": [
+    "ESG owner appointed for the section and for each metric.",
+    "Confirm reporting period and baseline year.",
+    "ESG + Legal sign-off on every published metric and its methodology.",
+    "Confirm which framework alignments (GRI / ISSB / SASB / SDGs) are genuine and may be stated.",
+    "Confirm Omanisation / local-employment and local-procurement figures.",
+    "HSE sign-off on any safety statistic before publication.",
+    "Legal review of any grievance / whistleblowing mechanism before it is described.",
+    "Confirm approved environmental operational controls that are actually in place.",
+    "Confirm community initiatives with evidence.",
+    "Approve plain-language claim-control statement for the hub.",
+    "Confirm Oman Vision 2040 alignment wording."
+  ],
+  "developer_implementation_notes": [
+    "Build the impact dashboard as CMS-driven metric records; the page renders approved metrics and shows 'DATA COLLECTION IN PROGRESS' for the rest - no empty states, no zeros as placeholders.",
+    "Each metric displays value + unit + period + last-updated; optional methodology tooltip.",
+    "Do not hard-code any figure. Do not let a draft metric render publicly - gate on approval status.",
+    "Implement a claim register in the CMS; block publish of any page containing a flagged phrase ('net zero', 'carbon neutral', 'zero waste', 'market leader', etc.) until Legal clears it.",
+    "Reference ISO certificates from the Quality section by relation; do not duplicate certificate data here.",
+    "Use Article schema for any ESG narrative that is genuinely an article; do not invent Organization ESG-rating markup.",
+    "Keyword H1 on every page; 'FROM SCRAP TO SKY' as eyebrow only.",
+    "Green mockup visual system: pale green panels, circular-economy diagram, impact tiles with tabular-figure styling.",
+    "Show publication and last-reviewed dates on the hub and Our Impact page for freshness/governance."
+  ]
+}

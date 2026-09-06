@@ -1,0 +1,403 @@
+{
+  "document_title": "AL THAIL GROUP OF COMPANIES Corporate Website Transformation 2026-2027",
+  "document_subtitle": "Master Brief & Strategic Specification | FROM SCRAP TO SKY",
+  "control_principle": "No unsupported company statistic, capacity, certification, permit, licence, customer, project outcome, ESG metric or technical specification shall be published. Items requiring confirmation must be marked MANAGEMENT VERIFICATION REQUIRED.",
+  "sections": [
+    {
+      "section_number": 1,
+      "title": "STRATEGIC OBJECTIVE",
+      "core_objective": "Completely reposition Al Thail from a conventional scrap-company presentation into the premium digital presence of an integrated Oman-based industrial recycling, resource recovery, metal manufacturing, scrap trading and industrial dismantling group with GCC ambitions.",
+      "brand_concept": {
+        "core_concept": "FROM SCRAP TO SKY",
+        "supporting_message": "Transforming Industrial Scrap into Sustainable Resources.",
+        "material_lifecycle": "SOURCE -> COLLECT -> INSPECT -> SORT -> PROCESS -> RECOVER -> RECYCLE -> REFINE -> MANUFACTURE -> QUALITY CONTROL -> SUPPLY INDUSTRIAL APPLICATION -> END OF LIFE -> BACK INTO THE CIRCULAR ECONOMY.",
+        "positioning_outcome": "The visitor should understand within 10 seconds who Al Thail is, what it does, where it operates, what it buys, what it produces, what projects it executes, why it is different and how to engage."
+      }
+    },
+    {
+      "section_number": 2,
+      "title": "CORE BUSINESS POSITIONING",
+      "three_core_pillars": [
+        "01 Industrial Dismantling, Demolition & Decommissioning",
+        "02 Non-Ferrous Metal Recycling & Manufacturing",
+        "03 Ferrous & Non-Ferrous Scrap Trading, Processing & Resource Recovery"
+      ],
+      "corporate_identity": "Position Al Thail as an Oman-based industrial recycling group, circular economy company, metal resource recovery company, secondary metal manufacturer, ferrous/non-ferrous scrap trader, industrial dismantling and decommissioning specialist, multi-location Oman & UAE operator, future-oriented industrial company and contributor to local value creation.",
+      "key_philosophy": "WE DO NOT SIMPLY BUY SCRAP. WE RECOVER VALUE FROM INDUSTRIAL MATERIALS. WE DO NOT SIMPLY PROCESS METAL. WE TRANSFORM SECONDARY RAW MATERIALS INTO INDUSTRIAL PRODUCTS. WE DO NOT SIMPLY DISMANTLE INDUSTRIAL ASSETS. WE RECOVER MATERIAL VALUE WHILE MANAGING THE PROJECT RESPONSIBLY."
+    },
+    {
+      "section_number": 3,
+      "title": "CORPORATE STORY",
+      "history": "Build the corporate story around the company's journey beginning in 1998 and its evolution from trading into scrap collection, processing, industrial dismantling, resource recovery, metal recycling, non-ferrous manufacturing, integrated circular economy and regional growth.",
+      "narrative": "Do not merely list historical events. Tell the transformation story: From trading materials to managing the complete lifecycle of industrial resources."
+    },
+    {
+      "section_number": 4,
+      "title": "HOMEPAGE ARCHITECTURE",
+      "components": {
+        "hero": "FROM SCRAP TO SKY. Turning Industrial Scrap into Sustainable Resources. AL THAIL GROUP OF COMPANIES. Industrial Recycling | Metal Manufacturing | Scrap Trading | Dismantling & Decommissioning. CTAS: SELL YOUR SCRAP / BUY RECYCLED METALS / OUR INDUSTRIAL PROJECTS.",
+        "at_a_glance": "Show only verified metrics: years of experience, yards, countries, projects, tonnes processed/recycled, production capacity, employees and material categories. If unavailable, display DATA TO BE PROVIDED BY MANAGEMENT.",
+        "who_we_are": "History, Oman roots, UAE presence, industrial capabilities, recycling, manufacturing, dismantling, trading and circular economy.",
+        "three_pillars": "Each pillar receives Overview, Capabilities, Industries Served, Process, Projects and CTA.",
+        "circular_economy": "INDUSTRIAL SCRAP COLLECTION -> SORTING -> PROCESSING -> RESOURCE RECOVERY -> RECYCLING -> REFINING -> MANUFACTURING -> QUALITY CONTROL -> INDUSTRIAL SUPPLY. Headline: KEEPING MATERIALS IN CIRCULATION.",
+        "what_we_buy": "Ferrous, Non-Ferrous, Aluminium, Copper, Brass, Lead, Zinc, Stainless Steel, Cables, Motors, Batteries, Electrical Scrap, Industrial Scrap, Demolition Scrap and Other Approved Materials.",
+        "what_we_produce": "Lead Ingots, Remelted Lead Ingots, Refined Lead Ingots, Lead Alloys, Aluminium Ingots, Aluminium Alloy Ingots, Copper Ingots, Brass Ingots, Future Steel Products and Customised Alloys.",
+        "aluminium_examples": "Current management-provided examples: 6063, AK5M2, ADC12, 3105 and AC4B. Chemical compositions and standards require technical verification.",
+        "facilities": "Sohar, Oman Yard Network, UAE Facilities and Samail Future Steel Project.",
+        "projects": "Feature major dismantling/decommissioning and recycling projects with project, location, industry, scope, materials recovered, execution, safety, environmental approach and outcome.",
+        "esg": "TURNING WASTE INTO RESOURCES. TURNING RESOURCES INTO VALUE. Use measurable sustainability impact only where verified.",
+        "samail": "THE NEXT CHAPTER - STEEL RECYCLING & MANUFACTURING, SAMAIL, OMAN. Expected to begin operations from January 2027; present as FUTURE / UPCOMING / UNDER DEVELOPMENT until officially operational.",
+        "final_cta": "YOUR SCRAP HAS VALUE. LET'S TURN IT INTO SOMETHING MORE. SELL YOUR SCRAP / BUY RECYCLED METALS / START A PROJECT."
+      }
+    },
+    {
+      "section_number": 5,
+      "title": "SCRAP MATERIALS CATALOGUE",
+      "digital_catalogue": "Create a searchable MATERIALS WE BUY database. Categories: Ferrous, Non-Ferrous, Aluminium, Copper, Brass, Lead, Zinc, Stainless Steel, Cables, Motors, Batteries, Electrical Materials, Industrial Scrap, Demolition Scrap, E-Waste and Other Approved Materials.",
+      "grade_level_structure": "For each approved grade: Material, Grade, Description, Typical Sources, Acceptance Criteria, Processing, Location, Collection and Quotation Process.",
+      "seo_architecture": "Create category pages such as /scrap-metal/ferrous/, /scrap-metal/non-ferrous/, /scrap-metal/aluminium/, /scrap-metal/copper/, /scrap-metal/brass/, /scrap-metal/lead/ and /scrap-metal/zinc/. Add grade-level pages only where commercially and SEO justified.",
+      "important_control": "Management must provide the complete purchasing list and accepted grades. Never assume a grade is purchased."
+    },
+    {
+      "section_number": 6,
+      "title": "METAL MANUFACTURING & PRODUCTS",
+      "main_categories": ["LEAD", "ALUMINIUM", "COPPER", "BRASS", "FUTURE STEEL"],
+      "processes_by_category": {
+        "lead": "Remelted Lead Ingots, Refined Lead Ingots, Lead Alloy Ingots and Custom Lead Alloys. Process: Feedstock -> Processing -> Smelting Refining -> Alloying Casting -> Quality Testing -> Finished Ingots.",
+        "aluminium": "Aluminium Scrap -> Sorting -> Processing -> Melting -> Alloying -> Casting -> Testing -> Finished Ingots. Current examples: 6063, AK5M2, ADC12, 3105, AC4B and Custom Alloys.",
+        "copper": "Copper Scrap -> Processing -> Recovery -> Melting/Processing -> Copper Ingots -> Quality Control.",
+        "brass": "Brass Scrap -> Sorting -> Processing -> Melting/Alloying -> Brass Ingots."
+      },
+      "product_pages_spec": "Each product page should include Product, Grade, Alloy, Chemical Specification, Physical Form, Standard, Typical Application, Dimensions/Weight, Packaging, Quality Control, Testing, Available Quantity, MOQ where applicable, Customisation, Technical Data Sheet and Enquiry. Technical information must be approved by Production/QC."
+    },
+    {
+      "section_number": 7,
+      "title": "INDUSTRIAL DISMANTLING & DECOMMISSIONING",
+      "core_service": "Make Industrial Dismantling, Demolition & Decommissioning one of the strongest sections.",
+      "services": [
+        "Industrial Plant Dismantling",
+        "Factory Dismantling",
+        "Industrial Demolition",
+        "Plant Decommissioning",
+        "Structural Dismantling",
+        "Equipment Dismantling",
+        "Tank Dismantling",
+        "Pipeline Dismantling",
+        "Commercial Demolition",
+        "Site Clearance",
+        "Asset Recovery",
+        "Scrap Recovery",
+        "Material Segregation",
+        "Transportation",
+        "Post-Dismantling Recovery"
+      ],
+      "execution_workflow": "PROJECT SURVEY -> ENGINEERING/PLANNING -> RISK ASSESSMENT METHOD STATEMENT -> SITE PREPARATION DISMANTLING -> SEGREGATION RESOURCE RECOVERY SCRAP PROCESSING -> FINAL REPORTING.",
+      "target_sectors": "Oil & Gas, Petrochemical, Power, Manufacturing, Infrastructure, Construction, Marine, Commercial and Government/Institutional (only where supported by actual experience)."
+    },
+    {
+      "section_number": 8,
+      "title": "PROJECT PORTFOLIO",
+      "case_study_model": "Every project should be a professional case study, not merely a photo gallery.",
+      "required_fields": [
+        "Project Title",
+        "Client",
+        "Location",
+        "Year",
+        "Industry",
+        "Project Challenge",
+        "Project Scope",
+        "Approach",
+        "Equipment/Resources",
+        "Material Recovery",
+        "HSE Approach",
+        "Environmental Management",
+        "Outcome",
+        "Before/During/After Gallery",
+        "Client Testimonial (where permitted)"
+      ],
+      "filters": [
+        "Dismantling",
+        "Demolition",
+        "Decommissioning",
+        "Recycling",
+        "Resource Recovery",
+        "Metal Manufacturing",
+        "Battery Recycling",
+        "Other"
+      ]
+    },
+    {
+      "section_number": 9,
+      "title": "SOHAR INDUSTRIAL HUB",
+      "positioning": "AL THAIL SOHAR INDUSTRIAL HUB.",
+      "capabilities_to_verify": [
+        "Battery Recycling",
+        "Lead Manufacturing",
+        "Aluminium Recycling",
+        "Aluminium Alloy Manufacturing",
+        "Copper Recycling",
+        "Brass Recycling",
+        "Material Processing",
+        "Resource Recovery"
+      ],
+      "presentation": "Show facility, equipment, processing, production, quality, HSE, environmental management and logistics using actual facility photography."
+    },
+    {
+      "section_number": 10,
+      "title": "BATTERY RECYCLING",
+      "page_type": "Dedicated BATTERY RECYCLING page.",
+      "process": "Collection -> Safe Handling -> Battery Breaking -> Separation -> Lead Recovery -> Processing/Refining -> Lead Production -> Industrial Supply.",
+      "source_control": "The existing brochure describes the Sohar operation and provides capacity figures; verify all such figures, licences, permits and regulatory statements before publication."
+    },
+    {
+      "section_number": 11,
+      "title": "OMAN & UAE PRESENCE",
+      "oman_locations": [
+        "Misfah",
+        "Jifnain",
+        "Nizwa",
+        "Salalah",
+        "Sohar",
+        "OHI Yard",
+        "Ghala",
+        "Gadafan Yard",
+        "Duqm"
+      ],
+      "interactive_map": "Create an Oman + UAE interactive map. Each location should show Location, Facility Type, Services, Materials, Processing, Equipment, Photos, Contact and Directions.",
+      "location_verification": "Do not assume all yards have identical capabilities. Management must verify every facility profile.",
+      "uae_section": "Create a dedicated UAE section using current, verified company, yard, facility, service, material and trading information. Do not publish outdated historical information without verification."
+    },
+    {
+      "section_number": 12,
+      "title": "SAMAIL STEEL 2027",
+      "flagship_development": "2027 THE NEXT CHAPTER - STEEL RECYCLING & MANUFACTURING, SAMAIL, OMAN.",
+      "current_management_statement": "The Samail steel plant is expected to begin operations from January 2027.",
+      "required_content": "Vision, Project, Location, Technology, Feedstock, Processing, Steel Manufacturing, Products, Quality, HSE, Environmental Controls, Local Value Creation, Employment and Future Growth.",
+      "status_control": "Clearly label UPCOMING/UNDER DEVELOPMENT/EXPECTED 2027 until officially operational. Never present future capacity as current production."
+    },
+    {
+      "section_number": 13,
+      "title": "ESG & SUSTAINABILITY",
+      "core_principle": "ESG must be a core corporate function, not a decorative page.",
+      "esg_pillars": {
+        "environment": "Resource Recovery, Recycling, Waste Reduction, Circular Economy, Energy Efficiency, Water Management, Emissions, Environmental Protection, Responsible Waste Management, Pollution Prevention and Resource Efficiency.",
+        "social": "HSE, Employee Welfare, Training, Skills Development, Local Employment, Omanisation/Local Workforce Contribution, Community Engagement, Human Rights, Worker Welfare and Supplier Responsibility.",
+        "governance": "Ethics, Compliance, Anti-Bribery, Anti-Corruption, Responsible Procurement, Risk Management, Quality, Environmental Management, HSE Governance, Supplier Governance, Grievance Mechanism and Management Accountability."
+      },
+      "claim_control": "Do not claim Zero Waste, Carbon Neutral, Net Zero, 100% Sustainable, Zero Emission, Greenest Company, Number One or Market Leader unless independently verified and approved."
+    },
+    {
+      "section_number": 14,
+      "title": "ESG DATA, OMAN VISION 2040 & LOCAL VALUE",
+      "impact_dashboard": "Potential indicators: tonnes processed/recycled/recovered; ferrous, aluminium, copper, lead and steel recovered; batteries processed; metal produced; water; energy; renewable energy; GHG emissions; CO2e impact; waste diverted; employees; training hours; safety statistics; local employment; local procurement; community initiatives.",
+      "framework": "Build an ESG-ready architecture compatible, where applicable, with GRI Standards, ISSB/IFRS Sustainability, relevant SASB metrics, UN SDGs, Oman Vision 2040, relevant Oman/UAE sustainability priorities and applicable ISO systems. Do not claim formal compliance without evidence.",
+      "sdgs": "Potentially map SDG 8, SDG 9, SDG 12, SDG 13 and SDG 17 where genuinely relevant.",
+      "oman_vision_2040": "Create CONTRIBUTING TO OMAN VISION 2040 around circular economy, resource efficiency, industrial development, economic diversification, local manufacturing, local value creation, employment, technology, waste recovery, recycling, regional trade and sustainable resource management.",
+      "local_value": "Create VALUE IN OMAN around local processing, manufacturing, employment, procurement, domestic supply chains, value-added products, exports and skills development. Use actual statistics only."
+    },
+    {
+      "section_number": 15,
+      "title": "QUALITY, HSE & CERTIFICATIONS",
+      "quality": "Incoming Inspection, Material Sorting, Material Segregation, Production Controls, Chemical Analysis, Sampling, Batch Traceability, Quality Testing, Final Inspection, Certificate of Analysis, Packing and Dispatch.",
+      "certifications": "Existing company material references ISO 9001, ISO 14001 and ISO 45001. Management must provide current certificates, scope, certificate numbers, issuing body, issue date and expiry date before publication.",
+      "hse": "Safety First, Risk Assessment, Permit to Work, Method Statements, PPE, Training, Emergency Response, Incident Management, Environmental Controls and Continuous Improvement.",
+      "important_distinction": "Do not confuse ISO certification with ESG certification."
+    },
+    {
+      "section_number": 16,
+      "title": "TRACEABILITY & RESPONSIBLE MATERIAL MANAGEMENT",
+      "lifecycle": "Source Collection -> Inspection -> Sorting -> Processing -> Storage Batch Identification -> Quality Testing -> Manufacturing -> Dispatch.",
+      "future_readiness": "Where technically feasible, design the website/CMS for future digital traceability and material documentation."
+    },
+    {
+      "section_number": 17,
+      "title": "B2B CONVERSION FUNNELS",
+      "sell_scrap": {
+        "target": "Factories, manufacturers, oil & gas, construction, demolition, infrastructure, government/semi-government, industrial companies, automotive, electrical and commercial material generators.",
+        "enquiry_fields": ["Company", "Contact Person", "Phone", "Email", "Location", "Material", "Grade", "Quantity", "Unit", "Photos", "Pickup Required", "Additional Information"]
+      },
+      "buy_metals": {
+        "target": "Lead, Aluminium, Copper, Brass and Steel buyers.",
+        "enquiry_fields": ["Company", "Country", "Product", "Grade", "Quantity", "Specification", "Delivery Location", "Delivery Date", "Packaging", "Technical Requirement", "RFQ Upload"]
+      },
+      "start_a_project": {
+        "enquiry_fields": ["Company", "Contact", "Location", "Project Type", "Site", "Industry", "Estimated Scope", "Expected Start", "Expected Duration", "Materials", "Drawings", "Photos", "Documents", "Additional Requirements"]
+      }
+    },
+    {
+      "section_number": 18,
+      "title": "SEO, LOCAL SEO & GCC STRATEGY",
+      "market_focus": "Oman first, then UAE, GCC and international B2B markets.",
+      "primary_keyword_themes": [
+        "Scrap Metal Oman", "Metal Scrap Oman", "Scrap Metal Buyers Oman", "Scrap Metal Recycling Oman",
+        "Metal Recycling Oman", "Ferrous Scrap Oman", "Non-Ferrous Scrap Oman", "Aluminium Scrap Oman",
+        "Copper Scrap Oman", "Brass Scrap Oman", "Lead Scrap Oman", "Zinc Scrap Oman", "Industrial Scrap Oman",
+        "Scrap Processing Oman", "Metal Trading Oman", "Aluminium Recycling Oman", "Copper Recycling Oman",
+        "Lead Recycling Oman", "Battery Recycling Oman", "Battery Recycling Sohar", "Industrial Dismantling Oman",
+        "Industrial Demolition Oman", "Plant Dismantling Oman", "Decommissioning Oman", "Aluminium Ingots Oman",
+        "Copper Ingots Oman", "Lead Ingots Oman", "Aluminium Alloy Ingots Oman", "Steel Recycling Oman",
+        "Steel Plant Oman", "Steel Recycling Samail"
+      ],
+      "location_seo": "Create appropriate pages for Muscat, Sohar, Salalah, Nizwa, Duqm, Samail, Misfah, Jifnain, Ghala, Gadafan and OHI only where relevant services actually exist.",
+      "technical_seo": "Clean URLs, XML Sitemap, Robots.txt, Canonical URLs, 301 Redirect Strategy, Breadcrumbs, Organization Schema, Local Business Schema, Service Schema, Product Schema, Article Schema, FAQ Schema where eligible, Open Graph, Meta Tags, Image SEO, Alt Text, Internal Linking, Core Web Vitals, Mobile First, HTTPS, Accessibility, Search Console, Analytics and Conversion Tracking."
+    },
+    {
+      "section_number": 19,
+      "title": "AI SEARCH / GEO",
+      "objective": "Optimize for Google, Bing, AI Search, answer engines and LLM retrieval.",
+      "questions_to_answer": [
+        "Who is Al Thail?",
+        "What does Al Thail do?",
+        "Where does it operate?",
+        "What scrap does it buy?",
+        "What metals does it produce?",
+        "Where are facilities?",
+        "What recycling technologies are used?",
+        "What projects have been completed?",
+        "What is the ESG approach?",
+        "How does Al Thail support the circular economy?",
+        "What is the Sohar facility?",
+        "What is the Samail 2027 project?"
+      ],
+      "methods": "Structured content, clear definitions, FAQs, entity information, schema, internal links, authoritative pages, project case studies and technical information."
+    },
+    {
+      "section_number": 20,
+      "title": "CONTENT MARKETING & KNOWLEDGE CENTRE",
+      "insights_categories": [
+        "Recycling", "Metal Markets", "Aluminium", "Copper", "Brass", "Lead", "Steel",
+        "Battery Recycling", "Circular Economy", "ESG", "Oman Industry", "GCC Recycling",
+        "Industrial Dismantling", "Decommissioning", "Resource Recovery", "Manufacturing"
+      ],
+      "knowledge_topics": [
+        "What Is Metal Recycling?", "What Is Circular Economy?", "How Aluminium Recycling Works",
+        "How Copper Scrap Is Recycled", "Lead Recycling Process", "Battery Recycling Process",
+        "Types of Aluminium Scrap", "Types of Copper Scrap", "Types of Ferrous Scrap",
+        "What Is HMS Scrap?", "What Is Non-Ferrous Scrap?", "How Industrial Dismantling Works",
+        "How Plant Decommissioning Works", "What Happens to Scrap Metal?",
+        "How Recycled Aluminium Is Manufactured", "Remelted vs Refined Lead",
+        "How Metal Alloys Are Produced", "How to Sell Industrial Scrap",
+        "How Scrap Metal Is Processed", "Why Recycling Matters to Oman's Economy"
+      ]
+    },
+    {
+      "section_number": 21,
+      "title": "WEBSITE NAVIGATION & SITEMAP",
+      "top_navigation": ["HOME", "ABOUT AL THAIL", "OUR BUSINESS", "MATERIALS WE BUY", "OUR PRODUCTS", "FACILITIES", "PROJECTS", "SUSTAINABILITY & ESG", "QUALITY", "INSIGHTS", "CAREERS", "CONTACT"],
+      "sub_navigation": {
+        "about": ["Our Story", "Leadership", "Our Group", "Our Presence", "Certifications", "HSE"],
+        "business": ["Industrial Dismantling", "Metal Recycling & Manufacturing", "Scrap Trading & Processing"],
+        "materials": ["Ferrous", "Aluminium", "Copper", "Brass", "Lead", "Zinc", "Stainless Steel", "Cables", "Batteries", "Industrial Scrap", "Other Materials"],
+        "products": ["Lead Ingots", "Lead Alloys", "Aluminium Ingots", "Aluminium Alloys", "Copper Ingots", "Brass Ingots", "Custom Alloys", "Future Steel"],
+        "facilities": ["Sohar", "Oman Yards", "UAE", "Samail 2027"],
+        "esg": ["Environment", "Social", "Governance", "Our Impact", "Oman Vision 2040"],
+        "insights": ["News", "Projects", "Knowledge Centre"],
+        "conversion_pages": ["SELL YOUR SCRAP", "BUY METALS", "START A PROJECT"]
+      }
+    },
+    {
+      "section_number": 22,
+      "title": "DESIGN, PHOTOGRAPHY & VIDEO",
+      "design_language": "Premium, industrial, modern, international, engineering-driven, sustainable, trustworthy and GCC-level. Avoid cheap scrap-yard aesthetics, excessive green, generic recycling icons, excessive stock imagery, crowded layouts, excessive animation and template-like presentation.",
+      "visual_language": "Dark industrial tones, Al Thail yellow/gold accent, white space, metallic textures, high-quality industrial photography, engineering diagrams, facility photography, data visualisation and interactive maps.",
+      "photography": "Corporate office, yards, Sohar facility, battery facility, furnaces, processing equipment, shredders, shears, briquetting, sorting, ingots, testing, workers/PPE, dismantling projects, heavy equipment, before/during/after, transportation, warehouses, finished products, Oman locations, UAE locations and Samail project.",
+      "video_strategy": ["Corporate Brand Film", "From Scrap to Sky", "Sohar Facility", "Battery Recycling", "Aluminium Manufacturing", "Copper & Brass", "Industrial Dismantling", "Oman Presence", "Samail Steel Project", "ESG/Sustainability"]
+    },
+    {
+      "section_number": 23,
+      "title": "CRM, CMS, SECURITY & ANALYTICS",
+      "crm": "Connect enquiries to CRM, email, WhatsApp, Sales, Scrap Purchasing, Projects, Metal Sales, HR and Management. Capture source, page, material/service, location, customer, value potential and department.",
+      "cms": "Management must be able to update projects, products, alloy grades, scrap grades, facilities, locations, ESG metrics, certifications, news, jobs, documents, images, videos and technical datasheets without routine developer dependency.",
+      "security": "HTTPS, secure CMS, role-based access, 2FA, backups, firewall, malware protection, secure forms, spam protection, updates, access logs, monitoring and data protection.",
+      "analytics": "Track organic traffic, keyword rankings, leads, scrap enquiries, RFQs, dismantling leads, project leads, phone calls, WhatsApp, email, downloads, product/material/location/project views, conversion rate, traffic source, country and device."
+    },
+    {
+      "section_number": 24,
+      "title": "CONTENT GOVERNANCE",
+      "approval_workflow": "DRAFT -> TECHNICAL REVIEW -> PRODUCTION REVIEW -> HSE REVIEW -> ESG REVIEW -> MANAGEMENT REVIEW -> LEGAL/COMPLIANCE FINAL APPROVAL -> PUBLISH.",
+      "claim_labels": ["VERIFIED", "MANAGEMENT INPUT REQUIRED", "FUTURE PLAN", "MARKETING", "TECHNICAL", "ESG METRIC", "LEGAL/COMPLIANCE"],
+      "core_rule": "Every major claim must be supported or explicitly marked MANAGEMENT VERIFICATION REQUIRED."
+    },
+    {
+      "section_number": 25,
+      "title": "MANAGEMENT DATA COLLECTION",
+      "data_categories": {
+        "company": "Legal names, group structure, year established, ownership, management, employees, countries and subsidiaries.",
+        "facilities": "Location, area, facility type, processing, equipment, capacity and operating status.",
+        "scrap": "Material, grade, specification, acceptance criteria, purchase process, quantity, collection and locations.",
+        "manufacturing": "Product, grade, alloy, chemical composition, capacity, monthly/annual production, standards, testing, packaging and applications.",
+        "projects": "Project, client, location, year, industry, scope, duration, materials, photos, outcome and permission to publish.",
+        "esg": "Energy, water, emissions, recycling, waste, CO2, safety, employees, training, local employment, local procurement and community.",
+        "certifications": "ISO, permits, licences, product certifications and environmental approvals.",
+        "samail": "Project status, technology, capacity, products, investment, land area, start date, equipment, workforce, expected production and environmental technology."
+      }
+    },
+    {
+      "section_number": 26,
+      "title": "COMPETITOR GAP & DIFFERENTIATION",
+      "gap_analysis": "Benchmark the listed reference websites for corporate positioning, UX, product architecture, ESG, sustainability reporting, recycling presentation, projects, facilities, SEO and B2B conversion.",
+      "potential_differentiation": "Integrated scrap-to-product ecosystem; Oman industrial footprint; multiple yards; industrial dismantling; in-house processing; shredding; shearing; briquetting; battery breaking/separation; lead manufacturing; aluminium alloy manufacturing; copper/brass recycling/manufacturing; future steel; local value creation; project experience; quality; HSE; traceability and regional reach all subject to verification.",
+      "why_al_thail": ["Integrated Capabilities", "Strategic Locations", "Processing Infrastructure", "Manufacturing", "Industrial Projects", "Quality", "HSE", "Traceability", "Regional Presence", "Circular Economy"]
+    },
+    {
+      "section_number": 27,
+      "title": "KPI FRAMEWORK",
+      "kpis": {
+        "seo": ["Organic Traffic", "Keyword Rankings", "Page 1 Rankings", "Indexed Pages", "Backlinks", "AI Search Visibility"],
+        "business": ["Scrap Enquiries", "Metal RFQs", "Dismantling Leads", "Project Leads", "International Enquiries"],
+        "engagement": ["Engagement Rate", "Time on Page", "Pages per Session", "Returning Users"],
+        "conversion": ["Lead Conversion", "Quote Requests", "WhatsApp Leads", "Phone Leads"]
+      }
+    },
+    {
+      "section_number": 28,
+      "title": "MANAGEMENT APPROVAL REPORT",
+      "required_title": "AL THAIL GROUP OF COMPANIES - CORPORATE WEBSITE TRANSFORMATION & DIGITAL STRATEGY 2026-2027 FROM SCRAP TO SKY.",
+      "required_contents": [
+        "Executive Summary", "Purpose", "Current Website Assessment", "Problems/Limitations", "Strategic Opportunity",
+        "New Corporate Positioning", "From Scrap to Sky", "Core Pillars", "Corporate Story", "Website Architecture",
+        "Sitemap", "Homepage Strategy", "Business Verticals", "Scrap Catalogue", "Product Catalogue", "Manufacturing",
+        "Dismantling", "Projects", "Sohar", "Oman Yards", "UAE", "Samail 2027", "ESG", "Sustainability",
+        "Oman Vision 2040", "Local Value", "Quality/HSE", "Certifications", "SEO", "Local SEO", "GCC SEO",
+        "AI Search/GEO", "Content Marketing", "Knowledge Centre", "B2B Lead Generation", "CRM", "UX/UI",
+        "Photography", "Video", "Technical Architecture", "CMS", "Cybersecurity", "Analytics", "Governance",
+        "Data Requirements", "ESG Data", "Competitor Gap", "Differentiation", "Roadmap", "Launch", "Post-Launch SEO",
+        "KPIs", "Risks", "Dependencies", "Management Decisions", "Final Recommendation"
+      ]
+    },
+    {
+      "section_number": 29,
+      "title": "WEBSITE DEVELOPMENT MASTER SPECIFICATION",
+      "purpose": "Create the second document for direct handover to Website Developer, UI/UX Designer, SEO Agency, Content Team, Photographer, Videographer, ESG Consultant and Digital Marketing Agency.",
+      "per_page_specification": ["Page Name", "Purpose", "Target Audience", "Business Objective", "User Intent", "Key Message", "Content Sections", "Required Data", "Images", "Video", "CTA", "SEO Keyword", "SEO Title", "Meta Description", "H1", "H2 Structure", "Internal Links", "Schema", "Conversion Event", "Management Approval Required"],
+      "final_experience_questions": ["WHO IS AL THAIL?", "WHAT DOES IT DO?", "WHERE DOES IT OPERATE?", "WHAT DOES IT BUY?", "WHAT DOES IT PRODUCE?", "WHERE ARE FACILITIES?", "WHAT PROJECTS HAS IT EXECUTED?", "WHAT IS ITS ESG APPROACH?", "WHY PARTNER WITH AL THAIL?", "HOW TO CONTACT?"]
+    },
+    {
+      "section_number": 30,
+      "title": "IMPLEMENTATION ROADMAP & DECISION MATRIX",
+      "roadmap_phases": [
+        "Phase 01 Management Approval", "Phase 02 Data Collection", "Phase 03 Technical Verification",
+        "Phase 04 Brand & UX Architecture", "Phase 05 Photography/Video", "Phase 06 Content Development",
+        "Phase 07 UI/UX Design", "Phase 08 Development", "Phase 09 SEO Implementation", "Phase 10 Testing",
+        "Phase 11 Management Review", "Phase 12 Launch", "Phase 13 SEO Growth", "Phase 14 ESG Data Integration",
+        "Phase 15 Continuous Improvement"
+      ],
+      "decision_matrix_columns": ["ITEM", "INFORMATION REQUIRED", "RESPONSIBLE DEPARTMENT", "PRIORITY", "STATUS", "DEADLINE", "APPROVAL REQUIRED"],
+      "departments": ["Management", "Operations", "Production", "Purchasing", "Sales", "Projects", "HSE", "ESG", "Quality", "HR", "Finance", "IT", "Legal"]
+    }
+  ],
+  "final_brand_position": {
+    "identity": "AL THAIL GROUP OF COMPANIES - AN INTEGRATED INDUSTRIAL RESOURCE RECOVERY, RECYCLING & METAL MANUFACTURING GROUP.",
+    "core_ecosystem": "SCRAP -> RECOVERY -> PROCESSING -> RECYCLING -> REFINING -> MANUFACTURING -> QUALITY INDUSTRIAL SUPPLY -> CIRCULAR ECONOMY.",
+    "brand_philosophy": [
+      "WE SEE VALUE WHERE OTHERS SEE WASTE.",
+      "WE RECOVER WHAT CAN BE RECOVERED.",
+      "WE TRANSFORM SECONDARY RAW MATERIALS INTO INDUSTRIAL RESOURCES.",
+      "WE SUPPORT RESPONSIBLE RESOURCE USE.",
+      "WE CREATE VALUE IN OMAN.",
+      "WE CONNECT RECYCLING WITH MANUFACTURING.",
+      "WE CONNECT INDUSTRIAL DISMANTLING WITH RESOURCE RECOVERY.",
+      "WE CONNECT SCRAP WITH THE NEXT LIFE OF MATERIALS."
+    ]
+  }
+}
