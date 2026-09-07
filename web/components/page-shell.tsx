@@ -38,8 +38,8 @@ export function PageShell({ page }: { page: PageOutline }) {
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">
-            {page.ctas.map((c, i) => (
-              <Button key={c.href} href={c.href} variant={i === 0 ? "primary" : "ghost"}>
+            {page.ctas.map((c) => (
+              <Button key={c.href} href={c.href}>
                 {c.label}
               </Button>
             ))}

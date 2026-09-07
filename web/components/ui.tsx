@@ -17,7 +17,7 @@ export function Container({
 
 export function Eyebrow({ children }: { children: ReactNode }) {
   return (
-    <p className="mb-4 text-xs font-bold uppercase tracking-[0.16em] text-green">
+    <p className="mb-4 text-sm font-extrabold uppercase tracking-[0.14em] text-green sm:text-base">
       {children}
     </p>
   );
@@ -49,13 +49,14 @@ export function Button({
   className = "",
 }: ButtonProps) {
   const base =
-    "inline-flex items-center gap-2 rounded-md px-5 py-3 text-sm font-bold uppercase tracking-[0.06em] transition-colors";
+    "btn-hover-glow inline-flex items-center gap-2 rounded-md px-5 py-3 text-sm font-bold uppercase tracking-[0.06em] transition-all duration-500 ease-out";
   const styles: Record<NonNullable<ButtonProps["variant"]>, string> = {
-    primary: "bg-green text-white hover:bg-green-700",
+    primary: "btn-gradient text-white",
     "solid-light": "bg-white text-green hover:bg-green-soft",
     outline:
       "border border-white/40 text-white hover:border-white hover:bg-white/10",
-    ghost: "text-green hover:text-green-700",
+    ghost:
+      "border border-transparent bg-white text-green hover:border-green",
   };
   return (
     <Link href={href} className={`${base} ${styles[variant]} ${className}`}>

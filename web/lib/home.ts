@@ -5,8 +5,9 @@
 
 export const HERO = {
   eyebrow: "From Scrap to Sky",
-  h1Lead: "Industrial Recycling, Metal Manufacturing &",
-  h1Accent: "Dismantling in Oman",
+  // h1Lead: "Industrial Recycling, Metal Manufacturing &",
+  h1Lead: "Transforming Industrial Scrap Into",
+  h1Accent: "Sustainable Resources",
   paragraph:
     "We connect scrap trading, resource recovery, metal recycling, manufacturing and industrial dismantling to create value from materials and return them to productive use.",
   micro: "Oman & UAE · Recycling · Manufacturing · Resource Recovery · Dismantling",

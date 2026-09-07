@@ -19,22 +19,24 @@ import {
 export function Hero() {
   return (
     <section className="relative overflow-hidden border-b border-line bg-surface">
-      <Container className="grid items-center gap-12 py-16 lg:grid-cols-[1.1fr_0.9fr] lg:py-24">
+      <Container className="grid items-center gap-12 py-16 lg:grid-cols-[1.3fr_0.7fr] lg:py-24">
         <div>
           <Eyebrow>{HERO.eyebrow}</Eyebrow>
           <h1 className="text-4xl font-extrabold uppercase leading-[1.03] tracking-tight text-ink sm:text-5xl lg:text-6xl">
             {HERO.h1Lead}{" "}
             <span className="text-green-bright">{HERO.h1Accent}</span>
           </h1>
-          <p className="mt-6 max-w-xl text-lg leading-relaxed text-ink-soft">
+          <p className="mt-6 max-w-xl text-lg font-semibold leading-relaxed text-ink-soft">
             {HERO.paragraph}
           </p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <Button href={CTAS.sell.href}>{CTAS.sell.label}</Button>
-            <Button href={CTAS.buy.href} variant="ghost">
+          <div className="-mb-6 mt-2 flex flex-nowrap gap-3 overflow-x-auto py-6">
+            <Button href={CTAS.sell.href} className="shrink-0">
+              {CTAS.sell.label}
+            </Button>
+            <Button href={CTAS.buy.href} className="shrink-0">
               {CTAS.buy.label}
             </Button>
-            <Button href={CTAS.projects.href} variant="ghost">
+            <Button href={CTAS.projects.href} className="shrink-0">
               {CTAS.projects.label}
             </Button>
           </div>
