@@ -73,7 +73,7 @@ export const PAGES: PageOutline[] = [
     slug: "our-business/industrial-dismantling",
     source: "file8.json — Pillar 01",
     eyebrow: "Our Business",
-    h1: "Industrial Dismantling, Demolition & Decommissioning in Oman",
+    h1: "Industrial Dismantling, Demolition & Decommissioning — Oman & UAE",
     lead: "Project execution connected with material segregation, recovery and responsible downstream processing — from site assessment and planning through dismantling, segregation, recovery and final reporting.",
     sections: [
       { title: "Why Al Thail — dismantling connected to resource recovery" },
@@ -91,7 +91,7 @@ export const PAGES: PageOutline[] = [
     slug: "our-business/metal-recycling-manufacturing",
     source: "file8.json — Pillar 02",
     eyebrow: "Our Business",
-    h1: "Non-Ferrous Metal Recycling & Manufacturing in Oman",
+    h1: "Non-Ferrous Metal Recycling & Manufacturing — Oman & UAE",
     lead: "Recovering value from non-ferrous materials and transforming secondary raw materials into recycled metal products — lead, aluminium, copper and brass — subject to approved specifications and production capabilities.",
     sections: [
       { title: "Metals & product families — Lead, Aluminium, Copper, Brass, (Future) Steel" },
@@ -109,7 +109,7 @@ export const PAGES: PageOutline[] = [
     slug: "our-business/scrap-trading-processing",
     source: "file8.json — Pillar 03",
     eyebrow: "Our Business",
-    h1: "Scrap Trading, Processing & Resource Recovery in Oman",
+    h1: "Scrap Trading, Processing & Resource Recovery — Oman & UAE",
     lead: "Sourcing and processing approved ferrous and non-ferrous scrap through our operating network — procurement, inspection, segregation, processing and resource recovery.",
     sections: [
       { title: "Core material categories", note: "16 categories — clear distinction between purchased / processed / feedstock" },
@@ -156,7 +156,7 @@ export const PAGES: PageOutline[] = [
       { title: "Quality & testing" },
       { title: "Buyer RFQ" },
     ],
-    ctas: [S.buy, { label: "Request a metal quotation", href: "/contact/buy-recycled-metals" }],
+    ctas: [S.buy],
   },
 
   /* --------------------------------------------------------- FACILITIES */
@@ -164,7 +164,7 @@ export const PAGES: PageOutline[] = [
     slug: "facilities",
     source: "file2.json — Facilities",
     eyebrow: "Our Facilities",
-    h1: "Recycling & Scrap Processing Facilities in Oman & the UAE",
+    h1: "Recycling & Scrap Processing Facilities — Oman & the UAE",
     lead: "A network built around access, recovery, processing and industrial value creation. Capabilities vary by location; each facility profile is presented according to its verified services, equipment, materials and operating status.",
     sections: [
       { title: "Interactive Oman & UAE map", note: "Marker categories + filter by service; verified pins only" },
@@ -246,7 +246,7 @@ export const PAGES: PageOutline[] = [
     slug: "projects",
     source: "file9.json — Projects",
     eyebrow: "Our Projects",
-    h1: "Industrial Projects & Dismantling Portfolio in Oman",
+    h1: "Industrial Projects & Dismantling Portfolio — Oman & UAE",
     lead: "Projects that connect disciplined execution with the responsible recovery of industrial materials. Each published case study is based on verified project information and approved visual evidence.",
     sections: [
       { title: "Portfolio filters", note: "Dismantling · Demolition · Decommissioning · Recycling · Resource Recovery · Metal Manufacturing · Battery Recycling · Other" },
@@ -312,7 +312,7 @@ export const PAGES: PageOutline[] = [
     slug: "sustainability/governance",
     source: "file12.json — Governance pillar",
     eyebrow: "Sustainability & ESG",
-    h1: "Governance, Ethics & Compliance at Al Thail",
+    h1: "Governance & Ethics — Compliance at Al Thail Group",
     lead: "Ethics, compliance, responsible procurement, risk management, quality, HSE governance, supplier responsibility and management accountability.",
     sections: [
       { title: "Governance approach" },
@@ -359,7 +359,7 @@ export const PAGES: PageOutline[] = [
     slug: "quality",
     source: "file13.json — Quality, HSE & Certifications",
     eyebrow: "Quality & HSE",
-    h1: "Quality, Safety & Traceability at Al Thail",
+    h1: "Quality & Safety — Traceability at Al Thail Group",
     lead: "How Al Thail controls material quality, production, health & safety and traceability across its recycling, manufacturing and industrial dismantling operations.",
     sections: [
       { title: "Quality & Testing", note: "Incoming inspection → Sorting → Segregation → Production controls → Sampling → Chemical analysis → Batch traceability → Testing → Final inspection → CoA → Dispatch" },
@@ -456,7 +456,7 @@ export const PAGES: PageOutline[] = [
     slug: "contact/start-a-project",
     source: "file16.json — Conversion: Start an Industrial Project",
     eyebrow: "Contact",
-    h1: "Start an Industrial Dismantling or Decommissioning Project in Oman",
+    h1: "Start a Project — Industrial Dismantling & Decommissioning in Oman",
     lead: "Share project location, scope, site information and required services. Drawings, photos and documents upload supported.",
     sections: [
       { title: "Form", note: "Company · Contact · Location · Project type · Site · Industry · Estimated scope · Expected start · Duration · Materials · Drawings · Photos · Documents · Additional requirements" },

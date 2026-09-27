@@ -10,11 +10,11 @@ export function SiteFooter() {
         <div>
           <div className="mb-4 flex items-center gap-2.5">
             <Image
-              src="/atg-logo.jpeg"
+              src="/atg-logo-white.png"
               alt="Al Thail Group of Companies"
-              width={40}
-              height={40}
-              className="size-9 rounded object-cover"
+              width={80}
+              height={80}
+              className="size-18 object-contain"
             />
             <span className="text-base font-extrabold uppercase tracking-tight text-white">
               Al Thail Group

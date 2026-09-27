@@ -27,8 +27,6 @@ export const NAV: NavItem[] = [
       { label: "Scrap Trading & Processing", href: "/our-business/scrap-trading-processing" },
     ],
   },
-  { label: "Materials We Buy", href: "/materials-we-buy" },
-  { label: "Our Products", href: "/our-products" },
   {
     label: "Facilities",
     href: "/facilities",
@@ -51,9 +49,7 @@ export const NAV: NavItem[] = [
       { label: "Oman Vision 2040", href: "/sustainability/oman-vision-2040" },
     ],
   },
-  { label: "Quality", href: "/quality" },
   { label: "Insights", href: "/insights" },
-  { label: "Careers", href: "/careers" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -77,7 +73,6 @@ export const FOOTER = {
     { label: "Projects", href: "/projects" },
     { label: "Sustainability", href: "/sustainability" },
     { label: "Insights", href: "/insights" },
-    { label: "Careers", href: "/careers" },
     { label: "Contact", href: "/contact" },
   ],
   solutions: [

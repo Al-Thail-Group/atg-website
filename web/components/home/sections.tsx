@@ -22,7 +22,7 @@ export function Hero() {
       <Container className="grid items-center gap-12 py-16 lg:grid-cols-[1.3fr_0.7fr] lg:py-24">
         <div>
           <Eyebrow>{HERO.eyebrow}</Eyebrow>
-          <h1 className="text-4xl font-extrabold uppercase leading-[1.03] tracking-tight text-ink sm:text-5xl lg:text-6xl">
+          <h1 className="max-w-4xl text-4xl font-extrabold uppercase leading-[1.03] tracking-tight text-ink sm:text-5xl">
             {HERO.h1Lead}{" "}
             <span className="text-green-bright">{HERO.h1Accent}</span>
           </h1>

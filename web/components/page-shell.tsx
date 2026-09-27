@@ -9,6 +9,8 @@ import type { PageOutline } from "@/lib/pages";
  * content sections (from the client content docs). Not final copy.
  */
 export function PageShell({ page }: { page: PageOutline }) {
+  const [h1Lead, h1Accent] = page.h1.split("—").map((s) => s.trim());
+
   return (
     <>
       <section className="border-b border-line bg-surface">
@@ -26,12 +28,19 @@ export function PageShell({ page }: { page: PageOutline }) {
                 <span aria-hidden>/</span>
               </>
             ) : null}
-            <span className="text-ink-soft">{page.h1.split("—")[0].trim()}</span>
+            <span className="text-ink-soft">{h1Lead}</span>
           </nav>
 
           <Eyebrow>{page.eyebrow}</Eyebrow>
           <h1 className="max-w-4xl text-4xl font-extrabold uppercase leading-[1.05] tracking-tight text-ink sm:text-5xl">
-            {page.h1}
+            {h1Accent ? (
+              <>
+                {h1Lead}{" — "}
+                <span className="text-green-bright">{h1Accent}</span>
+              </>
+            ) : (
+              h1Lead
+            )}
           </h1>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-ink-soft">
             {page.lead}
