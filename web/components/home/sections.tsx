@@ -13,7 +13,29 @@ import {
   PRODUCTS,
   FACILITIES,
   WHY,
+  type MetricIcon,
 } from "@/lib/home";
+import {
+  LeafIcon,
+  PinIcon,
+  GlobeIcon,
+  BriefcaseIcon,
+  RecycleIcon,
+  BarChartIcon,
+  UsersIcon,
+  GridIcon,
+} from "@/components/icons";
+
+const METRIC_ICONS: Record<MetricIcon, typeof LeafIcon> = {
+  leaf: LeafIcon,
+  pin: PinIcon,
+  globe: GlobeIcon,
+  briefcase: BriefcaseIcon,
+  recycle: RecycleIcon,
+  "bar-chart": BarChartIcon,
+  users: UsersIcon,
+  grid: GridIcon,
+};
 
 /* ------------------------------------------------------------------ HERO */
 export function Hero() {
@@ -58,26 +80,30 @@ export function StatBar() {
     <section className="bg-bg py-10">
       <Container>
         <div className="grid grid-cols-2 divide-y divide-line rounded-card border border-line bg-surface sm:grid-cols-4 sm:divide-y-0 lg:grid-cols-8">
-          {METRICS.map((m) => (
-            <div
-              key={m.label}
-              className="flex flex-col items-start gap-1 border-line p-5 sm:border-r last:sm:border-r-0"
-            >
-              {m.pending ? (
-                <DataPending />
-              ) : (
-                <span className="tnum text-3xl font-extrabold text-green">
-                  {m.value}
+          {METRICS.map((m) => {
+            const Icon = METRIC_ICONS[m.icon];
+            return (
+              <div
+                key={m.label}
+                className="flex flex-col items-center gap-1 border-line p-5 text-center sm:border-r last:sm:border-r-0"
+              >
+                <Icon className="mb-1 size-8 text-green" />
+                {m.pending ? (
+                  <DataPending />
+                ) : (
+                  <span className="tnum text-3xl font-extrabold text-green">
+                    {m.value}
+                  </span>
+                )}
+                <span className="text-xs font-semibold uppercase tracking-[0.06em] text-ink-soft">
+                  {m.label}
                 </span>
-              )}
-              <span className="text-xs font-semibold uppercase tracking-[0.06em] text-ink-soft">
-                {m.label}
-              </span>
-              {m.sub ? (
-                <span className="text-[11px] text-ink-mute">{m.sub}</span>
-              ) : null}
-            </div>
-          ))}
+                {m.sub ? (
+                  <span className="text-[11px] text-ink-mute">{m.sub}</span>
+                ) : null}
+              </div>
+            );
+          })}
         </div>
       </Container>
     </section>

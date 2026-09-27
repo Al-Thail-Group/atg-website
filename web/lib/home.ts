@@ -22,17 +22,33 @@ export const CIRCLE_STEPS = [
   "Supply",
 ];
 
-export type Metric = { value: string; label: string; sub?: string; pending?: boolean };
+export type MetricIcon =
+  | "leaf"
+  | "pin"
+  | "globe"
+  | "briefcase"
+  | "recycle"
+  | "bar-chart"
+  | "users"
+  | "grid";
+
+export type Metric = {
+  value: string;
+  label: string;
+  sub?: string;
+  pending?: boolean;
+  icon: MetricIcon;
+};
 
 export const METRICS: Metric[] = [
-  { value: "27+", label: "Years of experience", sub: "Journey began in 1998" },
-  { value: "DATA", label: "Yards & facilities", sub: "Oman & UAE", pending: true },
-  { value: "DATA", label: "Countries", pending: true },
-  { value: "DATA", label: "Industrial projects", pending: true },
-  { value: "DATA", label: "Tonnes processed", sub: "Annual", pending: true },
-  { value: "DATA", label: "Tonnes recycled", sub: "Annual", pending: true },
-  { value: "DATA", label: "Employees", pending: true },
-  { value: "DATA", label: "Material categories", pending: true },
+  { value: "27+", label: "Years of experience", sub: "Journey began in 1998", icon: "leaf" },
+  { value: "DATA", label: "Yards & facilities", sub: "Oman & UAE", pending: true, icon: "pin" },
+  { value: "DATA", label: "Countries", pending: true, icon: "globe" },
+  { value: "DATA", label: "Industrial projects", pending: true, icon: "briefcase" },
+  { value: "DATA", label: "Tonnes processed", sub: "Annual", pending: true, icon: "recycle" },
+  { value: "DATA", label: "Tonnes recycled", sub: "Annual", pending: true, icon: "bar-chart" },
+  { value: "DATA", label: "Employees", pending: true, icon: "users" },
+  { value: "DATA", label: "Material categories", pending: true, icon: "grid" },
 ];
 
 export const PILLARS = [

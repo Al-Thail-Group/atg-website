@@ -1,11 +1,20 @@
 import { CIRCLE_STEPS } from "@/lib/home";
 
+const STEP_ICONS: Record<string, string> = {
+  Collect: "/icons/circular-economy/collect.png",
+  Sort: "/icons/circular-economy/sort.png",
+  Process: "/icons/circular-economy/process.png",
+  Manufacture: "/icons/circular-economy/manufacture.png",
+  Refine: "/icons/circular-economy/refine.png",
+  Supply: "/icons/circular-economy/supply.png",
+};
+
 /**
  * Circular-economy diagram for the hero (from the mockup).
  * Pure SVG, no client JS.
  */
 export function CircularDiagram({ className = "" }: { className?: string }) {
-  const size = 360;
+  const size = 400;
   const c = size / 2;
   const r = 132;
   const n = CIRCLE_STEPS.length;
@@ -26,46 +35,43 @@ export function CircularDiagram({ className = "" }: { className?: string }) {
         strokeWidth="1.5"
         strokeDasharray="2 6"
       />
-      {/* centre */}
-      <circle cx={c} cy={c} r="46" fill="var(--color-green-soft)" stroke="var(--color-green-line)" />
-      <text
-        x={c}
-        y={c - 4}
-        textAnchor="middle"
-        fontSize="11"
-        fontWeight="800"
-        fill="var(--color-green-700)"
-        style={{ letterSpacing: "0.06em" }}
-      >
-        CIRCULAR
-      </text>
-      <text
-        x={c}
-        y={c + 12}
-        textAnchor="middle"
-        fontSize="11"
-        fontWeight="800"
-        fill="var(--color-green-700)"
-        style={{ letterSpacing: "0.06em" }}
-      >
-        ECONOMY
-      </text>
+      {/* centre recycle icon — sized to match the outer step icons */}
+      <image
+        href="/icons/circular-economy/recycle-center.png"
+        x={c - 50}
+        y={c - 50}
+        width="100"
+        height="100"
+      />
+      <circle cx={c} cy={c} r="50" fill="none" stroke="var(--color-green)" strokeWidth="1.5" />
 
       {CIRCLE_STEPS.map((step, i) => {
         const angle = (i / n) * Math.PI * 2 - Math.PI / 2;
         const x = c + r * Math.cos(angle);
         const y = c + r * Math.sin(angle);
+        // every label sits above its icon, like Collect — except Manufacture,
+        // whose label stays below (moving it up would crowd the centre icon)
+        const isManufacture = step === "Manufacture";
+        const lx = x;
+        const ly = isManufacture ? y + 30 + 17 : y - 30 - 9;
         return (
           <g key={step}>
-            <circle cx={x} cy={y} r="30" fill="#fff" stroke="var(--color-green)" strokeWidth="1.5" />
+            <image
+              href={STEP_ICONS[step]}
+              x={x - 30}
+              y={y - 30}
+              width="60"
+              height="60"
+            />
+            <circle cx={x} cy={y} r="30" fill="none" stroke="var(--color-green)" strokeWidth="1.5" />
             <text
-              x={x}
-              y={y + 3}
+              x={lx}
+              y={ly + 3}
               textAnchor="middle"
-              fontSize="9.5"
-              fontWeight="700"
-              fill="var(--color-green-900)"
-              style={{ textTransform: "uppercase", letterSpacing: "0.04em" }}
+              fontSize="10"
+              fontWeight="800"
+              fill="var(--color-green-700)"
+              style={{ textTransform: "uppercase", letterSpacing: "0.06em" }}
             >
               {step}
             </text>
