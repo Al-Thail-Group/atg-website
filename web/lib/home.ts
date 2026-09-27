@@ -22,6 +22,47 @@ export const CIRCLE_STEPS = [
   "Supply",
 ];
 
+// Same 6 stages as CIRCLE_STEPS, with one-line copy for the 3D atom scene's
+// scroll-synced label panel (components/circular-economy).
+export const CIRCULAR_ECONOMY_STAGES = [
+  {
+    id: "collect",
+    label: "Collect",
+    description:
+      "Scrap and end-of-life materials gathered from industrial, commercial and municipal sources.",
+  },
+  {
+    id: "sort",
+    label: "Sort",
+    description:
+      "Materials separated by type, grade and alloy to maximise recovery value.",
+  },
+  {
+    id: "process",
+    label: "Process",
+    description:
+      "Shredding, baling and preparation turn raw scrap into mill-ready feedstock.",
+  },
+  {
+    id: "manufacture",
+    label: "Manufacture",
+    description:
+      "Recovered metal is recast and formed into new industrial products.",
+  },
+  {
+    id: "refine",
+    label: "Refine",
+    description:
+      "Purification and quality control bring output up to certified specification.",
+  },
+  {
+    id: "supply",
+    label: "Supply",
+    description:
+      "Finished materials and products delivered back into regional supply chains.",
+  },
+] as const;
+
 export type MetricIcon =
   | "leaf"
   | "pin"
