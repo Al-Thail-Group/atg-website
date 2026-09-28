@@ -17,7 +17,7 @@ export type NavItem = { label: string; href: string; children?: NavChild[] };
 
 export const NAV: NavItem[] = [
   { label: "Home", href: "/" },
-  { label: "About", href: "/about" },
+  { label: "About Us", href: "/about" },
   {
     label: "Our Business",
     href: "/our-business",
@@ -65,7 +65,7 @@ export const CTAS = {
 
 export const FOOTER = {
   brandStatement:
-    "Al Thail Group of Companies — from scrap to sky. Transforming industrial materials into resources for a more circular industrial future.",
+    "Al Thail Group of Companies — Transforming industrial materials into resources for a more circular industrial future.",
   quickLinks: [
     { label: "About Us", href: "/about" },
     { label: "Our Business", href: "/our-business" },
@@ -82,11 +82,10 @@ export const FOOTER = {
     { label: "Battery Recycling", href: "/facilities/sohar" },
     { label: "Resource Recovery", href: "/our-business/scrap-trading-processing" },
   ],
-  legal: [
-    { label: "Privacy Policy", href: "#" },
-    { label: "Cookie Policy", href: "#" },
-    { label: "Terms of Use", href: "#" },
-    { label: "Disclaimer", href: "#" },
-  ],
-  contactLine: "Sohar, Sultanate of Oman",
-} as const;
+  // Privacy Policy / Cookie Policy / Terms of Use / Disclaimer — add once drafted.
+  legal: [] as { label: string; href: string }[],
+  contactLine: "Misfah, Muscat, Sultanate of Oman",
+  phone:"Phone : 00968 99455690",
+  email:"Email : info@althailoman.com",
+  whatsapp:"WhatsApp : 00968 99455690"
+};

@@ -15,9 +15,16 @@ export function Container({
   );
 }
 
-export function Eyebrow({ children }: { children: ReactNode }) {
+export function Eyebrow({
+  children,
+  size,
+}: {
+  children: ReactNode;
+  size?: "2xl";
+}) {
+  const sizeClass = size === "2xl" ? "text-2xl" : "text-sm sm:text-base";
   return (
-    <p className="mb-4 text-sm font-extrabold uppercase tracking-[0.14em] text-green sm:text-base">
+    <p className={`mb-4 font-extrabold uppercase tracking-[0.14em] text-green ${sizeClass}`}>
       {children}
     </p>
   );
@@ -49,7 +56,7 @@ export function Button({
   className = "",
 }: ButtonProps) {
   const base =
-    "btn-hover-glow inline-flex items-center gap-2 rounded-md px-5 py-3 text-sm font-bold uppercase tracking-[0.06em] transition-all duration-500 ease-out";
+    "btn-hover-glow inline-flex items-center rounded-md px-5 py-3 text-sm font-bold uppercase tracking-[0.06em] transition-all duration-500 ease-out";
   const styles: Record<NonNullable<ButtonProps["variant"]>, string> = {
     primary: "btn-gradient text-white",
     "solid-light": "bg-white text-green hover:bg-green-soft",
@@ -61,7 +68,6 @@ export function Button({
   return (
     <Link href={href} className={`${base} ${styles[variant]} ${className}`}>
       {children}
-      <span aria-hidden>&rarr;</span>
     </Link>
   );
 }

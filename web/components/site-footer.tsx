@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { FOOTER, BRAND } from "@/lib/site";
-import { Container, VerifyFlag } from "./ui";
+import { Container } from "./ui";
 
 export function SiteFooter() {
   return (
@@ -20,10 +20,10 @@ export function SiteFooter() {
               Al Thail Group
             </span>
           </div>
-          <p className="max-w-xs text-sm leading-relaxed">{FOOTER.brandStatement}</p>
-          <p className="mt-4 text-xs font-semibold uppercase tracking-[0.1em] text-white/50">
+          <p className="max-w-xs text-sm leading-relaxed ">{FOOTER.brandStatement}</p>
+          <h2 className="mt-4 text-base font-extrabold uppercase tracking-[0.1em] text-white">
             {BRAND.tagline}
-          </p>
+          </h2>
         </div>
 
         <FooterCol title="Quick Links" links={FOOTER.quickLinks} />
@@ -33,11 +33,10 @@ export function SiteFooter() {
           <h3 className="mb-3 text-xs font-bold uppercase tracking-[0.12em] text-white">
             Contact
           </h3>
-          <p className="text-sm">{FOOTER.contactLine}</p>
-          <p className="mt-2 text-sm">
-            Phone / Email / WhatsApp <br />
-            <VerifyFlag>Management verification required</VerifyFlag>
-          </p>
+          <p className="text-sm font-bold">{FOOTER.contactLine}</p>
+          <p className="mt-2 text-sm font-bold">{FOOTER.phone}</p>
+          <p className="mt-2 text-sm font-bold">{FOOTER.email}</p>
+          <p className="mt-2 text-sm font-bold">{FOOTER.whatsapp}</p>
           <div className="mt-4 flex gap-3 text-xs font-semibold uppercase tracking-[0.08em] text-white/60">
             <span>LinkedIn</span>
             <span>X</span>

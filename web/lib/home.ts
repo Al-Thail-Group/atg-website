@@ -22,47 +22,6 @@ export const CIRCLE_STEPS = [
   "Supply",
 ];
 
-// Same 6 stages as CIRCLE_STEPS, with one-line copy for the 3D atom scene's
-// scroll-synced label panel (components/circular-economy).
-export const CIRCULAR_ECONOMY_STAGES = [
-  {
-    id: "collect",
-    label: "Collect",
-    description:
-      "Scrap and end-of-life materials gathered from industrial, commercial and municipal sources.",
-  },
-  {
-    id: "sort",
-    label: "Sort",
-    description:
-      "Materials separated by type, grade and alloy to maximise recovery value.",
-  },
-  {
-    id: "process",
-    label: "Process",
-    description:
-      "Shredding, baling and preparation turn raw scrap into mill-ready feedstock.",
-  },
-  {
-    id: "manufacture",
-    label: "Manufacture",
-    description:
-      "Recovered metal is recast and formed into new industrial products.",
-  },
-  {
-    id: "refine",
-    label: "Refine",
-    description:
-      "Purification and quality control bring output up to certified specification.",
-  },
-  {
-    id: "supply",
-    label: "Supply",
-    description:
-      "Finished materials and products delivered back into regional supply chains.",
-  },
-] as const;
-
 export type MetricIcon =
   | "leaf"
   | "pin"
@@ -83,13 +42,13 @@ export type Metric = {
 
 export const METRICS: Metric[] = [
   { value: "27+", label: "Years of experience", sub: "Journey began in 1998", icon: "leaf" },
-  { value: "DATA", label: "Yards & facilities", sub: "Oman & UAE", pending: true, icon: "pin" },
-  { value: "DATA", label: "Countries", pending: true, icon: "globe" },
-  { value: "DATA", label: "Industrial projects", pending: true, icon: "briefcase" },
-  { value: "DATA", label: "Tonnes processed", sub: "Annual", pending: true, icon: "recycle" },
-  { value: "DATA", label: "Tonnes recycled", sub: "Annual", pending: true, icon: "bar-chart" },
-  { value: "DATA", label: "Employees", pending: true, icon: "users" },
-  { value: "DATA", label: "Material categories", pending: true, icon: "grid" },
+  { value: "13", label: "Yards & facilities", sub: "Oman & UAE", icon: "pin" },
+  { value: "2", label: "Countries",  icon: "globe" },
+  { value: "100+", label: "Industrial projects",  icon: "briefcase" },
+  { value: "20000+", label: "Tonnes processed", sub: "Annual",  icon: "recycle" },
+  { value: "50000+", label: "Tonnes recycled", sub: "Annual", icon: "bar-chart" },
+  { value: "400+", label: "Employees", icon: "users" },
+  { value: "8+", label: "Material categories", icon: "grid" },
 ];
 
 export const PILLARS = [
@@ -140,7 +99,6 @@ export const LIFECYCLE = [
   "Inspect",
   "Sort",
   "Process",
-  "Recover",
   "Recycle",
   "Refine",
   "Manufacture",
@@ -148,21 +106,18 @@ export const LIFECYCLE = [
   "Industrial supply",
 ];
 
-export const ESG_PILLARS = [
-  { title: "Environment", body: "Reducing waste, conserving resources & protecting nature." },
-  { title: "Social", body: "Creating safer workplaces & empowering people." },
-  { title: "Governance", body: "Operating with integrity, transparency & accountability." },
-  { title: "Circular Value", body: "Turning waste into resources. Creating value." },
-];
-
-export const ESG_METRICS = [
-  "Tonnes recycled",
-  "CO₂e impact",
-  "Energy saved",
-  "Water saved",
-  "Waste diverted",
-  "Local employment",
-];
+export const LIFECYCLE_DESCRIPTIONS: Record<(typeof LIFECYCLE)[number], string> = {
+  Source: "Approved suppliers and industrial generators mark the starting point for material recovery.",
+  Collect: "Scrap and end-of-life materials gathered from industrial, commercial and municipal sources.",
+  Inspect: "Incoming loads are checked on arrival to confirm material type and condition.",
+  Sort: "Materials separated by type, grade and alloy to maximise recovery value.",
+  Process: "Shredding, baling and preparation turn raw scrap into mill-ready feedstock.",
+  Recycle: "Recovered scrap is broken down and reintroduced into the production cycle.",
+  Refine: "Purification and quality control bring output up to certified specification.",
+  Manufacture: "Recovered metal is recast and formed into new industrial products.",
+  "Quality control": "Finished products are checked against specification before release.",
+  "Industrial supply": "Finished materials and products delivered back into regional supply chains.",
+};
 
 export const MATERIALS = [
   "Ferrous Scrap",

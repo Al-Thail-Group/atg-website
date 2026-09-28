@@ -32,7 +32,7 @@ export const PAGES: PageOutline[] = [
     source: "file3.json — About Us",
     eyebrow: "About Al Thail",
     h1: "About Al Thail Group — Industrial Recycling & Resource Recovery in Oman",
-    lead: "An Oman-based industrial group whose journey has evolved from trading into an integrated ecosystem of scrap trading, resource recovery, metal recycling, secondary metal manufacturing and industrial dismantling.",
+    lead: `An Oman-based industrial group whose journey has evolved from trading into an integrated ecosystem of scrap trading, resource recovery, metal recycling, secondary metal manufacturing and industrial dismantling.`,
     sections: [
       { title: "Who we are" },
       { title: "What we stand for" },

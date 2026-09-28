@@ -1,14 +1,14 @@
 import Link from "next/link";
 import { Container, Eyebrow, Button, DataPending, VerifyFlag } from "@/components/ui";
 import { CircularDiagram } from "./circular-diagram";
+import { CircularEconomyDiagram } from "./circular-economy-diagram";
+import PresenceMap from "./presence-map-loader";
+import { CountUpValue } from "./count-up";
 import { CTAS } from "@/lib/site";
 import {
   HERO,
   METRICS,
   PILLARS,
-  LIFECYCLE,
-  ESG_PILLARS,
-  ESG_METRICS,
   MATERIALS,
   PRODUCTS,
   FACILITIES,
@@ -43,7 +43,9 @@ export function Hero() {
     <section className="relative overflow-hidden border-b border-line bg-surface">
       <Container className="grid items-center gap-12 py-16 lg:grid-cols-[1.3fr_0.7fr] lg:py-24">
         <div>
-          <Eyebrow>{HERO.eyebrow}</Eyebrow>
+          <h2 className="mb-4 text-[20px] font-black uppercase tracking-[0.14em] text-green sm:text-[22px]">
+            {HERO.eyebrow}
+          </h2>
           <h1 className="max-w-4xl text-4xl font-extrabold uppercase leading-[1.03] tracking-tight text-ink sm:text-5xl">
             {HERO.h1Lead}{" "}
             <span className="text-green-bright">{HERO.h1Accent}</span>
@@ -91,9 +93,7 @@ export function StatBar() {
                 {m.pending ? (
                   <DataPending />
                 ) : (
-                  <span className="tnum text-3xl font-extrabold text-green">
-                    {m.value}
-                  </span>
+                  <CountUpValue value={m.value} className="tnum text-3xl font-extrabold text-green" />
                 )}
                 <span className="text-xs font-semibold uppercase tracking-[0.06em] text-ink-soft">
                   {m.label}
@@ -116,13 +116,14 @@ export function Pillars() {
     <section className="py-16 sm:py-20">
       <Container>
         <div className="mb-10 text-center">
-          <Eyebrow>Our Three Core Business Pillars</Eyebrow>
+          <Eyebrow size="2xl">Our Three Core Business Pillars</Eyebrow>
         </div>
         <div className="grid gap-6 lg:grid-cols-3">
           {PILLARS.map((p) => (
-            <div
+            <Link
               key={p.number}
-              className="flex flex-col rounded-card border border-line bg-surface p-6"
+              href={p.href}
+              className="btn-hover-glow flex flex-col rounded-card border border-line bg-surface p-5 transition-all duration-500 ease-out"
             >
               <span className="text-sm font-extrabold text-green-bright">
                 {p.number}
@@ -141,15 +142,7 @@ export function Pillars() {
                   </li>
                 ))}
               </ul>
-              <div className="mt-6 pt-2">
-                <Link
-                  href={p.href}
-                  className="text-sm font-bold uppercase tracking-[0.05em] text-green hover:text-green-700"
-                >
-                  {p.cta} &rarr;
-                </Link>
-              </div>
-            </div>
+            </Link>
           ))}
         </div>
       </Container>
@@ -161,76 +154,13 @@ export function Pillars() {
 export function CircularStrip() {
   return (
     <section className="bg-green-soft py-16 sm:py-20">
-      <Container>
-        <Eyebrow>Our Circular Economy</Eyebrow>
-        <h2 className="max-w-2xl text-3xl font-extrabold uppercase tracking-tight text-ink sm:text-4xl">
+      <Container className="text-center">
+        <Eyebrow size="2xl">Our Circular Economy</Eyebrow>
+        <h2 className="mx-auto max-w-2xl text-2xl font-extrabold uppercase tracking-tight text-ink">
           Keeping materials in circulation.
         </h2>
-        <p className="mt-4 max-w-2xl text-ink-soft">
-          Through collection, inspection, sorting, processing, recovery,
-          recycling, refining, manufacturing and quality control, valuable
-          materials are prepared for a new industrial life.
-        </p>
-        <ol className="mt-8 flex flex-wrap gap-2">
-          {LIFECYCLE.map((step, i) => (
-            <li
-              key={step}
-              className="flex items-center gap-2 rounded-md border border-green-line bg-surface px-3 py-2 text-xs font-bold uppercase tracking-[0.04em] text-green-900"
-            >
-              <span className="tnum text-green-bright">
-                {String(i + 1).padStart(2, "0")}
-              </span>
-              {step}
-            </li>
-          ))}
-        </ol>
-      </Container>
-    </section>
-  );
-}
-
-/* ------------------------------------------------------------- ESG BLOCK */
-export function ImpactEsg() {
-  return (
-    <section className="py-16 sm:py-20">
-      <Container>
-        <div className="rounded-card border border-green-line bg-green-soft p-8 sm:p-12">
-          <Eyebrow>Our Impact (ESG)</Eyebrow>
-          <h2 className="max-w-3xl text-2xl font-extrabold uppercase leading-tight tracking-tight text-ink sm:text-3xl">
-            Turning waste into resources. Turning resources into value.
-          </h2>
-
-          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {ESG_PILLARS.map((p) => (
-              <div key={p.title} className="rounded-lg bg-surface p-5">
-                <h3 className="text-sm font-extrabold uppercase tracking-[0.05em] text-green">
-                  {p.title}
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-ink-soft">
-                  {p.body}
-                </p>
-              </div>
-            ))}
-          </div>
-
-          <h3 className="mt-10 text-xs font-bold uppercase tracking-[0.12em] text-ink-soft">
-            Key impact areas
-          </h3>
-          <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {ESG_METRICS.map((m) => (
-              <div
-                key={m}
-                className="flex items-center justify-between gap-3 rounded-lg bg-surface px-4 py-3"
-              >
-                <span className="text-sm font-semibold text-ink">{m}</span>
-                <DataPending>Data collection in progress</DataPending>
-              </div>
-            ))}
-          </div>
-
-          <div className="mt-8">
-            <Button href="/sustainability">View our ESG & sustainability approach</Button>
-          </div>
+        <div className="mx-auto mt-10 max-w-3xl">
+          <CircularEconomyDiagram className="w-full" />
         </div>
       </Container>
     </section>
@@ -243,7 +173,7 @@ export function MaterialsGrid() {
     <section className="border-y border-line bg-surface py-16 sm:py-20">
       <Container>
         <div className="mb-8 text-center">
-          <Eyebrow>Materials We Buy</Eyebrow>
+          <Eyebrow size="2xl">Materials We Buy</Eyebrow>
           <p className="mx-auto max-w-2xl text-ink-soft">
             We purchase approved ferrous and non-ferrous scrap from industrial,
             commercial and other approved sources.
@@ -274,13 +204,14 @@ export function ProductsProduced() {
     <section className="py-16 sm:py-20">
       <Container>
         <div className="mb-8 text-center">
-          <Eyebrow>Products We Produce</Eyebrow>
+          <Eyebrow size="2xl">Products We Produce</Eyebrow>
         </div>
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
           {PRODUCTS.map((p) => (
-            <div
+            <Link
               key={p.title}
-              className="flex flex-col rounded-card border border-line bg-surface p-5"
+              href={p.href}
+              className="btn-hover-glow flex flex-col rounded-card border border-line bg-surface p-5 transition-all duration-500 ease-out"
             >
               <div className="mb-4 h-24 rounded-md bg-surface-2" aria-hidden />
               <h3 className="text-sm font-extrabold uppercase leading-snug tracking-tight text-ink">
@@ -301,13 +232,7 @@ export function ProductsProduced() {
                   </li>
                 ))}
               </ul>
-              <Link
-                href={p.href}
-                className="mt-4 text-xs font-bold uppercase tracking-[0.05em] text-green hover:text-green-700"
-              >
-                {p.future ? "View project" : "View products"} &rarr;
-              </Link>
-            </div>
+            </Link>
           ))}
         </div>
       </Container>
@@ -360,10 +285,8 @@ export function PresenceRow() {
 
         <div>
           <Eyebrow>Our Presence</Eyebrow>
-          <div className="grid h-40 place-items-center rounded-card border border-dashed border-line bg-bg text-center text-xs font-semibold uppercase tracking-[0.08em] text-ink-mute">
-            Interactive Oman &amp; UAE map
-            <br />
-            (verified pins only)
+          <div className="h-40 overflow-hidden rounded-card border border-line">
+            <PresenceMap />
           </div>
         </div>
 
@@ -424,7 +347,7 @@ export function WhyAlThail() {
     <section className="border-y border-line bg-surface py-16 sm:py-20">
       <Container>
         <div className="mb-10 text-center">
-          <Eyebrow>Why Al Thail</Eyebrow>
+          <Eyebrow size="2xl">Why Al Thail</Eyebrow>
         </div>
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {WHY.map((w) => (

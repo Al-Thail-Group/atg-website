@@ -15,12 +15,8 @@ export function CtaBand({
           {heading}
         </h2>
         <div className="flex flex-wrap gap-3">
-          {ctas.map((c, i) => (
-            <Button
-              key={c.href}
-              href={c.href}
-              variant={i === 0 ? "solid-light" : "outline"}
-            >
+          {ctas.map((c) => (
+            <Button key={c.href} href={c.href} variant="solid-light">
               {c.label}
             </Button>
           ))}

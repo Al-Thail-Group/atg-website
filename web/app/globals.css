@@ -139,3 +139,37 @@
   border-radius: 4px;
   display: inline-block;
 }
+
+/* Circular-economy diagram orbit animation: the icon+label group revolves
+   around the centre while counter-rotating itself so icons/text stay
+   upright instead of spinning. */
+@keyframes orbit-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@keyframes orbit-counter-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(-360deg); }
+}
+.orbit-spin {
+  animation: orbit-spin 95s linear infinite;
+  will-change: transform;
+}
+.orbit-counter-spin {
+  animation: orbit-counter-spin 95s linear infinite;
+  will-change: transform;
+}
+@media (prefers-reduced-motion: reduce) {
+  .orbit-spin,
+  .orbit-counter-spin {
+    animation: none;
+  }
+}
+/* Hovering any orbit node pauses the whole ring in place (both the outer
+   spin and every node's counter-spin) rather than restarting it — toggle
+   only this ancestor class, never the orbit-spin/orbit-counter-spin class
+   names themselves, or the animation clock resets. */
+.diagram-paused .orbit-spin,
+.diagram-paused .orbit-counter-spin {
+  animation-play-state: paused;
+}
