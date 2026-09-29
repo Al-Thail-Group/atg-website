@@ -138,7 +138,7 @@ export const PAGES: PageOutline[] = [
       { title: "Locations served" },
       { title: "E-Waste / WEEE", note: "Held — LEGAL/COMPLIANCE REVIEW before any page" },
     ],
-    ctas: [S.sell, { label: "Request scrap quotation", href: "/contact/sell-your-scrap" }],
+    ctas: [S.sell],
   },
 
   /* ------------------------------------------------------- OUR PRODUCTS */

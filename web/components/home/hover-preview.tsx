@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import { ChevronLeftIcon, ChevronRightIcon } from "@/components/icons";
 
 export const HOVER_TRANSITION =
   "transition-all duration-500 ease-out motion-reduce:transition-opacity motion-reduce:duration-150";
@@ -37,16 +38,23 @@ export function useHoverPreview() {
  * card keeps receiving hover/click. A full-viewport bg-ink/30 +
  * backdrop-blur-xs scrim (z-30) fades in behind everything while a card is
  * hovered. `images` entries without a match fall back to a "Photo pending"
- * placeholder.
+ * placeholder. `onPrev`/`onNext`, when given, render white left/right arrow
+ * buttons flanking the image (carousel mode) — they get pointer-events-auto
+ * (only while `hovered`) so they stay clickable despite the panel itself
+ * being pointer-events-none.
  */
 export function HoverPreviewOverlay({
   hovered,
   displayKey,
   images,
+  onPrev,
+  onNext,
 }: {
   hovered: boolean;
   displayKey: string | null;
   images: Partial<Record<string, string>>;
+  onPrev?: () => void;
+  onNext?: () => void;
 }) {
   return (
     <>
@@ -76,6 +84,18 @@ export function HoverPreviewOverlay({
                 sizes="80vw"
                 className="object-cover"
               />
+              {/* Cinematic vignette: a light dark gradient fading in from
+                  all four edges, on top of the image but under the label. */}
+              <div
+                className="pointer-events-none absolute inset-0"
+                style={{
+                  background:
+                    "linear-gradient(to top, rgba(0,0,0,0.35), transparent 22%), " +
+                    "linear-gradient(to bottom, rgba(0,0,0,0.35), transparent 22%), " +
+                    "linear-gradient(to left, rgba(0,0,0,0.25), transparent 12%), " +
+                    "linear-gradient(to right, rgba(0,0,0,0.25), transparent 12%)",
+                }}
+              />
               <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent p-6 pt-20">
                 <span className="text-sm font-extrabold uppercase tracking-[0.08em] text-white">
                   {displayKey}
@@ -90,6 +110,32 @@ export function HoverPreviewOverlay({
               <span className="text-xs text-ink-mute">Photo pending</span>
             </div>
           )}
+
+          {onPrev ? (
+            <button
+              type="button"
+              onClick={onPrev}
+              aria-label="Previous"
+              className={`absolute left-3 top-1/2 z-10 flex size-10 -translate-y-1/2 items-center justify-center rounded-full bg-black/30 text-white backdrop-blur-sm transition-colors hover:bg-black/50 ${
+                hovered ? "pointer-events-auto" : "pointer-events-none"
+              }`}
+            >
+              <ChevronLeftIcon className="size-6" />
+            </button>
+          ) : null}
+
+          {onNext ? (
+            <button
+              type="button"
+              onClick={onNext}
+              aria-label="Next"
+              className={`absolute right-3 top-1/2 z-10 flex size-10 -translate-y-1/2 items-center justify-center rounded-full bg-black/30 text-white backdrop-blur-sm transition-colors hover:bg-black/50 ${
+                hovered ? "pointer-events-auto" : "pointer-events-none"
+              }`}
+            >
+              <ChevronRightIcon className="size-6" />
+            </button>
+          ) : null}
         </div>
       </div>
     </>

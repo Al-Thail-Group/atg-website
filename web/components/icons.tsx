@@ -90,3 +90,19 @@ export function GridIcon({ className = "" }: IconProps) {
     </svg>
   );
 }
+
+export function ChevronLeftIcon({ className = "" }: IconProps) {
+  return (
+    <svg {...base} className={className} aria-hidden>
+      <path d="M15 5 8 12l7 7" />
+    </svg>
+  );
+}
+
+export function ChevronRightIcon({ className = "" }: IconProps) {
+  return (
+    <svg {...base} className={className} aria-hidden>
+      <path d="M9 5l7 7-7 7" />
+    </svg>
+  );
+}
