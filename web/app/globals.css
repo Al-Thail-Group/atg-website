@@ -113,7 +113,8 @@
   }
 
   .btn-hover-glow:hover,
-  .btn-hover-glow:focus-visible {
+  .btn-hover-glow:focus-visible,
+  .btn-hover-glow.is-active {
     box-shadow:
       0 0 0 2px rgba(87, 166, 60, 0.9),
       0 0 16px 4px rgba(87, 166, 60, 0.45);

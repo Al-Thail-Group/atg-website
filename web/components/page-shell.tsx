@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import Link from "next/link";
 import { Container, Eyebrow, Button, VerifyFlag } from "./ui";
 import { CtaBand } from "./cta-band";
@@ -7,8 +8,17 @@ import type { PageOutline } from "@/lib/pages";
  * Walkthrough page renderer for the visual prototype.
  * Shows the keyword H1, intro and a structured outline of the page's
  * content sections (from the client content docs). Not final copy.
+ * `children`, when given, renders between the outline and the closing CTA
+ * band — for real built-out sections a specific page needs ahead of the
+ * rest of its content (e.g. the About page's Our Commitment card).
  */
-export function PageShell({ page }: { page: PageOutline }) {
+export function PageShell({
+  page,
+  children,
+}: {
+  page: PageOutline;
+  children?: ReactNode;
+}) {
   const [h1Lead, h1Accent] = page.h1.split("—").map((s) => s.trim());
 
   return (
@@ -98,6 +108,8 @@ export function PageShell({ page }: { page: PageOutline }) {
           </p>
         </Container>
       </section>
+
+      {children}
 
       <CtaBand heading="One industrial ecosystem. Multiple paths to value." ctas={page.ctas} />
     </>

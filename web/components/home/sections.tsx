@@ -1,17 +1,13 @@
 import Link from "next/link";
-import { Container, Eyebrow, Button, DataPending, VerifyFlag } from "@/components/ui";
+import { Container, Eyebrow, Button, DataPending } from "@/components/ui";
 import { CircularDiagram } from "./circular-diagram";
 import { CircularEconomyDiagram } from "./circular-economy-diagram";
-import PresenceMap from "./presence-map-loader";
 import { CountUpValue } from "./count-up";
 import { CTAS } from "@/lib/site";
 import {
   HERO,
   METRICS,
   PILLARS,
-  MATERIALS,
-  PRODUCTS,
-  FACILITIES,
   WHY,
   type MetricIcon,
 } from "@/lib/home";
@@ -168,144 +164,10 @@ export function CircularStrip() {
 }
 
 /* ------------------------------------------------------------- MATERIALS */
-export function MaterialsGrid() {
-  return (
-    <section className="border-y border-line bg-surface py-16 sm:py-20">
-      <Container>
-        <div className="mb-8 text-center">
-          <Eyebrow size="2xl">Materials We Buy</Eyebrow>
-          <p className="mx-auto max-w-2xl text-ink-soft">
-            We purchase approved ferrous and non-ferrous scrap from industrial,
-            commercial and other approved sources.
-          </p>
-        </div>
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
-          {MATERIALS.map((m) => (
-            <Link
-              key={m}
-              href="/materials-we-buy"
-              className="rounded-lg border border-line bg-bg px-4 py-5 text-center text-sm font-semibold text-ink-soft transition-colors hover:border-green hover:text-green"
-            >
-              {m}
-            </Link>
-          ))}
-        </div>
-        <div className="mt-8 flex justify-center">
-          <Button href={CTAS.sell.href}>{CTAS.sell.label}</Button>
-        </div>
-      </Container>
-    </section>
-  );
-}
+export { MaterialsGrid } from "./materials-grid";
 
 /* -------------------------------------------------------------- PRODUCTS */
-export function ProductsProduced() {
-  return (
-    <section className="py-16 sm:py-20">
-      <Container>
-        <div className="mb-8 text-center">
-          <Eyebrow size="2xl">Products We Produce</Eyebrow>
-        </div>
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
-          {PRODUCTS.map((p) => (
-            <Link
-              key={p.title}
-              href={p.href}
-              className="btn-hover-glow flex flex-col rounded-card border border-line bg-surface p-5 transition-all duration-500 ease-out"
-            >
-              <div className="mb-4 h-24 rounded-md bg-surface-2" aria-hidden />
-              <h3 className="text-sm font-extrabold uppercase leading-snug tracking-tight text-ink">
-                {p.title}
-              </h3>
-              {p.future ? (
-                <p className="mt-2">
-                  <VerifyFlag>Expected 2027</VerifyFlag>
-                </p>
-              ) : null}
-              <ul className="mt-3 space-y-1 text-xs text-ink-soft">
-                {p.items.map((it) => (
-                  <li key={it} className="flex gap-1.5">
-                    <span className="text-green" aria-hidden>
-                      ✓
-                    </span>
-                    {it}
-                  </li>
-                ))}
-              </ul>
-            </Link>
-          ))}
-        </div>
-      </Container>
-    </section>
-  );
-}
-
-/* -------------------------------------------------------------- PRESENCE */
-export function PresenceRow() {
-  return (
-    <section className="border-y border-line bg-surface py-16 sm:py-20">
-      <Container className="grid gap-8 lg:grid-cols-4">
-        <div>
-          <Eyebrow>Our Facilities</Eyebrow>
-          <ul className="space-y-2 text-sm">
-            {FACILITIES.map((f) => (
-              <li key={f.href}>
-                <Link href={f.href} className="font-semibold text-ink-soft hover:text-green">
-                  {f.name}
-                </Link>
-              </li>
-            ))}
-          </ul>
-          <Link
-            href="/facilities"
-            className="mt-4 inline-block text-xs font-bold uppercase tracking-[0.05em] text-green"
-          >
-            View all facilities &rarr;
-          </Link>
-        </div>
-
-        <div>
-          <Eyebrow>Featured Project</Eyebrow>
-          <p className="font-extrabold uppercase leading-snug tracking-tight text-ink">
-            Industrial Plant Decommissioning Project
-          </p>
-          <p className="mt-2 text-sm text-ink-soft">
-            Complete dismantling, material recovery and site-clearance solution.
-          </p>
-          <p className="mt-2">
-            <VerifyFlag>Oman · Oil &amp; Gas — verification required</VerifyFlag>
-          </p>
-          <Link
-            href="/projects"
-            className="mt-4 inline-block text-xs font-bold uppercase tracking-[0.05em] text-green"
-          >
-            View all projects &rarr;
-          </Link>
-        </div>
-
-        <div>
-          <Eyebrow>Our Presence</Eyebrow>
-          <div className="h-40 overflow-hidden rounded-card border border-line">
-            <PresenceMap />
-          </div>
-        </div>
-
-        <div className="rounded-card bg-green-soft p-6">
-          <Eyebrow>Our Commitment</Eyebrow>
-          <p className="text-sm text-ink-soft">
-            We are committed to building a sustainable future through responsible
-            recycling, innovation and environmental stewardship.
-          </p>
-          <p className="mt-4 text-2xl font-extrabold uppercase leading-none tracking-tight text-green">
-            From Scrap
-            <br />
-            to Sky.
-          </p>
-        </div>
-      </Container>
-    </section>
-  );
-}
+export { ProductsProduced } from "./products-produced";
 
 /* ---------------------------------------------------------------- SAMAIL */
 export function SamailFeature() {

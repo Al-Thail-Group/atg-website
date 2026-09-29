@@ -1,0 +1,97 @@
+"use client";
+
+import { useState } from "react";
+import Image from "next/image";
+
+export const HOVER_TRANSITION =
+  "transition-all duration-500 ease-out motion-reduce:transition-opacity motion-reduce:duration-150";
+
+/**
+ * Shared hover-preview state for grids of cards (Materials We Buy, Products
+ * We Produce, ...): tracks the currently-hovered key and remembers the last
+ * one so the reveal panel can fade out showing its previous content instead
+ * of popping to empty.
+ */
+export function useHoverPreview() {
+  const [hovered, setHovered] = useState<string | null>(null);
+  const [lastActive, setLastActive] = useState<string | null>(null);
+
+  const activate = (key: string) => {
+    setHovered(key);
+    setLastActive(key);
+  };
+  const deactivate = () => setHovered(null);
+
+  return { hovered, displayKey: hovered ?? lastActive, activate, deactivate };
+}
+
+/**
+ * The fixed, viewport-centered image reveal used by hover-preview grids.
+ * Top is the sticky header's own height (h-24 + 1px border) plus a 10px
+ * gap; bottom is a 10% inset; left/right are 10%+50px — framed with the
+ * same border-line border as the header, and z-40 (below the header's
+ * z-50) so it never overlaps it. Gets the same btn-hover-glow green
+ * ring+glow as the Pillars/Products cards, driven by an `.is-active` class
+ * (globals.css) rather than real `:hover`, since the panel is
+ * pointer-events-none — the cursor stays "behind" it and the underlying
+ * card keeps receiving hover/click. A full-viewport bg-ink/30 +
+ * backdrop-blur-xs scrim (z-30) fades in behind everything while a card is
+ * hovered. `images` entries without a match fall back to a "Photo pending"
+ * placeholder.
+ */
+export function HoverPreviewOverlay({
+  hovered,
+  displayKey,
+  images,
+}: {
+  hovered: boolean;
+  displayKey: string | null;
+  images: Partial<Record<string, string>>;
+}) {
+  return (
+    <>
+      <div
+        className={`pointer-events-none fixed inset-0 z-30 bg-ink/30 backdrop-blur-xs ${HOVER_TRANSITION} ${
+          hovered ? "opacity-100" : "opacity-0"
+        }`}
+      />
+
+      <div
+        className={`pointer-events-none fixed top-[calc(6rem+11px)] bottom-[10%] left-[calc(10%+50px)] right-[calc(10%+50px)] z-40 flex items-center justify-center ${HOVER_TRANSITION} ${
+          hovered ? "scale-100 opacity-100" : "scale-95 opacity-0"
+        }`}
+      >
+        <div
+          className={`btn-hover-glow relative h-full w-full overflow-hidden rounded-card border border-line bg-surface-2 ${HOVER_TRANSITION} ${
+            hovered ? "is-active" : ""
+          }`}
+        >
+          {displayKey && images[displayKey] ? (
+            <>
+              <Image
+                src={images[displayKey]}
+                alt={displayKey}
+                fill
+                priority
+                sizes="80vw"
+                className="object-cover"
+              />
+              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent p-6 pt-20">
+                <span className="text-sm font-extrabold uppercase tracking-[0.08em] text-white">
+                  {displayKey}
+                </span>
+              </div>
+            </>
+          ) : (
+            <div className="flex h-full w-full flex-col items-center justify-center gap-2">
+              <span className="text-sm font-extrabold uppercase tracking-[0.08em] text-green">
+                {displayKey}
+              </span>
+              <span className="text-xs text-ink-mute">Photo pending</span>
+            </div>
+          )}
+        </div>
+      </div>
+    </>
+  );
+}

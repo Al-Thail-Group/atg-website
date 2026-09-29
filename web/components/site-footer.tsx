@@ -1,12 +1,13 @@
 import Link from "next/link";
 import Image from "next/image";
+import PresenceMap from "./home/presence-map-loader";
 import { FOOTER, BRAND } from "@/lib/site";
 import { Container } from "./ui";
 
 export function SiteFooter() {
   return (
     <footer className="mt-auto bg-green-900 text-white/80">
-      <Container className="grid gap-10 py-14 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
+      <Container className="grid gap-10 py-14 md:grid-cols-[1.4fr_1fr_1fr_1fr_1.3fr]">
         <div>
           <div className="mb-4 flex items-center gap-2.5">
             <Image
@@ -41,6 +42,15 @@ export function SiteFooter() {
             <span>LinkedIn</span>
             <span>X</span>
             <span>YouTube</span>
+          </div>
+        </div>
+
+        <div>
+          <h3 className="mb-3 text-xs font-bold uppercase tracking-[0.12em] text-white">
+            Our Presence
+          </h3>
+          <div className="h-40 overflow-hidden rounded-card border border-white/10">
+            <PresenceMap />
           </div>
         </div>
       </Container>

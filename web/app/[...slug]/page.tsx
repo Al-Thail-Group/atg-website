@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { PAGES, PAGE_MAP } from "@/lib/pages";
 import { PageShell } from "@/components/page-shell";
+import { OurCommitment } from "@/components/our-commitment";
 
 export function generateStaticParams() {
   return PAGES.map((p) => ({ slug: p.slug.split("/") }));
@@ -31,7 +32,12 @@ export default async function WalkthroughPage({
   params: Promise<Params>;
 }) {
   const { slug } = await params;
-  const page = PAGE_MAP[slug.join("/")];
+  const path = slug.join("/");
+  const page = PAGE_MAP[path];
   if (!page) notFound();
-  return <PageShell page={page} />;
+  return (
+    <PageShell page={page}>
+      {path === "about" ? <OurCommitment /> : null}
+    </PageShell>
+  );
 }

@@ -5,7 +5,6 @@ import {
   CircularStrip,
   MaterialsGrid,
   ProductsProduced,
-  PresenceRow,
   SamailFeature,
   WhyAlThail,
 } from "@/components/home/sections";
@@ -21,7 +20,6 @@ export default function HomePage() {
       <CircularStrip />
       <MaterialsGrid />
       <ProductsProduced />
-      <PresenceRow />
       <SamailFeature />
       <WhyAlThail />
       <CtaBand
