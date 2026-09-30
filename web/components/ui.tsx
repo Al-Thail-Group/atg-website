@@ -18,13 +18,16 @@ export function Container({
 export function Eyebrow({
   children,
   size,
+  className = "mb-4",
 }: {
   children: ReactNode;
   size?: "2xl";
+  /** Spacing override; defaults to the standard mb-4 below the eyebrow. */
+  className?: string;
 }) {
   const sizeClass = size === "2xl" ? "text-2xl" : "text-sm sm:text-base";
   return (
-    <p className={`mb-4 font-extrabold uppercase tracking-[0.14em] text-green ${sizeClass}`}>
+    <p className={`${className} font-extrabold uppercase tracking-[0.14em] text-green ${sizeClass}`}>
       {children}
     </p>
   );

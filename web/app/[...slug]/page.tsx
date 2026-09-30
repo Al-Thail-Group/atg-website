@@ -3,6 +3,8 @@ import { notFound } from "next/navigation";
 import { PAGES, PAGE_MAP } from "@/lib/pages";
 import { PageShell } from "@/components/page-shell";
 import { OurCommitment } from "@/components/our-commitment";
+import { WhyAlThail } from "@/components/why-al-thail";
+import { SamailFeature } from "@/components/samail-feature";
 
 export function generateStaticParams() {
   return PAGES.map((p) => ({ slug: p.slug.split("/") }));
@@ -37,7 +39,13 @@ export default async function WalkthroughPage({
   if (!page) notFound();
   return (
     <PageShell page={page}>
-      {path === "about" ? <OurCommitment /> : null}
+      {path === "about" ? (
+        <>
+          <WhyAlThail />
+          <OurCommitment />
+        </>
+      ) : null}
+      {path === "facilities/samail-2027" ? <SamailFeature /> : null}
     </PageShell>
   );
 }

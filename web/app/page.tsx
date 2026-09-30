@@ -5,8 +5,6 @@ import {
   CircularStrip,
   MaterialsGrid,
   ProductsProduced,
-  SamailFeature,
-  WhyAlThail,
 } from "@/components/home/sections";
 import { CtaBand } from "@/components/cta-band";
 import { CTAS } from "@/lib/site";
@@ -20,8 +18,6 @@ export default function HomePage() {
       <CircularStrip />
       <MaterialsGrid />
       <ProductsProduced />
-      <SamailFeature />
-      <WhyAlThail />
       <CtaBand
         heading="Your scrap has value. Let's turn it into something more."
         ctas={[CTAS.sell, CTAS.buy, CTAS.project]}

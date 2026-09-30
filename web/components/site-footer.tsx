@@ -35,9 +35,7 @@ export function SiteFooter() {
             Contact
           </h3>
           <p className="text-sm font-bold">{FOOTER.contactLine}</p>
-          <p className="mt-2 text-sm font-bold">{FOOTER.phone}</p>
           <p className="mt-2 text-sm font-bold">{FOOTER.email}</p>
-          <p className="mt-2 text-sm font-bold">{FOOTER.whatsapp}</p>
           <div className="mt-4 flex gap-3 text-xs font-semibold uppercase tracking-[0.08em] text-white/60">
             <span>LinkedIn</span>
             <span>X</span>

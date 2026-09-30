@@ -9,7 +9,6 @@ import {
   HERO,
   METRICS,
   PILLARS,
-  WHY,
   type MetricIcon,
 } from "@/lib/home";
 import {
@@ -123,7 +122,7 @@ const PILLAR_IMAGES: Record<string, string> = {
 
 export function Pillars() {
   return (
-    <section className="py-16 sm:py-20">
+    <section className="pb-4 pt-16 sm:pb-8 sm:pt-20">
       <Container>
         <div className="mb-10 text-center">
           <Eyebrow size="2xl">Our Three Core Business Pillars</Eyebrow>
@@ -174,10 +173,10 @@ export function Pillars() {
 /* ----------------------------------------------------- CIRCULAR ECONOMY */
 export function CircularStrip() {
   return (
-    <section className="relative overflow-hidden bg-green-soft py-16 sm:py-20">
+    <section className="relative overflow-hidden bg-green-soft pb-16 pt-14 sm:pb-20">
       <Image src="/backgrounds/circular-economy-meadow.png" alt="" fill sizes="100vw" className="object-cover" />
       <Container className="relative text-center">
-        <Eyebrow size="2xl">Our Circular Economy</Eyebrow>
+        <Eyebrow size="2xl" className="mb-0">Our Circular Economy</Eyebrow>
         <h2 className="mx-auto max-w-2xl text-2xl font-extrabold uppercase tracking-tight text-ink">
           Keeping materials in circulation.
         </h2>
@@ -194,60 +193,3 @@ export { MaterialsGrid } from "./materials-grid";
 
 /* -------------------------------------------------------------- PRODUCTS */
 export { ProductsProduced } from "./products-produced";
-
-/* ---------------------------------------------------------------- SAMAIL */
-export function SamailFeature() {
-  return (
-    <section className="py-16 sm:py-20">
-      <Container>
-        <div className="flex flex-col gap-6 rounded-card border border-green-line bg-green-900 p-8 text-white sm:p-12 lg:flex-row lg:items-center lg:justify-between">
-          <div>
-            <p className="text-xs font-bold uppercase tracking-[0.14em] text-white/60">
-              The Next Chapter
-            </p>
-            <h2 className="mt-2 text-2xl font-extrabold uppercase tracking-tight sm:text-3xl">
-              Steel Recycling &amp; Manufacturing — Samail, Oman
-            </h2>
-            <p className="mt-3 max-w-xl text-sm text-white/80">
-              The Samail project represents the next stage of Al Thail&apos;s
-              resource-recovery and manufacturing journey. Management has stated
-              that the steel plant is expected to begin operations from January
-              2027.
-            </p>
-            <p className="mt-4">
-              <span className="rounded bg-white/15 px-2 py-1 text-[11px] font-bold uppercase tracking-[0.08em]">
-                Upcoming development · Expected 2027
-              </span>
-            </p>
-          </div>
-          <Button href="/facilities/samail-2027" variant="solid-light">
-            Discover Samail 2027
-          </Button>
-        </div>
-      </Container>
-    </section>
-  );
-}
-
-/* ------------------------------------------------------------ WHY / ESG */
-export function WhyAlThail() {
-  return (
-    <section className="border-y border-line bg-surface py-16 sm:py-20">
-      <Container>
-        <div className="mb-10 text-center">
-          <Eyebrow size="2xl">Why Al Thail</Eyebrow>
-        </div>
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {WHY.map((w) => (
-            <div key={w.title} className="rounded-card border border-line bg-bg p-6">
-              <h3 className="text-sm font-extrabold uppercase tracking-[0.05em] text-ink">
-                {w.title}
-              </h3>
-              <p className="mt-2 text-sm leading-relaxed text-ink-soft">{w.body}</p>
-            </div>
-          ))}
-        </div>
-      </Container>
-    </section>
-  );
-}

@@ -67,7 +67,7 @@ export const PILLARS = [
   },
   {
     number: "02",
-    title: "Non-Ferrous Metal Recycling & Manufacturing",
+    title: "Ferrous & Non-Ferrous Metal Recycling & Manufacturing",
     body: "Recovering value from non-ferrous materials and transforming secondary raw materials into recycled metal products.",
     points: [
       "Aluminium, lead, copper, brass & more",
@@ -114,7 +114,7 @@ export const LIFECYCLE_DESCRIPTIONS: Record<(typeof LIFECYCLE)[number], string> 
   Process: "Shredding, baling and preparation turn raw scrap into mill-ready feedstock.",
   Recycle: "Recovered scrap is broken down and reintroduced into the production cycle.",
   Refine: "Purification and quality control bring output up to certified specification.",
-  Manufacture: "Recovered metal is recast and formed into new industrial products.",
+  Manufacture: "Recovered metal is recast and formed into new industrial products. No compromise in quality and spec in manufacturing.",
   "Quality control": "Finished products are checked against specification before release.",
   "Industrial supply": "Finished materials and products delivered back into regional supply chains.",
 };

@@ -85,7 +85,5 @@ export const FOOTER = {
   // Privacy Policy / Cookie Policy / Terms of Use / Disclaimer — add once drafted.
   legal: [] as { label: string; href: string }[],
   contactLine: "Misfah, Muscat, Sultanate of Oman",
-  phone:"Phone : 00968 99455690",
-  email:"Email : info@althailoman.com",
-  whatsapp:"WhatsApp : 00968 99455690"
+  email:"Email : info@althailoman.com"
 };
