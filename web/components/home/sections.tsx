@@ -174,8 +174,9 @@ export function Pillars() {
 /* ----------------------------------------------------- CIRCULAR ECONOMY */
 export function CircularStrip() {
   return (
-    <section className="bg-green-soft py-16 sm:py-20">
-      <Container className="text-center">
+    <section className="relative overflow-hidden bg-green-soft py-16 sm:py-20">
+      <Image src="/backgrounds/circular-economy-meadow.png" alt="" fill sizes="100vw" className="object-cover" />
+      <Container className="relative text-center">
         <Eyebrow size="2xl">Our Circular Economy</Eyebrow>
         <h2 className="mx-auto max-w-2xl text-2xl font-extrabold uppercase tracking-tight text-ink">
           Keeping materials in circulation.
