@@ -76,14 +76,24 @@ export function HoverPreviewOverlay({
         >
           {displayKey && images[displayKey] ? (
             <>
-              <Image
-                src={images[displayKey]}
-                alt={displayKey}
-                fill
-                priority
-                sizes="80vw"
-                className="object-cover"
-              />
+              {/* Every photo is mounted at once and only the active one is
+                  visible, so switching never re-fetches: a single <Image>
+                  with a changing src keeps showing the previous photo
+                  until the new one finishes loading. */}
+              {Object.entries(images).map(([key, src]) =>
+                src ? (
+                  <Image
+                    key={key}
+                    src={src}
+                    alt={key}
+                    fill
+                    sizes="80vw"
+                    className={`object-cover ${
+                      key === displayKey ? "opacity-100" : "opacity-0"
+                    }`}
+                  />
+                ) : null,
+              )}
               {/* Cinematic vignette: a light dark gradient fading in from
                   all four edges, on top of the image but under the label. */}
               <div

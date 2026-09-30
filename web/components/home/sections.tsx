@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Container, Eyebrow, Button, DataPending } from "@/components/ui";
 import { CircularDiagram } from "./circular-diagram";
 import { CircularEconomyDiagram } from "./circular-economy-diagram";
@@ -37,18 +38,27 @@ const METRIC_ICONS: Record<MetricIcon, typeof LeafIcon> = {
 export function Hero() {
   return (
     <section className="relative overflow-hidden border-b border-line bg-surface">
-      <Container className="grid items-center gap-12 py-16 lg:grid-cols-[1.3fr_0.7fr] lg:py-24">
+      <Image src="/hero/main-bg.png" alt="" fill priority sizes="100vw" className="object-cover" />
+      {/* Very light black fade (5% to 1%) over the photo; hero text keeps its original colours. */}
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-black/5 to-black/[0.01]" />
+      <Container className="relative grid items-center gap-12 py-16 lg:grid-cols-[1.3fr_0.7fr] lg:py-24">
         <div>
-          <h2 className="mb-4 text-[20px] font-black uppercase tracking-[0.14em] text-green sm:text-[22px]">
-            {HERO.eyebrow}
-          </h2>
-          <h1 className="max-w-4xl text-4xl font-extrabold uppercase leading-[1.03] tracking-tight text-ink sm:text-5xl">
-            {HERO.h1Lead}{" "}
-            <span className="text-green-bright">{HERO.h1Accent}</span>
-          </h1>
-          <p className="mt-6 max-w-xl text-lg font-semibold leading-relaxed text-ink-soft">
-            {HERO.paragraph}
-          </p>
+          <div className="relative">
+            {/* 50% white wash behind the headline block only, feathered at the edges. */}
+            <div className="pointer-events-none absolute -inset-x-10 -inset-y-8 bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.5)_45%,transparent_75%)]" />
+            <div className="relative">
+  <h2 className="mb-4 text-[20px] font-black uppercase tracking-[0.14em] text-green sm:text-[22px]">
+                {HERO.eyebrow}
+              </h2>
+              <h1 className="max-w-4xl text-4xl font-extrabold uppercase leading-[1.03] tracking-tight text-ink sm:text-5xl">
+                {HERO.h1Lead}{" "}
+                <span className="text-green-bright">{HERO.h1Accent}</span>
+              </h1>
+              <p className="mt-6 max-w-xl text-lg font-semibold leading-relaxed text-[#22241f]">
+                {HERO.paragraph}
+              </p>
+            </div>
+          </div>
           <div className="-mb-6 mt-2 flex flex-nowrap gap-3 overflow-x-auto py-6">
             <Button href={CTAS.sell.href} className="shrink-0">
               {CTAS.sell.label}
@@ -60,9 +70,6 @@ export function Hero() {
               {CTAS.projects.label}
             </Button>
           </div>
-          <p className="mt-8 text-xs font-semibold uppercase tracking-[0.1em] text-ink-mute">
-            {HERO.micro}
-          </p>
         </div>
         <div className="mx-auto w-full max-w-sm">
           <CircularDiagram className="w-full" />

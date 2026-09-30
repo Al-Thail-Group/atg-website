@@ -71,6 +71,10 @@ export function CircularDiagram({ className = "" }: { className?: string }) {
               fontSize="10"
               fontWeight="800"
               fill="var(--color-green-700)"
+              stroke="#fff"
+              strokeWidth="3.5"
+              strokeLinejoin="round"
+              paintOrder="stroke"
               style={{ textTransform: "uppercase", letterSpacing: "0.06em" }}
             >
               {step}
