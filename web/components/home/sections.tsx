@@ -114,6 +114,13 @@ export function StatBar() {
 }
 
 /* --------------------------------------------------------------- PILLARS */
+// Card photo per pillar, keyed by PILLARS[].number.
+const PILLAR_IMAGES: Record<string, string> = {
+  "01": "/pillars/industrial-dismantling.png",
+  "02": "/pillars/non-ferrous-recycling.png",
+  "03": "/pillars/scrap-trading.png",
+};
+
 export function Pillars() {
   return (
     <section className="py-16 sm:py-20">
@@ -128,6 +135,17 @@ export function Pillars() {
               href={p.href}
               className="btn-hover-glow flex flex-col rounded-card border border-line bg-surface p-5 transition-all duration-500 ease-out"
             >
+              {PILLAR_IMAGES[p.number] ? (
+                <div className="relative mb-4 aspect-video overflow-hidden rounded-md bg-surface-2">
+                  <Image
+                    src={PILLAR_IMAGES[p.number]}
+                    alt={p.title}
+                    fill
+                    sizes="(min-width: 1024px) 33vw, 100vw"
+                    className="object-cover"
+                  />
+                </div>
+              ) : null}
               <span className="text-sm font-extrabold text-green-bright">
                 {p.number}
               </span>

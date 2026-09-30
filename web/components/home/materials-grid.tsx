@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { Container, Eyebrow, Button } from "@/components/ui";
 import { CTAS } from "@/lib/site";
-import { MATERIALS } from "@/lib/home";
+import { MATERIALS, MATERIAL_DESCRIPTIONS } from "@/lib/home";
 import { HOVER_TRANSITION, HoverPreviewOverlay } from "./hover-preview";
 
 // Filled in per material as real photography is supplied — materials
@@ -142,6 +142,7 @@ export function MaterialsGrid() {
             hovered={open}
             displayKey={MATERIALS[index]}
             images={MATERIAL_IMAGES}
+            descriptions={MATERIAL_DESCRIPTIONS}
             onPrev={prev}
             onNext={next}
           />

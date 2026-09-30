@@ -47,14 +47,21 @@ export function HoverPreviewOverlay({
   hovered,
   displayKey,
   images,
+  descriptions,
   onPrev,
   onNext,
+  prevDisabled = false,
+  nextDisabled = false,
 }: {
   hovered: boolean;
   displayKey: string | null;
   images: Partial<Record<string, string>>;
+  descriptions?: Partial<Record<string, string>>;
   onPrev?: () => void;
   onNext?: () => void;
+  /** Carousel without wrap-around: grey out the arrow at either end. */
+  prevDisabled?: boolean;
+  nextDisabled?: boolean;
 }) {
   return (
     <>
@@ -106,10 +113,15 @@ export function HoverPreviewOverlay({
                     "linear-gradient(to right, rgba(0,0,0,0.25), transparent 12%)",
                 }}
               />
-              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent p-6 pt-20">
-                <span className="text-sm font-extrabold uppercase tracking-[0.08em] text-white">
+              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 via-black/65 to-transparent p-6 pt-28">
+                <span className="block text-2xl font-black uppercase tracking-[0.08em] text-white [text-shadow:0_1px_6px_rgba(0,0,0,0.8)]">
                   {displayKey}
                 </span>
+                {descriptions?.[displayKey] ? (
+                  <p className="mt-2 max-w-4xl text-lg font-bold leading-snug text-white [text-shadow:0_1px_6px_rgba(0,0,0,0.8)]">
+                    {descriptions[displayKey]}
+                  </p>
+                ) : null}
               </div>
             </>
           ) : (
@@ -125,8 +137,9 @@ export function HoverPreviewOverlay({
             <button
               type="button"
               onClick={onPrev}
+              disabled={prevDisabled}
               aria-label="Previous"
-              className={`absolute left-3 top-1/2 z-10 flex size-10 -translate-y-1/2 items-center justify-center rounded-full bg-black/30 text-white backdrop-blur-sm transition-colors hover:bg-black/50 ${
+              className={`absolute left-3 top-1/2 z-10 flex size-10 -translate-y-1/2 items-center justify-center rounded-full bg-black/30 text-white backdrop-blur-sm transition-colors hover:bg-black/50 disabled:cursor-not-allowed disabled:opacity-30 disabled:hover:bg-black/30 ${
                 hovered ? "pointer-events-auto" : "pointer-events-none"
               }`}
             >
@@ -138,8 +151,9 @@ export function HoverPreviewOverlay({
             <button
               type="button"
               onClick={onNext}
+              disabled={nextDisabled}
               aria-label="Next"
-              className={`absolute right-3 top-1/2 z-10 flex size-10 -translate-y-1/2 items-center justify-center rounded-full bg-black/30 text-white backdrop-blur-sm transition-colors hover:bg-black/50 ${
+              className={`absolute right-3 top-1/2 z-10 flex size-10 -translate-y-1/2 items-center justify-center rounded-full bg-black/30 text-white backdrop-blur-sm transition-colors hover:bg-black/50 disabled:cursor-not-allowed disabled:opacity-30 disabled:hover:bg-black/30 ${
                 hovered ? "pointer-events-auto" : "pointer-events-none"
               }`}
             >
