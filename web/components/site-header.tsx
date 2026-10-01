@@ -16,9 +16,9 @@ export function SiteHeader() {
           <Image
             src="/atg-logo.png"
             alt="Al Thail Group of Companies"
-            width={96}
-            height={96}
-            className="size-24 object-contain"
+            width={86}
+            height={86}
+            className="size-[86px] object-contain"
             priority
           />
           <span className="flex flex-col leading-tight">

@@ -7,7 +7,7 @@ Next.js 16 (App Router, Turbopack) · React 19 · Tailwind CSS v4 · Payload CMS
 - **Homepage** (`app/page.tsx` + `components/home/`) — full build to the approved green mockup, responsive.
 - **Nav walkthrough** — every top-level route renders a structured page outline from `lib/pages.ts` via `app/[...slug]/page.tsx`. Placeholder content; shows the real IA.
 - Content lives in typed local modules (`lib/site.ts`, `lib/home.ts`, `lib/pages.ts`) shaped to map onto Payload collections later.
-- Design tokens: `app/globals.css` (`@theme`). Font: **Raleway**. Logo: `public/atg-logo.png` (header, light bg) / `public/atg-logo-white.png` (footer, dark green bg) — transparent PNGs from `image_lab/ATG Logo Color Variants/brand/`.
+- Design tokens: `app/globals.css` (`@theme`). Font: **Raleway**. Logo: `public/atg-logo.png` (gold seal, transparent PNG; used in header and footer).
 
 ## Locked decisions
 
