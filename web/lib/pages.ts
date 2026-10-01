@@ -17,6 +17,8 @@ export type PageOutline = {
   source: string; // which client doc this maps to
   eyebrow: string;
   h1: string; // keyword-bearing
+  /** Optional trailing part of `h1` (no em dash) to render in the accent green. */
+  h1Accent?: string;
   lead: string;
   sections: OutlineSection[];
   ctas: Cta[];
@@ -30,9 +32,11 @@ export const PAGES: PageOutline[] = [
   {
     slug: "about",
     source: "file3.json — About Us",
-    eyebrow: "About Al Thail",
-    h1: "About Al Thail Group — Industrial Recycling & Resource Recovery in Oman",
-    lead: `An Oman-based industrial group whose journey has evolved from trading into an integrated ecosystem of scrap trading, resource recovery, metal recycling, secondary metal manufacturing and industrial dismantling.`,
+    eyebrow: "About Us",
+    h1: "FROM TRADING MATERIALS TO INDUSTRIAL RESOURCE RECOVERY",
+    h1Accent: "INDUSTRIAL RESOURCE RECOVERY",
+    // h1: "About Al Thail Group — Industrial Recycling & Resource Recovery in Oman",
+    lead: `Al Thail Group of Companies is an Oman-based industrial group whose journey has evolved from trading into a broader ecosystem of scrap trading, resource recovery, metal recycling, secondary metal manufacturing and industrial dismantling. Our focus is on recovering value from industrial materials and connecting them with their next productive use.`,
     sections: [
       { title: "Who we are" },
       { title: "What we stand for" },

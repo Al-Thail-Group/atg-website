@@ -36,11 +36,11 @@ const METRIC_ICONS: Record<MetricIcon, typeof LeafIcon> = {
 /* ------------------------------------------------------------------ HERO */
 export function Hero() {
   return (
-    <section className="relative overflow-hidden border-b border-line bg-surface">
+    <section id="home-hero" className="relative overflow-hidden border-b border-line bg-surface">
       <Image src="/hero/main-bg.png" alt="" fill priority sizes="100vw" className="object-cover" />
       {/* Very light black fade (5% to 1%) over the photo; hero text keeps its original colours. */}
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-black/5 to-black/[0.01]" />
-      <Container className="relative grid items-center gap-12 py-16 lg:grid-cols-[1.3fr_0.7fr] lg:py-24">
+      <Container className="relative grid items-center gap-12 pb-16 pt-[161px] lg:grid-cols-[1.3fr_0.7fr] lg:pb-24 lg:pt-[193px]">
         <div>
           <div className="relative">
             {/* 50% white wash behind the headline block only, feathered at the edges. */}

@@ -2,15 +2,52 @@
 
 import Link from "next/link";
 import Image from "next/image";
+import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { NAV, BRAND } from "@/lib/site";
 import { Container } from "./ui";
 
 export function SiteHeader() {
   const pathname = usePathname();
+  const isHome = pathname === "/";
+  const [scrolled, setScrolled] = useState(false);
+
+  // Home only: the header floats transparent over the hero photo and turns
+  // solid white only once the hero has scrolled out from behind it.
+  useEffect(() => {
+    if (!isHome) return;
+    const onScroll = () => {
+      const hero = document.getElementById("home-hero");
+      const headerH = document.querySelector("header")?.offsetHeight ?? 97;
+      setScrolled(hero ? hero.getBoundingClientRect().bottom <= headerH : window.scrollY > 8);
+    };
+    const raf = requestAnimationFrame(onScroll);
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => {
+      cancelAnimationFrame(raf);
+      window.removeEventListener("scroll", onScroll);
+    };
+  }, [isHome]);
+
+  const overHero = isHome && !scrolled;
 
   return (
-    <header className="sticky top-0 z-50 border-b border-line bg-surface/95 backdrop-blur">
+    <header
+      className={`${isHome ? "fixed inset-x-0" : "sticky"} top-0 z-50`}
+    >
+      {/* Solid layer fades out over the hero; a soft white scrim keeps the nav readable on the photo. */}
+      <div
+        aria-hidden
+        className={`absolute inset-0 -z-10 border-b border-line bg-surface/95 backdrop-blur transition-opacity duration-300 ${
+          overHero ? "opacity-0" : "opacity-100"
+        }`}
+      />
+      <div
+        aria-hidden
+        className={`absolute inset-0 -z-10 bg-gradient-to-b from-white/45 to-transparent transition-opacity duration-300 ${
+          overHero ? "opacity-100" : "opacity-0"
+        }`}
+      />
       <Container className="flex h-24 items-center justify-between gap-4">
         <Link href="/" className="flex items-center gap-2.5" aria-label={BRAND.name}>
           <Image

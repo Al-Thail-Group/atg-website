@@ -38,7 +38,7 @@ export default async function WalkthroughPage({
   const page = PAGE_MAP[path];
   if (!page) notFound();
   return (
-    <PageShell page={page}>
+    <PageShell page={page} hideHeroCtas={path === "about"}>
       {path === "about" ? (
         <>
           <WhyAlThail />

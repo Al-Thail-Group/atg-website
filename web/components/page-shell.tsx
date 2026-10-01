@@ -1,5 +1,4 @@
 import type { ReactNode } from "react";
-import Link from "next/link";
 import { Container, Eyebrow, Button, VerifyFlag } from "./ui";
 import { CtaBand } from "./cta-band";
 import type { PageOutline } from "@/lib/pages";
@@ -15,35 +14,29 @@ import type { PageOutline } from "@/lib/pages";
 export function PageShell({
   page,
   children,
+  hideHeroCtas = false,
 }: {
   page: PageOutline;
   children?: ReactNode;
+  hideHeroCtas?: boolean;
 }) {
   const [h1Lead, h1Accent] = page.h1.split("—").map((s) => s.trim());
+  // Explicit accent (no em dash in the heading): colour that tail, keep the lead as-is.
+  const tail =
+    page.h1Accent && page.h1.endsWith(page.h1Accent) ? page.h1Accent : null;
+  const lead = tail ? page.h1.slice(0, -tail.length).trimEnd() : null;
 
   return (
     <>
       <section className="border-b border-line bg-surface">
-        <Container className="py-14 sm:py-20">
-          <nav className="mb-6 flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.08em] text-ink-mute">
-            <Link href="/" className="hover:text-green">
-              Home
-            </Link>
-            <span aria-hidden>/</span>
-            {page.parent ? (
-              <>
-                <Link href={page.parent.href} className="hover:text-green">
-                  {page.parent.label}
-                </Link>
-                <span aria-hidden>/</span>
-              </>
-            ) : null}
-            <span className="text-ink-soft">{h1Lead}</span>
-          </nav>
-
+        <Container className="pt-8 pb-14 sm:pb-20">
           <Eyebrow>{page.eyebrow}</Eyebrow>
           <h1 className="max-w-4xl text-4xl font-extrabold uppercase leading-[1.05] tracking-tight text-ink sm:text-5xl">
-            {h1Accent ? (
+            {tail ? (
+              <>
+                {lead} <span className="text-green-bright">{tail}</span>
+              </>
+            ) : h1Accent ? (
               <>
                 {h1Lead}{" — "}
                 <span className="text-green-bright">{h1Accent}</span>
@@ -56,13 +49,15 @@ export function PageShell({
             {page.lead}
           </p>
 
-          <div className="mt-8 flex flex-wrap gap-3">
-            {page.ctas.map((c) => (
-              <Button key={c.href} href={c.href}>
-                {c.label}
-              </Button>
-            ))}
-          </div>
+          {!hideHeroCtas && (
+            <div className="mt-8 flex flex-wrap gap-3">
+              {page.ctas.map((c) => (
+                <Button key={c.href} href={c.href}>
+                  {c.label}
+                </Button>
+              ))}
+            </div>
+          )}
         </Container>
       </section>
 
