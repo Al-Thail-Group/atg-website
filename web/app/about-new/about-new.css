@@ -217,7 +217,7 @@ html:has([data-about-new]) body {
   left: 6px; top: 0.6rem; bottom: 0.6rem;
   width: 2px;
 }
-.an-timeline::before { background: rgb(255 255 255 / 0.28); }
+.an-timeline::before { background: rgb(27 29 26 / 0.18); }
 .an-timeline::after {
   background: var(--color-green-bright);
   transform-origin: top;
@@ -228,16 +228,16 @@ html:has([data-about-new]) body {
 @media (min-width: 860px) {
   .an-timeline .an-row { grid-template-columns: minmax(12rem, 20rem) 1fr; align-items: baseline; }
 }
-.an-row__label { font-size: 1rem; font-weight: 800; color: #fff; }
-.an-row__text { line-height: 1.5; color: rgb(255 255 255 / 0.92); }
+.an-row__label { font-size: 1rem; font-weight: 800; color: var(--color-ink); }
+.an-row__text { line-height: 1.5; color: var(--color-ink-soft); }
 .an-dot {
   position: absolute;
   left: -2rem;
   top: 0.35rem;
   width: 14px; height: 14px;
   border-radius: 50%;
-  border: 2px solid rgb(255 255 255 / 0.7);
-  background: var(--color-green-900);
+  border: 2px solid var(--color-ink-mute);
+  background: var(--color-surface);
   transition: background-color 400ms, border-color 400ms;
 }
 .an-row.is-on .an-dot { background: var(--color-green-bright); border-color: var(--color-green-bright); }
@@ -255,7 +255,7 @@ html:has([data-about-new]) body {
 /* Motion layer only exists once the engine has mounted (an-js). With no JS,
    reduced motion, or an engine failure, every row is simply visible. */
 .an-js .an-row { transition: opacity 500ms ease; }
-.an-js .an-row:not(.is-on) { opacity: 0.66; }
+.an-js .an-row:not(.is-on) { opacity: 0.82; }
 
 /* --------------------------------------------------- the recovery line -- */
 .an-rail {

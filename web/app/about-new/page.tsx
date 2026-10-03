@@ -108,7 +108,7 @@ export default function AboutNewPage() {
           data-an-chapter
           data-sc-act="flow"
           aria-labelledby="an-stand"
-          className="bg-surface py-20 sm:py-28"
+          className="bg-bg py-20 sm:py-28"
         >
           <div className="an-wrap an-split">
             <h2 id="an-stand" className="an-h2">
@@ -137,11 +137,11 @@ export default function AboutNewPage() {
           data-sc-act="pin"
           data-sc-span="5"
           aria-labelledby="an-story"
-          className="an-dark bg-green-900 text-white"
+          className="an-story bg-surface"
         >
           <div data-sc-stage className="an-stage">
             <div className="an-wrap an-stage__inner">
-              <h2 id="an-story" className="an-h2 an-h2--light">
+              <h2 id="an-story" className="an-h2">
                 {story.title}
               </h2>
               <Prose s={story} />
