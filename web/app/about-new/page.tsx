@@ -50,33 +50,6 @@ function Callout({ s }: { s: OutlineSection }) {
   return <blockquote className="an-callout">{s.callout}</blockquote>;
 }
 
-/** Decorative engineering-drawing marks. Purely visual, hidden from AT. */
-function DrawingMarks({ className = "" }: { className?: string }) {
-  const ticks = Array.from({ length: 41 }, (_, i) => i);
-  return (
-    <svg
-      aria-hidden
-      focusable="false"
-      className={`an-marks ${className}`}
-      viewBox="0 0 400 240"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="1"
-    >
-      <path d="M10 220H390M10 220V20" />
-      {ticks.map((i) => (
-        <path
-          key={i}
-          d={`M${10 + i * 9.5} 220v${i % 5 === 0 ? 12 : 6}`}
-        />
-      ))}
-      <circle cx="210" cy="110" r="70" />
-      <circle cx="210" cy="110" r="40" strokeDasharray="3 5" />
-      <path d="M130 110H290M210 30V190" strokeDasharray="2 6" />
-    </svg>
-  );
-}
-
 export default function AboutNewPage() {
   const page = PAGE_MAP["about"];
   const [who, stand, story, vmv, pillars, presence, leadership, esg, partner, group, philosophy] =
@@ -98,7 +71,6 @@ export default function AboutNewPage() {
           data-sc-act="flow"
           className="an-hero relative overflow-hidden bg-bg"
         >
-          <DrawingMarks className="an-hero__marks" />
           <div className="an-wrap relative">
             <p className="an-eyebrow">{page.eyebrow}</p>
             <h1 className="an-h1">
@@ -254,7 +226,6 @@ export default function AboutNewPage() {
           aria-labelledby="an-presence"
           className="relative overflow-hidden bg-bg py-20 sm:py-28"
         >
-          <DrawingMarks className="an-presence__marks" />
           <div className="an-wrap an-split relative">
             <h2 id="an-presence" className="an-h2">
               {presence.title}

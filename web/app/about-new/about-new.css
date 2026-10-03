@@ -188,11 +188,8 @@ html:has([data-about-new]) body {
 }
 .an-rule dt { font-weight: 800; color: var(--color-ink); }
 .an-rule dd { margin-top: 0.25rem; line-height: 1.6; color: var(--color-ink-soft); }
-.an-marks { position: absolute; pointer-events: none; color: var(--color-green-line); }
 .an-hero { padding-block: 3rem 4.5rem; }
 @media (min-width: 640px) { .an-hero { padding-block: 4rem 6rem; } }
-.an-hero__marks { right: -4rem; top: 1rem; width: 34rem; max-width: 80vw; opacity: 0.9; }
-.an-presence__marks { right: -3rem; bottom: -2rem; width: 28rem; max-width: 70vw; opacity: 0.8; }
 
 /* ---------------------------------------------------- pinned dark acts -- */
 .an-dark { position: relative; }
