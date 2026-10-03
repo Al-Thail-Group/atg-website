@@ -109,6 +109,51 @@ export function ScrollLayer() {
       }
     };
 
+    // ---- typewriter text ----------------------------------------------------
+    // Each [data-an-type] element becomes: typed text + the letter at the caret
+    // + the not-yet-typed remainder (visibility:hidden, so it still takes up
+    // its space and the wrapping never changes). Three nodes per element, not
+    // one per letter. A visually hidden copy keeps the full text for screen
+    // readers; the original text is restored on unmount.
+    type Typed = {
+      el: HTMLElement;
+      sec: HTMLElement;
+      letters: string[];
+      typedNode: Text;
+      cur: HTMLElement;
+      rest: HTMLElement;
+      from: number;
+      end: number;
+      shown: number;
+      original: string;
+    };
+    const typed: Typed[] = [];
+    root.querySelectorAll<HTMLElement>("[data-an-type]").forEach((el) => {
+      if (reduce) {
+        el.setAttribute("data-an-ready", "");
+        return;
+      }
+      const [from, end] = (el.getAttribute("data-an-type") ?? "0 1").split(" ").map(Number);
+      const original = el.textContent ?? "";
+      const sec = el.closest<HTMLElement>("[data-an-chapter]") ?? root;
+      const sr = document.createElement("span");
+      sr.className = "sr-only";
+      sr.textContent = original;
+      const vis = document.createElement("span");
+      vis.setAttribute("aria-hidden", "true");
+      const typedNode = document.createTextNode("");
+      const cur = document.createElement("span");
+      cur.className = "an-cur";
+      const rest = document.createElement("span");
+      rest.className = "an-rest";
+      rest.textContent = original;
+      vis.append(typedNode, cur, rest);
+      el.textContent = "";
+      el.append(sr, vis);
+      el.setAttribute("data-an-ready", "");
+      typed.push({ el, sec, letters: Array.from(original), typedNode, cur, rest, from, end, shown: 0, original });
+    });
+
     // ---- recovery line ------------------------------------------------------
     const rng = seeded(1998);
     const noiseA = Array.from({ length: POINTS }, () => rng() * 2 - 1);
@@ -193,6 +238,21 @@ export function ScrollLayer() {
       tickEls.forEach((c, i) => {
         c.dataset.on = P >= tickF[i] - 0.002 ? "1" : "0";
       });
+
+      // Typewriter: letters shown = scroll progress through this element's window.
+      for (const t of typed) {
+        const r = t.sec.getBoundingClientRect();
+        const p = (vh - r.top) / (r.height + vh);
+        const n = t.letters.length;
+        const k = Math.round(clamp((p - t.from) / Math.max(t.end - t.from, 0.001)) * n);
+        if (k === t.shown) continue;
+        t.shown = k;
+        t.typedNode.nodeValue = t.letters.slice(0, Math.max(k - 1, 0)).join("");
+        t.cur.textContent = k > 0 ? t.letters[k - 1] : "";
+        t.cur.classList.toggle("is-caret", k > 0 && k < n);
+        t.rest.textContent = t.letters.slice(k).join("");
+        t.el.classList.toggle("is-started", k > 0);
+      }
 
       // Pinned acts: rows switch on as the pin progresses (or as they are read,
       // when the act has fallen back to ordinary flow).
@@ -284,6 +344,11 @@ ${css}
       engine = null;
       styleEl?.remove();
       root.classList.remove("an-js");
+      for (const t of typed) {
+        t.el.textContent = t.original;
+        t.el.classList.remove("is-started");
+      }
+      root.querySelectorAll("[data-an-ready]").forEach((e) => e.removeAttribute("data-an-ready"));
       root.style.removeProperty("--an-header-h");
       for (const p of pins) {
         p.el.style.removeProperty("--an-story-p");

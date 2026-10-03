@@ -286,3 +286,16 @@ html:has([data-about-new]) body {
 @media (prefers-reduced-motion: reduce) {
   .an-rail { transition: none; }
 }
+
+/* ----------------------------------------------------- typewriter text -- */
+/* Hidden until the script takes over; if it never does (no JS), the fallback
+   animation shows the plain text after a short delay so it is never lost. */
+[data-an-type]:not([data-an-ready]) {
+  opacity: 0;
+  animation: an-fallback 0s 2.5s forwards;
+}
+@keyframes an-fallback { to { opacity: 1; } }
+.an-rest { visibility: hidden; }
+.an-cur.is-caret { box-shadow: 2px 0 0 var(--color-green); }
+.an-callout[data-an-type] { border-left-color: transparent; transition: border-color 200ms ease; }
+.an-callout[data-an-type].is-started { border-left-color: var(--color-green); }

@@ -21,12 +21,11 @@ export const metadata: Metadata = {
 
 // Only change to the copy: the numeric "01 · " prefixes on the pillar labels.
 /**
- * Cue window for a line-by-line scroll reveal: lines slide in one after the
- * other between scroll progress `from` and `end`, then stay (the window runs to
- * 1 with no fade-out, so the ramp is the fraction up to `end`).
+ * Typewriter window: the text types out letter by letter between scroll
+ * progress `from` and `end` of its chapter (0 = chapter enters at the bottom of
+ * the screen, 1 = it has left at the top), and un-types when scrolling back.
  */
-const scrollLines = (from: number, end: number) =>
-  `${from} 1 ${((end - from) / (1 - from)).toFixed(3)} 0`;
+const typeWindow = (from: number, end: number) => `${from.toFixed(3)} ${end.toFixed(3)}`;
 
 const stripNumber = (s: string) => s.replace(/^\d+ · /, "");
 
@@ -109,27 +108,14 @@ export default function AboutNewPage() {
                 <p
                   key={t}
                   className="an-p"
-                  data-sc-kinetic="lines"
-                  data-sc-rise="0"
-                  data-sc-cue={scrollLines(0.24 + i * 0.06, 0.4 + i * 0.075)}
+                  data-an-type={typeWindow(0.22 + i * 0.12, 0.34 + i * 0.12)}
                 >
                   {t}
                 </p>
               ))}
               {who.callout ? (
-                <blockquote
-                  className="an-callout"
-                  data-sc-reveal="up"
-                  data-sc-reveal-at="0.44 0.6"
-                >
-                  <span
-                    className="block"
-                    data-sc-kinetic="lines"
-                    data-sc-rise="0"
-                    data-sc-cue={scrollLines(0.44, 0.62)}
-                  >
-                    {who.callout}
-                  </span>
+                <blockquote className="an-callout" data-an-type={typeWindow(0.58, 0.66)}>
+                  {who.callout}
                 </blockquote>
               ) : null}
             </div>
