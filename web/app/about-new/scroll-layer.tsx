@@ -89,6 +89,8 @@ export function ScrollLayer() {
       span: el.getAttribute("data-sc-span") ?? "3",
       stage: el.querySelector<HTMLElement>("[data-sc-stage]"),
       rows: Array.from(el.querySelectorAll<HTMLElement>("[data-an-row]")),
+      stages: Array.from(el.querySelectorAll<HTMLElement>("[data-an-stage]")),
+      dots: Array.from(el.querySelectorAll<HTMLElement>("[data-an-dot]")),
     }));
 
     // Pinning only suits a tall, wide viewport: on phones and short windows the
@@ -264,12 +266,17 @@ export function ScrollLayer() {
         const n = p.rows.length;
         if (pinned) {
           const prog = clamp((H - r.top) / Math.max(r.height - stageH, 1));
-          p.el.style.setProperty("--an-story-p", String(clamp(prog / 0.9)));
           p.rows.forEach((row, i) => {
             row.classList.toggle("is-on", prog >= 0.05 + (i * 0.8) / Math.max(n - 1, 1));
           });
+          // Photo stages: one at a time, switched by scroll position.
+          const m = p.stages.length;
+          if (m) {
+            const active = Math.min(m - 1, Math.floor((prog / 0.97) * m));
+            p.stages.forEach((st, i) => st.classList.toggle("is-active", i === active));
+            p.dots.forEach((d, i) => d.classList.toggle("is-on", i <= active));
+          }
         } else {
-          p.el.style.setProperty("--an-story-p", "1");
           p.rows.forEach((row) => {
             row.classList.toggle("is-on", row.getBoundingClientRect().top < vh * 0.8);
           });
@@ -351,8 +358,9 @@ ${css}
       root.querySelectorAll("[data-an-ready]").forEach((e) => e.removeAttribute("data-an-ready"));
       root.style.removeProperty("--an-header-h");
       for (const p of pins) {
-        p.el.style.removeProperty("--an-story-p");
         p.rows.forEach((row) => row.classList.remove("is-on"));
+        p.stages.forEach((st) => st.classList.remove("is-active"));
+        p.dots.forEach((d) => d.classList.remove("is-on"));
       }
     };
   }, []);

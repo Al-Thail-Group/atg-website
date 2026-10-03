@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { PAGE_MAP, type OutlineSection } from "@/lib/pages";
 import { CtaBand } from "@/components/cta-band";
 import { OurCommitment } from "@/components/our-commitment";
@@ -26,6 +27,17 @@ export const metadata: Metadata = {
  * the screen, 1 = it has left at the top), and un-types when scrolling back.
  */
 const typeWindow = (from: number, end: number) => `${from.toFixed(3)} ${end.toFixed(3)}`;
+
+// One photo per timeline stage, in order (public/story/story-1..7.jpg).
+const STORY_ALTS = [
+  "A collector standing beside a pickup piled high with scrap metal, with mountains behind",
+  "Workers weighing scrap at a yard while a crane lifts a baled load onto a truck",
+  "Scrap vehicles feeding a shredder inside a large industrial hall",
+  "A demolition excavator dismantling an industrial plant while engineers look on",
+  "A worker scanning a bale of copper wire beside stacks of baled metal",
+  "Molten metal poured in a foundry, with rows of cast ingots in the foreground",
+  "Aerial view of an industrial processing complex with mountains and sea beyond",
+];
 
 const stripNumber = (s: string) => s.replace(/^\d+ · /, "");
 
@@ -154,7 +166,7 @@ export default function AboutNewPage() {
           data-an-chapter
           data-an-pin="story"
           data-sc-act="pin"
-          data-sc-span="5"
+          data-sc-span="6"
           aria-labelledby="an-story"
           className="an-story bg-surface"
         >
@@ -164,15 +176,30 @@ export default function AboutNewPage() {
                 {story.title}
               </h2>
               <Prose s={story} />
-              <ol className="an-timeline">
-                {story.items?.map((it) => (
-                  <li key={it.label} className="an-row" data-an-row>
-                    <span aria-hidden className="an-dot" />
-                    <h3 className="an-row__label">{it.label}</h3>
-                    <p className="an-row__text">{it.text}</p>
-                  </li>
+              <div className="an-shots">
+                {story.items?.map((it, i) => (
+                  <figure key={it.label} className="an-shot" data-an-stage>
+                    <div className="an-shot__media">
+                      <Image
+                        src={`/story/story-${i + 1}.jpg`}
+                        alt={STORY_ALTS[i] ?? ""}
+                        fill
+                        sizes="(min-width: 860px) 1340px, 100vw"
+                        className="an-shot__img"
+                      />
+                    </div>
+                    <figcaption className="an-shot__cap">
+                      <h3 className="an-shot__h">{it.label}</h3>
+                      <p className="an-shot__p">{it.text}</p>
+                    </figcaption>
+                  </figure>
                 ))}
-              </ol>
+                <div aria-hidden className="an-shots__dots">
+                  {story.items?.map((it) => (
+                    <span key={it.label} data-an-dot />
+                  ))}
+                </div>
+              </div>
             </div>
           </div>
         </section>

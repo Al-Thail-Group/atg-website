@@ -199,50 +199,90 @@ html:has([data-about-new]) body {
 .an-stage__inner { width: 100%; }
 /* Engine mounted: the stage pins under the real header (height measured at
    runtime, per breakpoint). */
-.an-root [data-sc-stage] {
+.an-js [data-sc-stage] {
   top: var(--an-header-h);
   height: calc(100svh - var(--an-header-h));
   padding-block: 1rem;
 }
-.an-root [data-sc-stage] .an-h2 { font-size: clamp(1.35rem, 2.6vw, 2rem); }
-.an-timeline {
-  position: relative;
-  margin-top: 1.25rem;
-  padding: 0 0 0 2rem;
-  list-style: none;
-  display: grid;
-  gap: 0.7rem;
-}
-.an-timeline::before, .an-timeline::after {
-  content: "";
-  position: absolute;
-  left: 6px; top: 0.6rem; bottom: 0.6rem;
-  width: 2px;
-}
-.an-timeline::before { background: rgb(27 29 26 / 0.18); }
-.an-timeline::after {
-  background: var(--color-green-bright);
-  transform-origin: top;
-  transform: scaleY(var(--an-story-p, 1));
-}
+.an-js [data-sc-stage] .an-h2 { font-size: clamp(1.35rem, 2.6vw, 2rem); }
 .an-row { position: relative; }
-.an-timeline .an-row { display: grid; gap: 0.1rem 1.5rem; }
+
+/* ------------------------------------------------- story photo stages -- */
+.an-shots { margin-top: 1.5rem; display: grid; gap: 1.5rem; }
+.an-shot { position: relative; margin: 0; }
+.an-shot__media {
+  position: relative;
+  aspect-ratio: 1600 / 672;
+  overflow: hidden;
+  border-radius: var(--radius-card);
+  background: var(--color-green-900);
+}
+.an-shot__img { object-fit: cover; }
+.an-shot__cap { padding-top: 0.75rem; }
+.an-shot__h { font-size: 1.15rem; font-weight: 800; color: var(--color-ink); }
+.an-shot__p { margin-top: 0.2rem; line-height: 1.55; color: var(--color-ink-soft); }
+.an-shots__dots { display: none; }
 @media (min-width: 860px) {
-  .an-timeline .an-row { grid-template-columns: minmax(12rem, 20rem) 1fr; align-items: baseline; }
+  .an-shot__media::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+      linear-gradient(to top, rgb(0 0 0 / 0.72), rgb(0 0 0 / 0) 58%),
+      linear-gradient(to left, rgb(0 0 0 / 0.38), rgb(0 0 0 / 0) 55%);
+  }
+  .an-shot__cap {
+    position: absolute;
+    right: 2rem;
+    bottom: 1.75rem;
+    z-index: 1;
+    max-width: 46rem;
+    padding: 0;
+    text-align: right;
+  }
+  .an-shot__h {
+    font-size: clamp(1.6rem, 2.4vw, 2.2rem);
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+    color: #fff;
+    text-shadow: 0 1px 12px rgb(0 0 0 / 0.45);
+  }
+  .an-shot__p {
+    margin-top: 0.5rem;
+    font-size: 1rem;
+    color: rgb(255 255 255 / 0.9);
+    text-shadow: 0 1px 10px rgb(0 0 0 / 0.5);
+  }
 }
-.an-row__label { font-size: 1rem; font-weight: 800; color: var(--color-ink); }
-.an-row__text { line-height: 1.5; color: var(--color-ink-soft); }
-.an-dot {
+/* Pinned (engine mounted, wide screens): the stages stack and switch by scroll. */
+.an-js [data-sc-stage] .an-stage__inner { height: 100%; display: flex; flex-direction: column; }
+.an-js [data-sc-stage] .an-shots { position: relative; flex: 1; min-height: 0; display: block; }
+.an-js [data-sc-stage] .an-shot {
   position: absolute;
-  left: -2rem;
-  top: 0.35rem;
-  width: 14px; height: 14px;
-  border-radius: 50%;
-  border: 2px solid var(--color-ink-mute);
-  background: var(--color-surface);
-  transition: background-color 400ms, border-color 400ms;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 600ms ease;
 }
-.an-row.is-on .an-dot { background: var(--color-green-bright); border-color: var(--color-green-bright); }
+.an-js [data-sc-stage] .an-shot.is-active { opacity: 1; }
+.an-js [data-sc-stage] .an-shot__media { height: 100%; aspect-ratio: auto; }
+.an-js [data-sc-stage] .an-shot__cap h3,
+.an-js [data-sc-stage] .an-shot__cap p {
+  transition: opacity 500ms ease 150ms, transform 500ms ease 150ms;
+}
+.an-js [data-sc-stage] .an-shot:not(.is-active) .an-shot__cap h3,
+.an-js [data-sc-stage] .an-shot:not(.is-active) .an-shot__cap p { opacity: 0; transform: translateY(12px); }
+.an-js [data-sc-stage] .an-shots__dots {
+  position: absolute;
+  left: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 2;
+  display: flex;
+  gap: 6px;
+}
+.an-shots__dots span { width: 22px; height: 3px; border-radius: 2px; background: rgb(255 255 255 / 0.4); transition: background-color 300ms; }
+.an-shots__dots span.is-on { background: var(--color-green-bright); }
+
 .an-philosophy { margin-top: 1.25rem; list-style: none; padding: 0; max-width: 46rem; }
 .an-philosophy .an-row {
   border-top: 1px solid rgb(255 255 255 / 0.2);
