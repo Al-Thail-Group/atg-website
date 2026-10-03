@@ -341,12 +341,20 @@ html:has([data-about-new]) body {
   transition: opacity 1500ms cubic-bezier(0.4, 0, 0.2, 1);
   pointer-events: none;
 }
-.an-story.is-first.is-fit .an-story-head { opacity: 1; }
-.an-js [data-sc-stage] .an-story-head .an-h2 {
+/* Visible from the start (dark on the white ground); turns white over the
+   first photo once it fades in, and is hidden for the later photos. */
+.an-story.is-first .an-story-head { opacity: 1; }
+.an-js [data-sc-stage] .an-story-head .an-h2,
+.an-js [data-sc-stage] .an-story-head .an-p {
+  transition: color 1500ms ease, text-shadow 1500ms ease;
+}
+.an-js [data-sc-stage] .an-story-head .an-h2 { color: var(--color-ink); }
+.an-js [data-sc-stage] .an-story-head .an-p { color: var(--color-ink-soft); }
+.an-story.is-fit [data-sc-stage] .an-story-head .an-h2 {
   color: #fff;
   text-shadow: 0 1px 14px rgb(0 0 0 / 0.5);
 }
-.an-js [data-sc-stage] .an-story-head .an-p {
+.an-story.is-fit [data-sc-stage] .an-story-head .an-p {
   color: rgb(255 255 255 / 0.94);
   text-shadow: 0 1px 12px rgb(0 0 0 / 0.55);
 }
