@@ -78,7 +78,7 @@ export default function AboutNewPage() {
               {h1Accent ? (
                 <>
                   {" "}
-                  <span className="text-green">{h1Accent}</span>
+                  <span className="text-green-bright">{h1Accent}</span>
                 </>
               ) : null}
             </h1>
