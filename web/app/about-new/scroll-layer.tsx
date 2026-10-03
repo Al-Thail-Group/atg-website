@@ -73,8 +73,16 @@ export function ScrollLayer() {
 
     // Pinning only suits a tall, wide viewport: on phones and short windows the
     // pinned acts become ordinary flow and their rows reveal as they are read.
+    const typePins = Array.from(
+      root.querySelectorAll<HTMLElement>("[data-an-typepin]"),
+    );
     const applyMode = () => {
       const compact = compactMQ.matches;
+      // "Who we are": pinned while its text types out (not on phones / short windows).
+      typePins.forEach((el) => {
+        if (compact) el.removeAttribute("data-an-pinned");
+        else el.setAttribute("data-an-pinned", "");
+      });
       for (const p of pins) {
         if (compact) {
           p.el.setAttribute("data-sc-act", "flow");
@@ -112,6 +120,8 @@ export function ScrollLayer() {
       rest: HTMLElement;
       from: number;
       end: number;
+      pinFrom: number;
+      pinEnd: number;
       shown: number;
       original: string;
     };
@@ -122,6 +132,7 @@ export function ScrollLayer() {
         return;
       }
       const [from, end] = (el.getAttribute("data-an-type") ?? "0 1").split(" ").map(Number);
+      const pinWin = (el.getAttribute("data-an-type-pin") ?? "").split(" ").map(Number);
       const original = el.textContent ?? "";
       const sec = el.closest<HTMLElement>("[data-an-chapter]") ?? root;
       const sr = document.createElement("span");
@@ -139,7 +150,20 @@ export function ScrollLayer() {
       el.textContent = "";
       el.append(sr, vis);
       el.setAttribute("data-an-ready", "");
-      typed.push({ el, sec, letters: Array.from(original), typedNode, cur, rest, from, end, shown: 0, original });
+      typed.push({
+        el,
+        sec,
+        letters: Array.from(original),
+        typedNode,
+        cur,
+        rest,
+        from,
+        end,
+        pinFrom: pinWin[0],
+        pinEnd: pinWin[1],
+        shown: 0,
+        original,
+      });
     });
 
     const measure = () => {
@@ -155,9 +179,18 @@ export function ScrollLayer() {
       // Typewriter: letters shown = scroll progress through this element's window.
       for (const t of typed) {
         const r = t.sec.getBoundingClientRect();
-        const p = (vh - r.top) / (r.height + vh);
         const n = t.letters.length;
-        const k = Math.round(clamp((p - t.from) / Math.max(t.end - t.from, 0.001)) * n);
+        let from = t.from;
+        let end = t.end;
+        let p = (vh - r.top) / (r.height + vh);
+        if (t.sec.hasAttribute("data-an-pinned") && !Number.isNaN(t.pinFrom)) {
+          // pinned: progress is the distance scrolled while the section is stuck
+          const stick = t.sec.querySelector<HTMLElement>(".an-whopin__stick");
+          p = (H - r.top) / Math.max(r.height - (stick?.offsetHeight ?? 0), 1);
+          from = t.pinFrom;
+          end = t.pinEnd;
+        }
+        const k = Math.round(clamp((p - from) / Math.max(end - from, 0.001)) * n);
         if (k === t.shown) continue;
         t.shown = k;
         t.typedNode.nodeValue = t.letters.slice(0, Math.max(k - 1, 0)).join("");
@@ -265,6 +298,7 @@ ${css}
       engine = null;
       styleEl?.remove();
       root.classList.remove("an-js");
+      typePins.forEach((el) => el.removeAttribute("data-an-pinned"));
       for (const t of typed) {
         t.el.textContent = t.original;
         t.el.classList.remove("is-started");

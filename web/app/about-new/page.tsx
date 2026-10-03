@@ -115,31 +115,39 @@ export default function AboutNewPage() {
           </div>
         </section>
 
+        {/* Who we are: pinned while its text types out, then released. */}
         <section
           data-an-chapter
-          data-sc-act="flow"
+          data-an-typepin
           aria-labelledby="an-who"
-          className="bg-bg py-20 sm:py-28"
+          className="an-whopin bg-bg"
         >
-          <div className="an-wrap an-split">
-            <h2 id="an-who" className="an-h2">
-              {who.title}
-            </h2>
-            <div className="an-col">
-              {who.paragraphs?.map((t, i) => (
-                <p
-                  key={t}
-                  className="an-p"
-                  data-an-type={typeWindow(0.22 + i * 0.12, 0.34 + i * 0.12)}
-                >
-                  {t}
-                </p>
-              ))}
-              {who.callout ? (
-                <blockquote className="an-callout" data-an-type={typeWindow(0.58, 0.66)}>
-                  {who.callout}
-                </blockquote>
-              ) : null}
+          <div className="an-whopin__stick py-20 sm:py-28">
+            <div className="an-wrap an-split">
+              <h2 id="an-who" className="an-h2">
+                {who.title}
+              </h2>
+              <div className="an-col">
+                {who.paragraphs?.map((t, i) => (
+                  <p
+                    key={t}
+                    className="an-p"
+                    data-an-type={typeWindow(0.22 + i * 0.12, 0.34 + i * 0.12)}
+                    data-an-type-pin={typeWindow(0.03 + i * 0.24, 0.26 + i * 0.24)}
+                  >
+                    {t}
+                  </p>
+                ))}
+                {who.callout ? (
+                  <blockquote
+                    className="an-callout"
+                    data-an-type={typeWindow(0.58, 0.66)}
+                    data-an-type-pin={typeWindow(0.75, 0.9)}
+                  >
+                    {who.callout}
+                  </blockquote>
+                ) : null}
+              </div>
             </div>
           </div>
         </section>

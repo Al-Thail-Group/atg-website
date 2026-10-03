@@ -389,3 +389,15 @@ html:has([data-about-new]) body {
   background: linear-gradient(to bottom, rgb(0 0 0 / 0.68), rgb(0 0 0 / 0) 52%);
 }
 .an-story.is-fit [data-sc-stage] .an-shots__dots { opacity: 1; }
+
+/* "Who we are": stays on screen while its text types out, then scrolls away.
+   (Pinning is switched on by script; without it the section is ordinary flow.) */
+.an-whopin[data-an-pinned] {
+  height: calc(100svh - var(--an-header-h, 97px) + 1000px);
+}
+.an-whopin[data-an-pinned] .an-whopin__stick {
+  position: sticky;
+  top: var(--an-header-h, 97px);
+  min-height: calc(100svh - var(--an-header-h, 97px));
+  padding-block: 2.5rem;
+}
