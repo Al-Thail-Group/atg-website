@@ -5,6 +5,7 @@ import { CtaBand } from "@/components/cta-band";
 import { OurCommitment } from "@/components/our-commitment";
 import { WhyAlThail } from "@/components/why-al-thail";
 import { ScrollLayer } from "./scroll-layer";
+import { StoryPhoto } from "./story-photo";
 import "./about-new.css";
 
 /**
@@ -90,6 +91,15 @@ export default function AboutNewPage() {
           data-sc-act="flow"
           className="an-hero relative overflow-hidden bg-bg"
         >
+          <Image
+            src="/backgrounds/about-hero.jpg"
+            alt=""
+            fill
+            priority
+            sizes="100vw"
+            className="an-hero__img"
+          />
+          <div aria-hidden className="an-hero__wash" />
           <div className="an-wrap relative">
             <p className="an-eyebrow">{page.eyebrow}</p>
             <h1 className="an-h1">
@@ -109,7 +119,7 @@ export default function AboutNewPage() {
           data-an-chapter
           data-sc-act="flow"
           aria-labelledby="an-who"
-          className="bg-bg pb-20 sm:pb-28"
+          className="bg-bg py-20 sm:py-28"
         >
           <div className="an-wrap an-split">
             <h2 id="an-who" className="an-h2">
@@ -182,15 +192,7 @@ export default function AboutNewPage() {
                 {story.items?.map((it, i) => (
                   <figure key={it.label} className="an-shot" data-an-stage>
                     <div className="an-shot__media">
-                      <Image
-                        src={`/story/story-${i + 1}.jpg`}
-                        alt={STORY_ALTS[i] ?? ""}
-                        fill
-                        unoptimized
-                        fetchPriority="low"
-                        sizes="(min-width: 860px) 1340px, 100vw"
-                        className="an-shot__img"
-                      />
+                      <StoryPhoto src={`/story/story-${i + 1}.jpg`} alt={STORY_ALTS[i] ?? ""} />
                     </div>
                     <figcaption className="an-shot__cap">
                       <h3 className="an-shot__h">{it.label}</h3>

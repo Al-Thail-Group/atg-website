@@ -57,7 +57,6 @@ export function ScrollLayer() {
     let cancelled = false;
     let engine: EngineApi | null = null;
     let raf = 0;
-    let preload = 0;
     let styleEl: HTMLStyleElement | null = null;
 
     // ---- the two pinned acts ------------------------------------------------
@@ -207,26 +206,12 @@ export function ScrollLayer() {
       schedule();
     };
 
-    const loadStoryPhotos = () => {
-      removeEventListener("scroll", loadStoryPhotos);
-      if (preload) clearTimeout(preload);
-      preload = 0;
-      root.querySelectorAll<HTMLImageElement>("[data-an-stage] img").forEach((im) => {
-        im.loading = "eager";
-      });
-    };
-
     // ---- engine lifecycle ---------------------------------------------------
     const boot = () => {
       if (cancelled || !window.ScrollCraft) return;
       applyMode();
       engine = window.ScrollCraft.mount(root);
       root.classList.add("an-js");
-      // Fetch every story photo in the background from the first scroll (or
-      // after 8s), so none is still loading when its stage is reached, without
-      // competing with the initial page load.
-      preload = window.setTimeout(loadStoryPhotos, 8000);
-      addEventListener("scroll", loadStoryPhotos, { once: true, passive: true });
       remeasure();
     };
     const onModeChange = () => {
@@ -272,8 +257,6 @@ ${css}
     return () => {
       cancelled = true;
       if (raf) cancelAnimationFrame(raf);
-      if (preload) clearTimeout(preload);
-      removeEventListener("scroll", loadStoryPhotos);
       removeEventListener("scroll", schedule);
       removeEventListener("resize", remeasure);
       compactMQ.removeEventListener("change", onModeChange);
