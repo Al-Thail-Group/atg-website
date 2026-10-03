@@ -172,10 +172,12 @@ export default function AboutNewPage() {
         >
           <div data-sc-stage className="an-stage">
             <div className="an-wrap an-stage__inner">
-              <h2 id="an-story" className="an-h2">
-                {story.title.split(" — ")[0]}
-              </h2>
-              <Prose s={story} />
+              <div className="an-story-head">
+                <h2 id="an-story" className="an-h2">
+                  {story.title.split(" — ")[0]}
+                </h2>
+                <Prose s={story} />
+              </div>
               <div className="an-shots">
                 {story.items?.map((it, i) => (
                   <figure key={it.label} className="an-shot" data-an-stage>
@@ -185,6 +187,7 @@ export default function AboutNewPage() {
                         alt={STORY_ALTS[i] ?? ""}
                         fill
                         unoptimized
+                        fetchPriority="low"
                         sizes="(min-width: 860px) 1340px, 100vw"
                         className="an-shot__img"
                       />

@@ -186,6 +186,7 @@ export function ScrollLayer() {
           if (m) {
             const active = Math.min(m - 1, Math.floor((prog / 0.97) * m));
             p.stages.forEach((st, i) => st.classList.toggle("is-active", i === active));
+            p.el.classList.toggle("is-first", active === 0);
             p.dots.forEach((d, i) => d.classList.toggle("is-on", i <= active));
           }
         } else {
@@ -204,21 +205,26 @@ export function ScrollLayer() {
       schedule();
     };
 
+    const loadStoryPhotos = () => {
+      removeEventListener("scroll", loadStoryPhotos);
+      if (preload) clearTimeout(preload);
+      preload = 0;
+      root.querySelectorAll<HTMLImageElement>("[data-an-stage] img").forEach((im) => {
+        im.loading = "eager";
+      });
+    };
+
     // ---- engine lifecycle ---------------------------------------------------
     const boot = () => {
       if (cancelled || !window.ScrollCraft) return;
       applyMode();
       engine = window.ScrollCraft.mount(root);
       root.classList.add("an-js");
-      // Fetch every story photo in the background once the page has settled, so
-      // none is still loading when its stage is reached.
-      preload = window.setTimeout(() => {
-        root
-          .querySelectorAll<HTMLImageElement>("[data-an-stage] img")
-          .forEach((im) => {
-            im.loading = "eager";
-          });
-      }, 1500);
+      // Fetch every story photo in the background from the first scroll (or
+      // after 8s), so none is still loading when its stage is reached, without
+      // competing with the initial page load.
+      preload = window.setTimeout(loadStoryPhotos, 8000);
+      addEventListener("scroll", loadStoryPhotos, { once: true, passive: true });
       remeasure();
     };
     const onModeChange = () => {
@@ -265,6 +271,7 @@ ${css}
       cancelled = true;
       if (raf) cancelAnimationFrame(raf);
       if (preload) clearTimeout(preload);
+      removeEventListener("scroll", loadStoryPhotos);
       removeEventListener("scroll", schedule);
       removeEventListener("resize", remeasure);
       compactMQ.removeEventListener("change", onModeChange);
@@ -282,6 +289,7 @@ ${css}
       for (const p of pins) {
         p.rows.forEach((row) => row.classList.remove("is-on"));
         p.stages.forEach((st) => st.classList.remove("is-active"));
+        p.el.classList.remove("is-first");
         p.dots.forEach((d) => d.classList.remove("is-on"));
       }
     };

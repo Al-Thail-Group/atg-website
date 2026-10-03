@@ -36,16 +36,18 @@ html:has([data-about-new]) body {
   overflow-x: clip;
 }
 .an-wrap {
+  --an-pl: 50px;
+  --an-pr: 1.5rem;
   width: 100%;
   max-width: none;
   margin-inline: 0;
-  padding-inline: 50px 1.5rem;
+  padding-inline: var(--an-pl) var(--an-pr);
 }
 @media (min-width: 640px) {
-  .an-wrap { padding-right: 2.5rem; }
+  .an-wrap { --an-pr: 2.5rem; }
 }
 @media (min-width: 1024px) {
-  .an-wrap { padding-right: 3rem; }
+  .an-wrap { --an-pr: 3rem; }
 }
 
 .an-split { display: grid; gap: 1.75rem; }
@@ -208,17 +210,20 @@ html:has([data-about-new]) body {
 .an-row { position: relative; }
 
 /* ------------------------------------------------- story photo stages -- */
-.an-shots { margin-top: 1.5rem; display: grid; gap: 1.5rem; }
+.an-shots {
+  margin: 1.5rem calc(-1 * var(--an-pr)) 0 calc(-1 * var(--an-pl));
+  display: grid;
+  gap: 1.5rem;
+}
 .an-shot { position: relative; margin: 0; }
 .an-shot__media {
   position: relative;
   aspect-ratio: 1600 / 672;
   overflow: hidden;
-  border-radius: var(--radius-card);
   background: var(--color-green-900);
 }
 .an-shot__img { object-fit: cover; }
-.an-shot__cap { padding-top: 0.75rem; }
+.an-shot__cap { padding: 0.75rem var(--an-pr) 0 var(--an-pl); }
 .an-shot__h { font-size: 1.15rem; font-weight: 800; color: var(--color-ink); }
 .an-shot__p { margin-top: 0.2rem; line-height: 1.55; color: var(--color-ink-soft); }
 .an-shots__dots { display: none; }
@@ -234,7 +239,7 @@ html:has([data-about-new]) body {
   }
   .an-shot__cap {
     position: absolute;
-    right: 2rem;
+    right: var(--an-pr);
     bottom: 1.75rem;
     z-index: 1;
     max-width: 46rem;
@@ -258,13 +263,13 @@ html:has([data-about-new]) body {
 /* Pinned (engine mounted, wide screens): the stages stack and switch by scroll. */
 .an-js [data-sc-stage] .an-stage__inner { height: 100%; display: flex; flex-direction: column; }
 .an-js [data-sc-stage] .an-shots {
-  position: relative;
-  flex: 1;
-  min-height: 0;
+  position: absolute;
+  inset: 0;
+  margin: 0;
   display: block;
   overflow: hidden;
-  border-radius: var(--radius-card);
 }
+.an-story [data-sc-stage] { padding-block: 0; }
 /* Blur dissolve: the outgoing photo blurs and fades while the incoming one
    resolves from blurred to sharp. Heading and description fade with their photo. */
 .an-js [data-sc-stage] .an-shot {
@@ -283,7 +288,7 @@ html:has([data-about-new]) body {
 .an-js [data-sc-stage] .an-shot__media { height: 100%; aspect-ratio: auto; border-radius: 0; }
 .an-js [data-sc-stage] .an-shots__dots {
   position: absolute;
-  left: 1.5rem;
+  left: var(--an-pl);
   bottom: 1.5rem;
   z-index: 2;
   display: flex;
@@ -321,3 +326,33 @@ html:has([data-about-new]) body {
 .an-callout[data-an-type] { border-left-color: transparent; transition: border-color 200ms ease; }
 .an-callout[data-an-type].is-started { border-left-color: var(--color-green); }
 
+
+/* Story chapter, pinned: the photo fills the whole pinned area; the chapter
+   title and intro sit over the top of the FIRST photo only. */
+.an-js [data-sc-stage] .an-story-head {
+  position: absolute;
+  top: 2rem;
+  left: var(--an-pl);
+  z-index: 5;
+  max-width: 44rem;
+  opacity: 0;
+  transition: opacity 1500ms cubic-bezier(0.4, 0, 0.2, 1);
+  pointer-events: none;
+}
+.an-story.is-first .an-story-head { opacity: 1; }
+.an-js [data-sc-stage] .an-story-head .an-h2 {
+  color: #fff;
+  text-shadow: 0 1px 14px rgb(0 0 0 / 0.5);
+}
+.an-js [data-sc-stage] .an-story-head .an-p {
+  color: rgb(255 255 255 / 0.94);
+  text-shadow: 0 1px 12px rgb(0 0 0 / 0.55);
+}
+.an-js [data-sc-stage] .an-shot:first-of-type .an-shot__media::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(to bottom, rgb(0 0 0 / 0.68), rgb(0 0 0 / 0) 52%);
+}
