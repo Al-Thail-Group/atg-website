@@ -34,6 +34,8 @@ html:has([data-about-new]) body {
 .an-root {
   --an-header-h: 97px;
   overflow-x: clip;
+  /* scroll position is corrected by script when a pin is released */
+  overflow-anchor: none;
 }
 .an-wrap {
   --an-pl: 50px;
@@ -434,3 +436,7 @@ html:has([data-about-new]) body {
     column-gap: 1cm;
   }
 }
+
+/* After "Who we are" has fully typed the pin is released: ordinary flow, with the
+   same top padding so nothing shifts. */
+.an-whopin[data-an-done] .an-whopin__stick { padding-block: 2.5rem 5rem; }

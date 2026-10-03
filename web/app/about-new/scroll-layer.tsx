@@ -12,7 +12,7 @@ import { useEffect } from "react";
  * stays readable.
  */
 
-type EngineApi = { destroy(): void };
+type EngineApi = { destroy(): void; layout(): void };
 declare global {
   interface Window {
     ScrollCraft?: { mount(root: Element, opts?: object): EngineApi };
@@ -80,7 +80,7 @@ export function ScrollLayer() {
       const compact = compactMQ.matches;
       // "Who we are": pinned while its text types out (not on phones / short windows).
       typePins.forEach((el) => {
-        if (compact) el.removeAttribute("data-an-pinned");
+        if (compact || el.hasAttribute("data-an-done")) el.removeAttribute("data-an-pinned");
         else el.setAttribute("data-an-pinned", "");
       });
       for (const p of pins) {
@@ -170,6 +170,25 @@ export function ScrollLayer() {
       root.style.setProperty("--an-header-h", `${header?.offsetHeight ?? 97}px`);
     };
 
+    // When "Who we are" has finished typing, release its pin so the page scrolls
+    // normally from there. The scroll position is corrected by exactly the
+    // height removed, so nothing visibly moves.
+    const unpin = (sec: HTMLElement, H: number) => {
+      const stick = sec.querySelector<HTMLElement>(".an-whopin__stick");
+      const stickH = stick?.offsetHeight ?? 0;
+      const r = sec.getBoundingClientRect();
+      let ref: Element | null = null;
+      if (r.top <= H + 1 && r.bottom > H + stickH * 0.1) ref = stick;
+      else if (r.bottom <= H + 1) ref = sec.nextElementSibling;
+      const before = ref ? ref.getBoundingClientRect().top : 0;
+      sec.removeAttribute("data-an-pinned");
+      if (ref) {
+        const delta = ref.getBoundingClientRect().top - before;
+        if (Math.abs(delta) > 0.5) scrollBy({ top: delta, behavior: "instant" });
+      }
+      engine?.layout();
+    };
+
     const frame = () => {
       raf = 0;
       const vh = innerHeight;
@@ -214,7 +233,10 @@ export function ScrollLayer() {
           n += t.letters.length;
           k += t.shown;
         }
-        if (n > 0 && k >= n) sec.setAttribute("data-an-done", "");
+        if (n > 0 && k >= n && !sec.hasAttribute("data-an-done")) {
+          sec.setAttribute("data-an-done", "");
+          if (sec.hasAttribute("data-an-pinned")) unpin(sec, H);
+        }
         const half = n > 0 && k / n >= 0.5;
         sec.classList.toggle("is-img1", k > 0 && !half);
         sec.classList.toggle("is-img2", half);
