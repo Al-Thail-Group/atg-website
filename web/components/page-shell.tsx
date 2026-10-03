@@ -15,10 +15,12 @@ export function PageShell({
   page,
   children,
   hideHeroCtas = false,
+  hideOutlineLabel = false,
 }: {
   page: PageOutline;
   children?: ReactNode;
   hideHeroCtas?: boolean;
+  hideOutlineLabel?: boolean;
 }) {
   const [h1Lead, h1Accent] = page.h1.split("—").map((s) => s.trim());
   // Explicit accent (no em dash in the heading): colour that tail, keep the lead as-is.
@@ -63,14 +65,16 @@ export function PageShell({
 
       <section className="py-14 sm:py-20">
         <Container>
-          <div className="mb-8 flex flex-wrap items-center gap-3">
-            <h2 className="text-sm font-bold uppercase tracking-[0.14em] text-green">
-              Page structure
-            </h2>
-            <span className="rounded bg-surface-2 px-2 py-0.5 text-[11px] font-semibold uppercase tracking-[0.08em] text-ink-mute">
-              Prototype outline · {page.source}
-            </span>
-          </div>
+          {!hideOutlineLabel && (
+            <div className="mb-8 flex flex-wrap items-center gap-3">
+              <h2 className="text-sm font-bold uppercase tracking-[0.14em] text-green">
+                Page structure
+              </h2>
+              <span className="rounded bg-surface-2 px-2 py-0.5 text-[11px] font-semibold uppercase tracking-[0.08em] text-ink-mute">
+                Prototype outline · {page.source}
+              </span>
+            </div>
+          )}
 
           <ol className="grid gap-3 sm:grid-cols-2">
             {page.sections.map((s, i) => (
@@ -89,18 +93,54 @@ export function PageShell({
                         {s.note}
                       </p>
                     ) : null}
+                    {s.paragraphs?.map((p) => (
+                      <p
+                        key={p}
+                        className="mt-3 text-sm leading-relaxed text-ink-soft"
+                      >
+                        {p}
+                      </p>
+                    ))}
+                    {s.items ? (
+                      <dl className="mt-3 space-y-3">
+                        {s.items.map((it) => (
+                          <div key={it.label}>
+                            <dt className="text-sm font-bold text-ink">
+                              {it.label}
+                            </dt>
+                            <dd className="text-sm leading-relaxed text-ink-soft">
+                              {it.text}
+                            </dd>
+                          </div>
+                        ))}
+                      </dl>
+                    ) : null}
+                    {s.bullets ? (
+                      <ul className="mt-3 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-ink-soft marker:text-green-bright">
+                        {s.bullets.map((b) => (
+                          <li key={b}>{b}</li>
+                        ))}
+                      </ul>
+                    ) : null}
+                    {s.callout ? (
+                      <p className="mt-4 border-l-4 border-green-bright pl-3 text-sm font-bold text-ink">
+                        {s.callout}
+                      </p>
+                    ) : null}
                   </div>
                 </div>
               </li>
             ))}
           </ol>
 
-          <p className="mt-8 max-w-2xl text-sm leading-relaxed text-ink-mute">
-            <VerifyFlag>Prototype</VerifyFlag>{" "}
-            This page is a structural walkthrough. Final copy, data, imagery and
-            interactive components (maps, forms, dashboards) are added at the
-            build stage from management-verified content.
-          </p>
+          {!hideOutlineLabel && (
+            <p className="mt-8 max-w-2xl text-sm leading-relaxed text-ink-mute">
+              <VerifyFlag>Prototype</VerifyFlag>{" "}
+              This page is a structural walkthrough. Final copy, data, imagery and
+              interactive components (maps, forms, dashboards) are added at the
+              build stage from management-verified content.
+            </p>
+          )}
         </Container>
       </section>
 
