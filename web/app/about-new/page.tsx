@@ -184,6 +184,7 @@ export default function AboutNewPage() {
                         src={`/story/story-${i + 1}.jpg`}
                         alt={STORY_ALTS[i] ?? ""}
                         fill
+                        unoptimized
                         sizes="(min-width: 860px) 1340px, 100vw"
                         className="an-shot__img"
                       />

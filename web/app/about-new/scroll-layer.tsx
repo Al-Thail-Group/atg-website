@@ -79,6 +79,7 @@ export function ScrollLayer() {
     let cancelled = false;
     let engine: EngineApi | null = null;
     let raf = 0;
+    let preload = 0;
     let styleEl: HTMLStyleElement | null = null;
 
     // ---- the two pinned acts ------------------------------------------------
@@ -306,6 +307,15 @@ export function ScrollLayer() {
       applyMode();
       engine = window.ScrollCraft.mount(root);
       root.classList.add("an-js");
+      // Fetch every story photo in the background once the page has settled, so
+      // none is still loading when its stage is reached.
+      preload = window.setTimeout(() => {
+        root
+          .querySelectorAll<HTMLImageElement>("[data-an-stage] img")
+          .forEach((im) => {
+            im.loading = "eager";
+          });
+      }, 1500);
       remeasure();
     };
     const onModeChange = () => {
@@ -351,6 +361,7 @@ ${css}
     return () => {
       cancelled = true;
       if (raf) cancelAnimationFrame(raf);
+      if (preload) clearTimeout(preload);
       removeEventListener("scroll", schedule);
       removeEventListener("resize", remeasure);
       compactMQ.removeEventListener("change", onModeChange);
