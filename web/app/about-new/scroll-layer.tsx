@@ -175,11 +175,16 @@ export function ScrollLayer() {
     // height removed, so nothing visibly moves.
     const unpin = (sec: HTMLElement, H: number) => {
       const stick = sec.querySelector<HTMLElement>(".an-whopin__stick");
-      const stickH = stick?.offsetHeight ?? 0;
       const r = sec.getBoundingClientRect();
+      // Keep whatever the reader is looking at where it is: the next section if
+      // it is on screen (the pinned content ends right above it, so that stays put
+      // too), otherwise the pinned content while it is on screen.
       let ref: Element | null = null;
-      if (r.top <= H + 1 && r.bottom > H + stickH * 0.1) ref = stick;
-      else if (r.bottom <= H + 1) ref = sec.nextElementSibling;
+      const next = sec.nextElementSibling;
+      const sr = stick?.getBoundingClientRect();
+      if (next && r.top <= H + 1 && next.getBoundingClientRect().top < innerHeight) ref = next;
+      else if (stick && sr && sr.bottom > H + 20 && sr.top < innerHeight - 20) ref = stick;
+      else if (r.top <= H + 1) ref = next;
       const before = ref ? ref.getBoundingClientRect().top : 0;
       sec.removeAttribute("data-an-pinned");
       if (ref) {
