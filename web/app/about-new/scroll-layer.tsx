@@ -91,7 +91,6 @@ export function ScrollLayer() {
       rows: Array.from(el.querySelectorAll<HTMLElement>("[data-an-row]")),
       stages: Array.from(el.querySelectorAll<HTMLElement>("[data-an-stage]")),
       dots: Array.from(el.querySelectorAll<HTMLElement>("[data-an-dot]")),
-      shots: el.querySelector<HTMLElement>(".an-shots"),
     }));
 
     // Pinning only suits a tall, wide viewport: on phones and short windows the
@@ -106,12 +105,12 @@ export function ScrollLayer() {
           p.el.style.height = "";
         } else {
           p.el.setAttribute("data-sc-act", "pin");
-          // Story pin: size it so one stage is just under one mouse-wheel notch
-          // (about 100px), i.e. a single scroll step changes the photo.
+          // Story pin: size it so one stage is just under two mouse-wheel notches
+          // (about 200px), i.e. two scroll steps change the photo.
           let span = p.span;
           if (p.stages.length) {
             const H = header?.offsetHeight ?? 97;
-            const travel = (p.stages.length * 96) / 0.97;
+            const travel = (p.stages.length * 192) / 0.97;
             span = ((travel + innerHeight - H) / innerHeight).toFixed(3);
           }
           p.el.setAttribute("data-sc-span", span);
@@ -284,10 +283,6 @@ export function ScrollLayer() {
             const active = Math.min(m - 1, Math.floor((prog / 0.97) * m));
             p.stages.forEach((st, i) => st.classList.toggle("is-active", i === active));
             p.dots.forEach((d, i) => d.classList.toggle("is-on", i <= active));
-            // The photos sit in a vertical strip; moving --a slides the strip, so
-            // scrolling down brings the next photo up from below and scrolling
-            // back up brings the previous one down from above.
-            p.shots?.style.setProperty("--a", String(active));
           }
         } else {
           p.rows.forEach((row) => {
@@ -373,7 +368,6 @@ ${css}
       for (const p of pins) {
         p.rows.forEach((row) => row.classList.remove("is-on"));
         p.stages.forEach((st) => st.classList.remove("is-active"));
-        p.shots?.style.removeProperty("--a");
         p.dots.forEach((d) => d.classList.remove("is-on"));
       }
     };
