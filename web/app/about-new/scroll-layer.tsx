@@ -192,7 +192,10 @@ export function ScrollLayer() {
           from = t.pinFrom;
           end = t.pinEnd;
         }
-        const k = Math.round(clamp((p - from) / Math.max(end - from, 0.001)) * n);
+        // Once the whole section has been typed it stays fully shown (one-way).
+        const k = t.sec.hasAttribute("data-an-done")
+          ? n
+          : Math.round(clamp((p - from) / Math.max(end - from, 0.001)) * n);
         if (k === t.shown) continue;
         t.shown = k;
         t.typedNode.nodeValue = t.letters.slice(0, Math.max(k - 1, 0)).join("");
@@ -211,6 +214,7 @@ export function ScrollLayer() {
           n += t.letters.length;
           k += t.shown;
         }
+        if (n > 0 && k >= n) sec.setAttribute("data-an-done", "");
         const half = n > 0 && k / n >= 0.5;
         sec.classList.toggle("is-img1", k > 0 && !half);
         sec.classList.toggle("is-img2", half);
@@ -316,6 +320,7 @@ ${css}
       root.classList.remove("an-js");
       typePins.forEach((el) => {
         el.removeAttribute("data-an-pinned");
+        el.removeAttribute("data-an-done");
         el.classList.remove("is-img1", "is-img2");
       });
       for (const t of typed) {
