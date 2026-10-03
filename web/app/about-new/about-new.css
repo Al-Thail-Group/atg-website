@@ -60,23 +60,25 @@ html:has([data-about-new]) body {
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.14em;
-  font-size: 0.9rem;
+  font-size: 0.875rem;
   color: var(--color-green);
   margin-bottom: 1rem;
 }
+@media (min-width: 640px) { .an-eyebrow { font-size: 1rem; } }
 .an-h1 {
   max-width: 56rem;
-  font-size: clamp(2.1rem, 5.2vw, 4rem);
+  font-size: 2.25rem;
   font-weight: 800;
   text-transform: uppercase;
-  line-height: 1.04;
-  letter-spacing: -0.015em;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
 }
+@media (min-width: 640px) { .an-h1 { font-size: 3rem; } }
 .an-lead {
   margin-top: 1.5rem;
   max-width: 42rem;
-  font-size: clamp(1.05rem, 1.6vw, 1.25rem);
-  line-height: 1.65;
+  font-size: 1.125rem;
+  line-height: 1.625;
   color: var(--color-ink-soft);
 }
 .an-h2 {
