@@ -58,6 +58,123 @@ function seeded(seed: number) {
   };
 }
 
+/**
+ * Pixelation transition for the story photos. A canvas over the photo panel
+ * paints the outgoing photo in growing blocks, swaps to the incoming photo at
+ * the coarsest step, then shrinks the blocks back to sharp. Falls back to the
+ * plain CSS cross-fade when a photo isn't decoded yet.
+ */
+function createPixelFx(host: HTMLElement, imgs: (HTMLImageElement | null)[]) {
+  const canvas = document.createElement("canvas");
+  canvas.className = "an-pixel";
+  canvas.setAttribute("aria-hidden", "true");
+  host.appendChild(canvas);
+  const ctx = canvas.getContext("2d");
+  const small = document.createElement("canvas");
+  const sctx = small.getContext("2d");
+  const SIZES = [3, 6, 12, 22, 38, 64]; // block size in CSS px, per step
+  const STEP = 55; // ms per step: 6 steps out + 6 steps in, about 0.66s
+  let raf = 0;
+  let start = 0;
+  let from = 0;
+  let to = 0;
+  let pending = -1;
+  let current = 0;
+
+  const ready = (i: number) => {
+    const im = imgs[i];
+    return !!im && im.complete && im.naturalWidth > 0;
+  };
+
+  function paint(i: number, block: number) {
+    const im = imgs[i];
+    if (!ctx || !sctx || !im) return;
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const w = Math.max(1, Math.round(host.clientWidth * dpr));
+    const h = Math.max(1, Math.round(host.clientHeight * dpr));
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width = w;
+      canvas.height = h;
+    }
+    const b = Math.max(1, Math.round(block * dpr));
+    const sw = Math.max(1, Math.ceil(w / b));
+    const sh = Math.max(1, Math.ceil(h / b));
+    small.width = sw;
+    small.height = sh;
+    // object-fit: cover crop of the source photo
+    const ir = im.naturalWidth / im.naturalHeight;
+    const cr = w / h;
+    let sx = 0;
+    let sy = 0;
+    let sW = im.naturalWidth;
+    let sH = im.naturalHeight;
+    if (ir > cr) {
+      sW = im.naturalHeight * cr;
+      sx = (im.naturalWidth - sW) / 2;
+    } else {
+      sH = im.naturalWidth / cr;
+      sy = (im.naturalHeight - sH) / 2;
+    }
+    sctx.imageSmoothingEnabled = true;
+    sctx.drawImage(im, sx, sy, sW, sH, 0, 0, sw, sh);
+    ctx.imageSmoothingEnabled = false;
+    ctx.drawImage(small, 0, 0, sw, sh, 0, 0, sw * b, sh * b);
+    if (window.innerWidth >= 860) {
+      // same dark gradients the CSS puts over the photo, so there is no jump
+      const g1 = ctx.createLinearGradient(0, h, 0, h * 0.42);
+      g1.addColorStop(0, "rgba(0,0,0,0.72)");
+      g1.addColorStop(1, "rgba(0,0,0,0)");
+      ctx.fillStyle = g1;
+      ctx.fillRect(0, 0, w, h);
+      const g2 = ctx.createLinearGradient(w, 0, w * 0.45, 0);
+      g2.addColorStop(0, "rgba(0,0,0,0.38)");
+      g2.addColorStop(1, "rgba(0,0,0,0)");
+      ctx.fillStyle = g2;
+      ctx.fillRect(0, 0, w, h);
+    }
+  }
+
+  function tick(now: number) {
+    raf = 0;
+    const k = Math.floor((now - start) / STEP);
+    const n = SIZES.length;
+    if (k >= 2 * n) {
+      canvas.style.display = "none";
+      current = to;
+      if (pending >= 0 && pending !== current) {
+        const next = pending;
+        pending = -1;
+        go(current, next);
+      }
+      return;
+    }
+    paint(k < n ? from : to, SIZES[k < n ? k : 2 * n - 1 - k]);
+    raf = requestAnimationFrame(tick);
+  }
+
+  function go(f: number, t: number) {
+    if (raf) {
+      pending = t; // finish this transition, then continue to the latest photo
+      return;
+    }
+    if (!ready(f) || !ready(t)) return;
+    from = f;
+    to = t;
+    start = performance.now();
+    canvas.style.display = "block";
+    raf = requestAnimationFrame(tick);
+  }
+
+  return {
+    go,
+    destroy() {
+      if (raf) cancelAnimationFrame(raf);
+      canvas.remove();
+    },
+  };
+}
+type PixelFx = ReturnType<typeof createPixelFx>;
+
 export function ScrollLayer() {
   const railRef = useRef<HTMLDivElement>(null);
   const baseRef = useRef<SVGPathElement>(null);
@@ -91,6 +208,8 @@ export function ScrollLayer() {
       rows: Array.from(el.querySelectorAll<HTMLElement>("[data-an-row]")),
       stages: Array.from(el.querySelectorAll<HTMLElement>("[data-an-stage]")),
       dots: Array.from(el.querySelectorAll<HTMLElement>("[data-an-dot]")),
+      fx: null as PixelFx | null,
+      lastActive: 0,
     }));
 
     // Pinning only suits a tall, wide viewport: on phones and short windows the
@@ -105,7 +224,15 @@ export function ScrollLayer() {
           p.el.style.height = "";
         } else {
           p.el.setAttribute("data-sc-act", "pin");
-          p.el.setAttribute("data-sc-span", p.span);
+          // Story pin: size it so one stage is just under one mouse-wheel notch
+          // (about 100px), i.e. a single scroll step changes the photo.
+          let span = p.span;
+          if (p.stages.length) {
+            const H = header?.offsetHeight ?? 97;
+            const travel = (p.stages.length * 96) / 0.97;
+            span = ((travel + innerHeight - H) / innerHeight).toFixed(3);
+          }
+          p.el.setAttribute("data-sc-span", span);
           p.stage?.setAttribute("data-sc-stage", "");
         }
       }
@@ -275,6 +402,17 @@ export function ScrollLayer() {
             const active = Math.min(m - 1, Math.floor((prog / 0.97) * m));
             p.stages.forEach((st, i) => st.classList.toggle("is-active", i === active));
             p.dots.forEach((d, i) => d.classList.toggle("is-on", i <= active));
+            if (active !== p.lastActive) {
+              const host = p.el.querySelector<HTMLElement>(".an-shots");
+              if (host) {
+                p.fx ??= createPixelFx(
+                  host,
+                  p.stages.map((st) => st.querySelector<HTMLImageElement>("img")),
+                );
+                p.fx.go(p.lastActive, active);
+              }
+              p.lastActive = active;
+            }
           }
         } else {
           p.rows.forEach((row) => {
@@ -300,8 +438,16 @@ export function ScrollLayer() {
       root.classList.add("an-js");
       remeasure();
     };
+    const dropFx = () => {
+      for (const p of pins) {
+        p.fx?.destroy();
+        p.fx = null;
+        p.lastActive = 0;
+      }
+    };
     const onModeChange = () => {
       if (!engine) return;
+      dropFx();
       engine.destroy();
       engine = null;
       boot();
@@ -347,6 +493,7 @@ ${css}
       removeEventListener("resize", remeasure);
       compactMQ.removeEventListener("change", onModeChange);
       ro.disconnect();
+      dropFx();
       engine?.destroy();
       engine = null;
       styleEl?.remove();

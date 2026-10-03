@@ -166,14 +166,14 @@ export default function AboutNewPage() {
           data-an-chapter
           data-an-pin="story"
           data-sc-act="pin"
-          data-sc-span="6"
+          data-sc-span="1.75"
           aria-labelledby="an-story"
           className="an-story bg-surface"
         >
           <div data-sc-stage className="an-stage">
             <div className="an-wrap an-stage__inner">
               <h2 id="an-story" className="an-h2">
-                {story.title}
+                {story.title.split(" — ")[0]}
               </h2>
               <Prose s={story} />
               <div className="an-shots">
