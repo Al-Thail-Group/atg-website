@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import type { CSSProperties } from "react";
 import Image from "next/image";
 import { PAGE_MAP, type OutlineSection } from "@/lib/pages";
 import { CtaBand } from "@/components/cta-band";
@@ -178,7 +179,12 @@ export default function AboutNewPage() {
               <Prose s={story} />
               <div className="an-shots">
                 {story.items?.map((it, i) => (
-                  <figure key={it.label} className="an-shot" data-an-stage>
+                  <figure
+                    key={it.label}
+                    className="an-shot"
+                    data-an-stage
+                    style={{ "--i": i } as CSSProperties}
+                  >
                     <div className="an-shot__media">
                       <Image
                         src={`/story/story-${i + 1}.jpg`}

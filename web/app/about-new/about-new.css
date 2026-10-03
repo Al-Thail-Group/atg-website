@@ -257,21 +257,23 @@ html:has([data-about-new]) body {
 }
 /* Pinned (engine mounted, wide screens): the stages stack and switch by scroll. */
 .an-js [data-sc-stage] .an-stage__inner { height: 100%; display: flex; flex-direction: column; }
-.an-js [data-sc-stage] .an-shots { position: relative; flex: 1; min-height: 0; display: block; }
+.an-js [data-sc-stage] .an-shots {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: block;
+  overflow: hidden;
+  border-radius: var(--radius-card);
+  --a: 0;
+}
 .an-js [data-sc-stage] .an-shot {
   position: absolute;
   inset: 0;
-  opacity: 0;
-  transition: opacity 600ms ease;
+  transform: translateY(calc((var(--i) - var(--a)) * 100%));
+  transition: transform 700ms cubic-bezier(0.65, 0, 0.35, 1);
+  will-change: transform;
 }
-.an-js [data-sc-stage] .an-shot.is-active { opacity: 1; }
-.an-js [data-sc-stage] .an-shot__media { height: 100%; aspect-ratio: auto; }
-.an-js [data-sc-stage] .an-shot__cap h3,
-.an-js [data-sc-stage] .an-shot__cap p {
-  transition: opacity 500ms ease 150ms, transform 500ms ease 150ms;
-}
-.an-js [data-sc-stage] .an-shot:not(.is-active) .an-shot__cap h3,
-.an-js [data-sc-stage] .an-shot:not(.is-active) .an-shot__cap p { opacity: 0; transform: translateY(12px); }
+.an-js [data-sc-stage] .an-shot__media { height: 100%; aspect-ratio: auto; border-radius: 0; }
 .an-js [data-sc-stage] .an-shots__dots {
   position: absolute;
   left: 1.5rem;
@@ -340,14 +342,3 @@ html:has([data-about-new]) body {
 .an-callout[data-an-type] { border-left-color: transparent; transition: border-color 200ms ease; }
 .an-callout[data-an-type].is-started { border-left-color: var(--color-green); }
 
-/* pixelation transition canvas over the story photo panel */
-.an-pixel {
-  position: absolute;
-  inset: 0;
-  z-index: 3;
-  display: none;
-  width: 100%;
-  height: 100%;
-  border-radius: var(--radius-card);
-  pointer-events: none;
-}
