@@ -187,6 +187,8 @@ export function ScrollLayer() {
             const active = Math.min(m - 1, Math.floor((prog / 0.97) * m));
             p.stages.forEach((st, i) => st.classList.toggle("is-active", i === active));
             p.el.classList.toggle("is-first", active === 0);
+            // The photos only appear once the section fills the window (pinned).
+            p.el.classList.toggle("is-fit", H - r.top >= -2);
             p.dots.forEach((d, i) => d.classList.toggle("is-on", i <= active));
           }
         } else {
@@ -290,6 +292,7 @@ ${css}
         p.rows.forEach((row) => row.classList.remove("is-on"));
         p.stages.forEach((st) => st.classList.remove("is-active"));
         p.el.classList.remove("is-first");
+        p.el.classList.remove("is-fit");
         p.dots.forEach((d) => d.classList.remove("is-on"));
       }
     };
