@@ -20,6 +20,14 @@ export const metadata: Metadata = {
 };
 
 // Only change to the copy: the numeric "01 · " prefixes on the pillar labels.
+/**
+ * Cue window for a line-by-line scroll reveal: lines slide in one after the
+ * other between scroll progress `from` and `end`, then stay (the window runs to
+ * 1 with no fade-out, so the ramp is the fraction up to `end`).
+ */
+const scrollLines = (from: number, end: number) =>
+  `${from} 1 ${((end - from) / (1 - from)).toFixed(3)} 0`;
+
 const stripNumber = (s: string) => s.replace(/^\d+ · /, "");
 
 function Prose({ s }: { s: OutlineSection }) {
@@ -96,9 +104,34 @@ export default function AboutNewPage() {
             <h2 id="an-who" className="an-h2">
               {who.title}
             </h2>
-            <div data-sc-in data-sc-stagger="90" className="an-col">
-              <Prose s={who} />
-              <Callout s={who} />
+            <div className="an-col">
+              {who.paragraphs?.map((t, i) => (
+                <p
+                  key={t}
+                  className="an-p"
+                  data-sc-kinetic="lines"
+                  data-sc-rise="0"
+                  data-sc-cue={scrollLines(0.24 + i * 0.06, 0.4 + i * 0.075)}
+                >
+                  {t}
+                </p>
+              ))}
+              {who.callout ? (
+                <blockquote
+                  className="an-callout"
+                  data-sc-reveal="up"
+                  data-sc-reveal-at="0.44 0.6"
+                >
+                  <span
+                    className="block"
+                    data-sc-kinetic="lines"
+                    data-sc-rise="0"
+                    data-sc-cue={scrollLines(0.44, 0.62)}
+                  >
+                    {who.callout}
+                  </span>
+                </blockquote>
+              ) : null}
             </div>
           </div>
         </section>
