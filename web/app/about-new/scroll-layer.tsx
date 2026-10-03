@@ -1,17 +1,15 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect } from "react";
 
 /**
  * Motion layer for /about-new. The page is complete server-rendered HTML; this
  * component adds, after mount only:
  *   - the scroll-craft engine (stylesheet + script from /sc-engine, injected on
  *     mount and removed on unmount, so no other route ever sees it),
- *   - "the recovery line": a rail that starts rough and straightens as the page
- *     is read, with a tick per chapter that turns green once passed,
- *   - row-by-row state for the two pinned acts.
- * prefers-reduced-motion: the engine is not loaded at all; the rail shows its
- * final, clean state and every block stays readable.
+ *   - the typewriter text and the row / photo state of the two pinned acts.
+ * prefers-reduced-motion: the engine is not loaded at all and every block
+ * stays readable.
  */
 
 type EngineApi = { destroy(): void };
@@ -23,8 +21,6 @@ declare global {
 
 const ENGINE_JS = "/sc-engine/scrollcraft.js";
 const ENGINE_CSS = "/sc-engine/scrollcraft.css";
-const SVG_NS = "http://www.w3.org/2000/svg";
-const POINTS = 72;
 
 // The script is cached for the life of the tab (loading it twice would only
 // redefine the global); the stylesheet and every instance are per-mount.
@@ -49,28 +45,10 @@ function loadScript(): Promise<void> {
 
 const clamp = (n: number, a = 0, b = 1) => Math.min(b, Math.max(a, n));
 
-function seeded(seed: number) {
-  return () => {
-    seed = (seed + 0x6d2b79f5) | 0;
-    let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
-    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  };
-}
-
 export function ScrollLayer() {
-  const railRef = useRef<HTMLDivElement>(null);
-  const baseRef = useRef<SVGPathElement>(null);
-  const fillRef = useRef<SVGPathElement>(null);
-  const ticksRef = useRef<SVGGElement>(null);
-
   useEffect(() => {
     const root = document.querySelector<HTMLElement>("[data-about-new]");
-    const rail = railRef.current;
-    const base = baseRef.current;
-    const fill = fillRef.current;
-    const ticksG = ticksRef.current;
-    if (!root || !rail || !base || !fill || !ticksG) return;
+    if (!root) return;
 
     const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
     const compactMQ = matchMedia("(max-width: 859px), (max-height: 640px)");
@@ -165,90 +143,15 @@ export function ScrollLayer() {
       typed.push({ el, sec, letters: Array.from(original), typedNode, cur, rest, from, end, shown: 0, original });
     });
 
-    // ---- recovery line ------------------------------------------------------
-    const rng = seeded(1998);
-    const noiseA = Array.from({ length: POINTS }, () => rng() * 2 - 1);
-    const noiseB = Array.from({ length: POINTS }, () => rng() * 2 - 1);
-    const noise = noiseA.map((a, i) => 0.7 * a + 0.3 * noiseB[i]);
-    const noiseAt = (f: number) => {
-      const x = clamp(f) * (POINTS - 1);
-      const i = Math.floor(x);
-      const j = Math.min(i + 1, POINTS - 1);
-      return noise[i] + (noise[j] - noise[i]) * (x - i);
-    };
-
-    const chapters = Array.from(
-      root.querySelectorAll<HTMLElement>("[data-an-chapter]"),
-    );
-    let tickF: number[] = [];
-    let tickEls: SVGCircleElement[] = [];
-    let railW = 28;
-    let railH = 600;
-    let lastKey = "";
-
-    const setHeaderVar = () => {
-      const h = `${header?.offsetHeight ?? 97}px`;
-      root.style.setProperty("--an-header-h", h);
-      rail.style.setProperty("--an-header-h", h);
-    };
-
     const measure = () => {
-      setHeaderVar();
-      const wr = root.getBoundingClientRect();
-      const wrapTop = wr.top + scrollY;
-      const span = Math.max(wr.height - innerHeight * 0.55, 1);
-      tickF = chapters.map((c) =>
-        clamp((c.getBoundingClientRect().top + scrollY - wrapTop) / span),
-      );
-      railW = rail.clientWidth || 28;
-      railH = rail.clientHeight || 600;
-      while (ticksG.firstChild) ticksG.removeChild(ticksG.firstChild);
-      tickEls = tickF.map(() => {
-        const c = document.createElementNS(SVG_NS, "circle");
-        c.setAttribute("r", railW < 20 ? "2.5" : "4");
-        c.setAttribute("class", "an-rail__tick");
-        ticksG.appendChild(c);
-        return c;
-      });
-      lastKey = "";
+      root.style.setProperty("--an-header-h", `${header?.offsetHeight ?? 97}px`);
     };
 
     const frame = () => {
       raf = 0;
       const vh = innerHeight;
-      const y = scrollY;
       const H = header?.offsetHeight ?? 97;
-      const wr = root.getBoundingClientRect();
-      const wrapTop = wr.top + y;
-      const span = Math.max(wr.height - vh * 0.55, 1);
       const live = !reduce;
-      const P = live ? clamp((y + vh * 0.45 - wrapTop) / span) : 1;
-
-      // Rail: visible while the page is being read, rough at the top of the
-      // page, exactly straight at the end.
-      rail.dataset.show = wr.top < vh * 0.6 && wr.bottom > vh * 0.4 ? "1" : "0";
-      const ampMax = railW < 20 ? 2.5 : 6;
-      const amp = P >= 0.995 ? 0 : ampMax * Math.pow(1 - P, 1.6);
-      const key = `${railW}x${railH}:${amp.toFixed(2)}`;
-      if (key !== lastKey) {
-        lastKey = key;
-        const mid = railW / 2;
-        let d = "";
-        for (let i = 0; i < POINTS; i++) {
-          const f = i / (POINTS - 1);
-          d += `${i ? "L" : "M"}${(mid + amp * noise[i]).toFixed(2)} ${(f * railH).toFixed(1)}`;
-        }
-        base.setAttribute("d", d);
-        fill.setAttribute("d", d);
-        tickEls.forEach((c, i) => {
-          c.setAttribute("cx", (mid + amp * noiseAt(tickF[i])).toFixed(2));
-          c.setAttribute("cy", (tickF[i] * railH).toFixed(1));
-        });
-      }
-      fill.style.strokeDashoffset = String(1 - P);
-      tickEls.forEach((c, i) => {
-        c.dataset.on = P >= tickF[i] - 0.002 ? "1" : "0";
-      });
 
       // Typewriter: letters shown = scroll progress through this element's window.
       for (const t of typed) {
@@ -384,21 +287,5 @@ ${css}
     };
   }, []);
 
-  return (
-    <div ref={railRef} className="an-rail" aria-hidden data-show="0">
-      <svg width="100%" height="100%" fill="none" strokeLinejoin="round">
-        <path ref={baseRef} className="an-rail__base" strokeWidth="1.5" d="M14 0V600" />
-        <path
-          ref={fillRef}
-          className="an-rail__fill"
-          strokeWidth="2.5"
-          pathLength={1}
-          strokeDasharray="1"
-          strokeDashoffset="0"
-          d="M14 0V600"
-        />
-        <g ref={ticksRef} />
-      </svg>
-    </div>
-  );
+  return null;
 }
