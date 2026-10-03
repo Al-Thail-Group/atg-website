@@ -401,3 +401,29 @@ html:has([data-about-new]) body {
   min-height: calc(100svh - var(--an-header-h, 97px));
   padding-block: 2.5rem;
 }
+
+/* "Who we are" photos under the heading: one at a time, blur dissolve, the
+   second takes over when the text is half typed. Without script: first only. */
+.an-who-media {
+  position: relative;
+  margin-top: 1.75rem;
+  max-width: 26rem;
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  border-radius: var(--radius-card);
+  background: var(--color-surface-2);
+}
+.an-who-img { position: absolute; inset: 0; margin: 0; }
+.an-who-img[data-i="1"] { display: none; }
+.an-js .an-who-img[data-i="1"] { display: block; }
+.an-js .an-who-img {
+  opacity: 0;
+  filter: blur(12px);
+  transform: scale(1.02);
+  transition:
+    opacity 1500ms cubic-bezier(0.4, 0, 0.2, 1),
+    filter 1500ms cubic-bezier(0.4, 0, 0.2, 1),
+    transform 1500ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+.an-whopin.is-img1 .an-who-img[data-i="0"],
+.an-whopin.is-img2 .an-who-img[data-i="1"] { opacity: 1; filter: blur(0); transform: none; }

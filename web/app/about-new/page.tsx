@@ -124,16 +124,39 @@ export default function AboutNewPage() {
         >
           <div className="an-whopin__stick py-20 sm:py-28">
             <div className="an-wrap an-split">
-              <h2 id="an-who" className="an-h2">
-                {who.title}
-              </h2>
+              <div>
+                <h2
+                  id="an-who"
+                  className="an-h2"
+                  data-an-type={typeWindow(0.04, 0.1)}
+                  data-an-type-pin={typeWindow(0, 0.03)}
+                >
+                  {who.title}
+                </h2>
+                <div className="an-who-media">
+                  <figure className="an-who-img" data-i="0">
+                    <StoryPhoto
+                      src="/who/who-1.jpg"
+                      onScroll
+                      alt="A worker in a hard hat and hi-vis vest inspecting copper wire at a scrap yard, with a loader behind"
+                    />
+                  </figure>
+                  <figure className="an-who-img" data-i="1">
+                    <StoryPhoto
+                      src="/who/who-2.jpg"
+                      onScroll
+                      alt="Molten metal poured in a foundry hall, with rows of cast ingots in the foreground"
+                    />
+                  </figure>
+                </div>
+              </div>
               <div className="an-col">
                 {who.paragraphs?.map((t, i) => (
                   <p
                     key={t}
                     className="an-p"
-                    data-an-type={typeWindow(0.22 + i * 0.12, 0.34 + i * 0.12)}
-                    data-an-type-pin={typeWindow(0.03 + i * 0.24, 0.26 + i * 0.24)}
+                    data-an-type={typeWindow(0.1 + i * 0.17, 0.27 + i * 0.17)}
+                    data-an-type-pin={typeWindow(0.03 + i * 0.24, 0.27 + i * 0.24)}
                   >
                     {t}
                   </p>
@@ -141,7 +164,7 @@ export default function AboutNewPage() {
                 {who.callout ? (
                   <blockquote
                     className="an-callout"
-                    data-an-type={typeWindow(0.58, 0.66)}
+                    data-an-type={typeWindow(0.61, 0.7)}
                     data-an-type-pin={typeWindow(0.75, 0.9)}
                   >
                     {who.callout}

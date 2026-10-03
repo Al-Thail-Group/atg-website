@@ -184,9 +184,11 @@ export function ScrollLayer() {
         let end = t.end;
         let p = (vh - r.top) / (r.height + vh);
         if (t.sec.hasAttribute("data-an-pinned") && !Number.isNaN(t.pinFrom)) {
-          // pinned: progress is the distance scrolled while the section is stuck
+          // pinned: typing starts as the section pops up from the bottom of the
+          // screen and runs on through the stuck distance
           const stick = t.sec.querySelector<HTMLElement>(".an-whopin__stick");
-          p = (H - r.top) / Math.max(r.height - (stick?.offsetHeight ?? 0), 1);
+          const S = vh - 80;
+          p = (S - r.top) / Math.max(S - H + (r.height - (stick?.offsetHeight ?? 0)), 1);
           from = t.pinFrom;
           end = t.pinEnd;
         }
@@ -198,6 +200,20 @@ export function ScrollLayer() {
         t.cur.classList.toggle("is-caret", k > 0 && k < n);
         t.rest.textContent = t.letters.slice(k).join("");
         t.el.classList.toggle("is-started", k > 0);
+      }
+      // "Who we are" photos: the first shows once typing starts, the second takes
+      // over when the text is half typed (reversible).
+      for (const sec of typePins) {
+        let n = 0;
+        let k = 0;
+        for (const t of typed) {
+          if (t.sec !== sec) continue;
+          n += t.letters.length;
+          k += t.shown;
+        }
+        const half = n > 0 && k / n >= 0.5;
+        sec.classList.toggle("is-img1", k > 0 && !half);
+        sec.classList.toggle("is-img2", half);
       }
 
       // Pinned acts: rows switch on as the pin progresses (or as they are read,
@@ -298,7 +314,10 @@ ${css}
       engine = null;
       styleEl?.remove();
       root.classList.remove("an-js");
-      typePins.forEach((el) => el.removeAttribute("data-an-pinned"));
+      typePins.forEach((el) => {
+        el.removeAttribute("data-an-pinned");
+        el.classList.remove("is-img1", "is-img2");
+      });
       for (const t of typed) {
         t.el.textContent = t.original;
         t.el.classList.remove("is-started");
