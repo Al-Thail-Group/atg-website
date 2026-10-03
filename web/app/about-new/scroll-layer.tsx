@@ -187,8 +187,8 @@ export function ScrollLayer() {
             const active = Math.min(m - 1, Math.floor((prog / 0.97) * m));
             p.stages.forEach((st, i) => st.classList.toggle("is-active", i === active));
             p.el.classList.toggle("is-first", active === 0);
-            // The photos only appear once the section fills the window (pinned).
-            p.el.classList.toggle("is-fit", H - r.top >= -2);
+            // The photo appears once half of the photo window is on screen.
+            p.el.classList.toggle("is-fit", r.top <= vh - stageH * 0.5);
             p.dots.forEach((d, i) => d.classList.toggle("is-on", i <= active));
           }
         } else {
