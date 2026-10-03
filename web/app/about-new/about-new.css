@@ -407,7 +407,6 @@ html:has([data-about-new]) body {
 .an-who-media {
   position: relative;
   margin-top: 1.75rem;
-  max-width: 26rem;
   aspect-ratio: 3 / 2;
   overflow: hidden;
   border-radius: var(--radius-card);
@@ -427,3 +426,11 @@ html:has([data-about-new]) body {
 }
 .an-whopin.is-img1 .an-who-img[data-i="0"],
 .an-whopin.is-img2 .an-who-img[data-i="1"] { opacity: 1; filter: blur(0); transform: none; }
+
+/* "Who we are": wider photo column, exactly 1cm between the photo and the text. */
+@media (min-width: 860px) {
+  .an-whopin .an-split {
+    grid-template-columns: minmax(14rem, 1fr) 1.6fr;
+    column-gap: 1cm;
+  }
+}
