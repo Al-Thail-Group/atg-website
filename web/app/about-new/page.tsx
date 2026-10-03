@@ -1,0 +1,401 @@
+import type { Metadata } from "next";
+import { PAGE_MAP, type OutlineSection } from "@/lib/pages";
+import { CtaBand } from "@/components/cta-band";
+import { OurCommitment } from "@/components/our-commitment";
+import { WhyAlThail } from "@/components/why-al-thail";
+import { ScrollLayer } from "./scroll-layer";
+import "./about-new.css";
+
+/**
+ * /about-new — scroll-driven About Us, built on the scroll-craft engine.
+ *
+ * Experimental route: the current /about is untouched. Every word comes from
+ * PAGE_MAP["about"] in lib/pages.ts (no second copy of the text). The page is
+ * complete server-rendered HTML; ScrollLayer only adds motion on top.
+ */
+
+export const metadata: Metadata = {
+  title: "About Us (scroll preview)",
+  robots: { index: false, follow: false },
+};
+
+// Only change to the copy: the numeric "01 · " prefixes on the pillar labels.
+const stripNumber = (s: string) => s.replace(/^\d+ · /, "");
+
+function Prose({ s }: { s: OutlineSection }) {
+  return (
+    <>
+      {s.paragraphs?.map((p) => (
+        <p key={p} className="an-p">
+          {p}
+        </p>
+      ))}
+    </>
+  );
+}
+
+function Bullets({ s }: { s: OutlineSection }) {
+  if (!s.bullets) return null;
+  return (
+    <ul className="an-bullets">
+      {s.bullets.map((b) => (
+        <li key={b}>{b}</li>
+      ))}
+    </ul>
+  );
+}
+
+function Callout({ s }: { s: OutlineSection }) {
+  if (!s.callout) return null;
+  return <blockquote className="an-callout">{s.callout}</blockquote>;
+}
+
+/** Decorative engineering-drawing marks. Purely visual, hidden from AT. */
+function DrawingMarks({ className = "" }: { className?: string }) {
+  const ticks = Array.from({ length: 41 }, (_, i) => i);
+  return (
+    <svg
+      aria-hidden
+      focusable="false"
+      className={`an-marks ${className}`}
+      viewBox="0 0 400 240"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1"
+    >
+      <path d="M10 220H390M10 220V20" />
+      {ticks.map((i) => (
+        <path
+          key={i}
+          d={`M${10 + i * 9.5} 220v${i % 5 === 0 ? 12 : 6}`}
+        />
+      ))}
+      <circle cx="210" cy="110" r="70" />
+      <circle cx="210" cy="110" r="40" strokeDasharray="3 5" />
+      <path d="M130 110H290M210 30V190" strokeDasharray="2 6" />
+    </svg>
+  );
+}
+
+export default function AboutNewPage() {
+  const page = PAGE_MAP["about"];
+  const [who, stand, story, vmv, pillars, presence, leadership, esg, partner, group, philosophy] =
+    page.sections;
+  const [h1Lead, h1Accent] =
+    page.h1Accent && page.h1.endsWith(page.h1Accent)
+      ? [page.h1.slice(0, -page.h1Accent.length).trimEnd(), page.h1Accent]
+      : [page.h1, ""];
+  const vmvStatements = (vmv.items ?? []).slice(0, 2);
+  const vmvValues = (vmv.items ?? []).slice(2);
+
+  return (
+    <>
+      <ScrollLayer />
+      <div className="an-root" data-about-new>
+        {/* ACT 1 — arrival: title page on paper, nothing moves but the rail */}
+        <section
+          data-an-chapter
+          data-sc-act="flow"
+          className="an-hero relative overflow-hidden bg-bg"
+        >
+          <DrawingMarks className="an-hero__marks" />
+          <div className="an-wrap relative">
+            <p className="an-eyebrow">{page.eyebrow}</p>
+            <h1 className="an-h1">
+              {h1Lead}
+              {h1Accent ? (
+                <>
+                  {" "}
+                  <span className="text-green">{h1Accent}</span>
+                </>
+              ) : null}
+            </h1>
+            <p className="an-lead">{page.lead}</p>
+          </div>
+        </section>
+
+        <section
+          data-an-chapter
+          data-sc-act="flow"
+          aria-labelledby="an-who"
+          className="bg-bg pb-20 sm:pb-28"
+        >
+          <div className="an-wrap an-split">
+            <h2 id="an-who" className="an-h2">
+              {who.title}
+            </h2>
+            <div data-sc-in data-sc-stagger="90" className="an-col">
+              <Prose s={who} />
+              <Callout s={who} />
+            </div>
+          </div>
+        </section>
+
+        {/* ACT 2 — stand: short statements arrive one at a time */}
+        <section
+          data-an-chapter
+          data-sc-act="flow"
+          aria-labelledby="an-stand"
+          className="bg-surface py-20 sm:py-28"
+        >
+          <div className="an-wrap an-split">
+            <h2 id="an-stand" className="an-h2">
+              {stand.title}
+            </h2>
+            <div className="an-col">
+              <div data-sc-in data-sc-stagger="110">
+                <Bullets s={stand} />
+              </div>
+              <div
+                data-sc-reveal="left"
+                data-sc-reveal-at="0.18 0.36"
+                className="an-reveal"
+              >
+                <Callout s={stand} />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* ACT 3 — story (the peak): pinned, the line drawn from 1998 to today */}
+        <section
+          id="an-story-section"
+          data-an-chapter
+          data-an-pin="story"
+          data-sc-act="pin"
+          data-sc-span="5"
+          aria-labelledby="an-story"
+          className="an-dark bg-green-900 text-white"
+        >
+          <div data-sc-stage className="an-stage">
+            <div className="an-wrap an-stage__inner">
+              <h2 id="an-story" className="an-h2 an-h2--light">
+                {story.title}
+              </h2>
+              <Prose s={story} />
+              <ol className="an-timeline">
+                {story.items?.map((it) => (
+                  <li key={it.label} className="an-row" data-an-row>
+                    <span aria-hidden className="an-dot" />
+                    <h3 className="an-row__label">{it.label}</h3>
+                    <p className="an-row__text">{it.text}</p>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          </div>
+        </section>
+
+        {/* ACT 4 — foundations: hard change of ground, even columns */}
+        <section
+          data-an-chapter
+          data-sc-act="flow"
+          aria-labelledby="an-vmv"
+          className="bg-green-soft py-20 sm:py-28"
+        >
+          <div className="an-wrap">
+            <h2 id="an-vmv" className="an-h2">
+              {vmv.title}
+            </h2>
+            <div className="an-statements">
+              {vmvStatements.map((it, i) => (
+                <div
+                  key={it.label}
+                  data-sc-reveal="up"
+                  data-sc-reveal-at={i === 0 ? "0.12 0.28" : "0.16 0.32"}
+                >
+                  <h3 className="an-label">{it.label}</h3>
+                  <p className="an-statement">{it.text}</p>
+                </div>
+              ))}
+            </div>
+            <dl data-sc-in data-sc-stagger="80" className="an-values">
+              {vmvValues.map((it) => (
+                <div key={it.label} className="an-card">
+                  <dt>{it.label}</dt>
+                  <dd>{it.text}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </section>
+
+        <section
+          data-an-chapter
+          data-sc-act="flow"
+          aria-labelledby="an-pillars"
+          className="bg-bg py-20 sm:py-28"
+        >
+          <div className="an-wrap an-split an-split--sticky">
+            <div className="an-sticky">
+              <h2 id="an-pillars" className="an-h2">
+                {pillars.title}
+              </h2>
+              <Prose s={pillars} />
+            </div>
+            <div data-sc-in data-sc-stagger="120" className="an-col">
+              {pillars.items?.map((it) => (
+                <div key={it.label} className="an-pillar">
+                  <h3>{stripNumber(it.label)}</h3>
+                  <p>{it.text}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Existing component, unchanged, normal flow */}
+        <WhyAlThail />
+
+        {/* ACT 5 — trust: ordinary reading flow */}
+        <section
+          data-an-chapter
+          data-sc-act="flow"
+          aria-labelledby="an-presence"
+          className="relative overflow-hidden bg-bg py-20 sm:py-28"
+        >
+          <DrawingMarks className="an-presence__marks" />
+          <div className="an-wrap an-split relative">
+            <h2 id="an-presence" className="an-h2">
+              {presence.title}
+            </h2>
+            <div data-sc-in data-sc-stagger="100" className="an-col">
+              <Prose s={presence} />
+            </div>
+          </div>
+        </section>
+
+        <section
+          data-an-chapter
+          data-sc-act="flow"
+          aria-labelledby="an-leadership"
+          className="bg-surface py-20 sm:py-28"
+        >
+          <div className="an-wrap an-split">
+            <h2 id="an-leadership" className="an-h2">
+              {leadership.title}
+            </h2>
+            <div className="an-col">
+              {leadership.paragraphs?.map((p, i) => (
+                <blockquote
+                  key={p}
+                  data-sc-reveal="up"
+                  data-sc-reveal-at={i === 0 ? "0.12 0.3" : "0.18 0.36"}
+                  className="an-quote"
+                >
+                  {p}
+                </blockquote>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section
+          data-an-chapter
+          data-sc-act="flow"
+          aria-labelledby="an-esg"
+          className="bg-bg pb-10 pt-20 sm:pb-14 sm:pt-28"
+        >
+          <div className="an-wrap">
+            <h2 id="an-esg" className="an-h2">
+              {esg.title}
+            </h2>
+            <Prose s={esg} />
+            <dl data-sc-in data-sc-stagger="120" className="an-esg">
+              {esg.items?.map((it) => (
+                <div key={it.label} className="an-card">
+                  <dt>{it.label}</dt>
+                  <dd>{it.text}</dd>
+                </div>
+              ))}
+            </dl>
+            <Callout s={esg} />
+          </div>
+        </section>
+
+        {/* Existing component, unchanged, normal flow */}
+        <OurCommitment />
+
+        <section
+          data-an-chapter
+          data-sc-act="flow"
+          aria-labelledby="an-partner"
+          className="bg-surface py-20 sm:py-28"
+        >
+          <div className="an-wrap an-split">
+            <h2 id="an-partner" className="an-h2">
+              {partner.title}
+            </h2>
+            <dl className="an-col an-rules">
+              {partner.items?.map((it, i) => (
+                <div key={it.label} className="an-rule">
+                  <span
+                    aria-hidden
+                    className="an-rule__line"
+                    data-sc-reveal="right"
+                    data-sc-reveal-at={`${0.1 + i * 0.03} ${0.28 + i * 0.03}`}
+                  />
+                  <dt>{it.label}</dt>
+                  <dd>{it.text}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </section>
+
+        {/* Authored silence: plain flow, no effect, the quiet before the close */}
+        <section
+          data-an-chapter
+          aria-labelledby="an-group"
+          className="bg-bg py-20 sm:py-28"
+        >
+          <div className="an-wrap an-split">
+            <h2 id="an-group" className="an-h2">
+              {group.title}
+            </h2>
+            <div className="an-col">
+              <Prose s={group} />
+              <Bullets s={group} />
+            </div>
+          </div>
+        </section>
+
+        {/* ACT 6 — close: pinned, the lines accumulate, the line goes straight */}
+        <section
+          id="an-close-section"
+          data-an-chapter
+          data-an-pin="close"
+          data-sc-act="pin"
+          data-sc-span="3"
+          aria-labelledby="an-close"
+          className="an-dark bg-green-900 text-white"
+        >
+          <div data-sc-stage className="an-stage">
+            <div className="an-wrap an-stage__inner">
+              <h2 id="an-close" className="an-h2 an-h2--light">
+                {philosophy.title}
+              </h2>
+              <ul className="an-philosophy">
+                {philosophy.bullets?.map((b) => (
+                  <li key={b} className="an-row" data-an-row>
+                    {b}
+                  </li>
+                ))}
+              </ul>
+              {philosophy.callout ? (
+                <blockquote className="an-callout an-callout--light an-row" data-an-row data-an-last>
+                  {philosophy.callout}
+                </blockquote>
+              ) : null}
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <CtaBand
+        heading="One industrial ecosystem. Multiple paths to value."
+        ctas={page.ctas}
+      />
+    </>
+  );
+}
