@@ -2,12 +2,13 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { PAGES, PAGE_MAP } from "@/lib/pages";
 import { PageShell } from "@/components/page-shell";
-import { OurCommitment } from "@/components/our-commitment";
-import { WhyAlThail } from "@/components/why-al-thail";
 import { SamailFeature } from "@/components/samail-feature";
 
 export function generateStaticParams() {
-  return PAGES.map((p) => ({ slug: p.slug.split("/") }));
+  // "about" has its own route (app/about), so it is not generated here.
+  return PAGES.filter((p) => p.slug !== "about").map((p) => ({
+    slug: p.slug.split("/"),
+  }));
 }
 
 export const dynamicParams = false;
@@ -21,7 +22,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const page = PAGE_MAP[slug.join("/")];
-  if (!page) return {};
+  if (!page || page.slug === "about") return {};
   return {
     title: page.h1,
     description: page.lead,
@@ -36,15 +37,9 @@ export default async function WalkthroughPage({
   const { slug } = await params;
   const path = slug.join("/");
   const page = PAGE_MAP[path];
-  if (!page) notFound();
+  if (!page || path === "about") notFound();
   return (
-    <PageShell page={page} hideHeroCtas={path === "about"} hideOutlineLabel={path === "about"}>
-      {path === "about" ? (
-        <>
-          <WhyAlThail />
-          <OurCommitment />
-        </>
-      ) : null}
+    <PageShell page={page}>
       {path === "facilities/samail-2027" ? <SamailFeature /> : null}
     </PageShell>
   );

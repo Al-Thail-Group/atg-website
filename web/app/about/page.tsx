@@ -6,19 +6,20 @@ import { OurCommitment } from "@/components/our-commitment";
 import { WhyAlThail } from "@/components/why-al-thail";
 import { ScrollLayer } from "./scroll-layer";
 import { StoryPhoto } from "./story-photo";
-import "./about-new.css";
+import "./about.css";
 
 /**
- * /about-new — scroll-driven About Us, built on the scroll-craft engine.
+ * /about — scroll-driven About Us, built on the scroll-craft engine.
  *
- * Experimental route: the current /about is untouched. Every word comes from
- * PAGE_MAP["about"] in lib/pages.ts (no second copy of the text). The page is
- * complete server-rendered HTML; ScrollLayer only adds motion on top.
+ * Every word comes from PAGE_MAP["about"] in lib/pages.ts (no second copy of
+ * the text). The page is complete server-rendered HTML; ScrollLayer only adds
+ * motion on top. (The generic walkthrough route skips "about": see
+ * app/[...slug]/page.tsx.)
  */
 
 export const metadata: Metadata = {
-  title: "About Us (scroll preview)",
-  robots: { index: false, follow: false },
+  title: PAGE_MAP["about"].h1,
+  description: PAGE_MAP["about"].lead,
 };
 
 // Only change to the copy: the numeric "01 · " prefixes on the pillar labels.
@@ -70,7 +71,7 @@ function Callout({ s }: { s: OutlineSection }) {
   return <blockquote className="an-callout">{s.callout}</blockquote>;
 }
 
-export default function AboutNewPage() {
+export default function AboutPage() {
   const page = PAGE_MAP["about"];
   const [who, stand, story, vmv, pillars, presence, leadership, esg, partner, group, philosophy] =
     page.sections;

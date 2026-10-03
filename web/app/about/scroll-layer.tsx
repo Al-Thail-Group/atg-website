@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 
 /**
- * Motion layer for /about-new. The page is complete server-rendered HTML; this
+ * Motion layer for /about. The page is complete server-rendered HTML; this
  * component adds, after mount only:
  *   - the scroll-craft engine (stylesheet + script from /sc-engine, injected on
  *     mount and removed on unmount, so no other route ever sees it),
