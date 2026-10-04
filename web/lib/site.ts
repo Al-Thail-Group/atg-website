@@ -13,11 +13,25 @@ export const BRAND = {
 } as const;
 
 export type NavChild = { label: string; href: string };
-export type NavItem = { label: string; href: string; children?: NavChild[] };
+export type NavItem = {
+  label: string;
+  href: string;
+  children?: NavChild[];
+  /** Top-level label is only a dropdown trigger, not a link (href is used for active state). */
+  menuOnly?: boolean;
+};
 
 export const NAV: NavItem[] = [
   { label: "Home", href: "/" },
-  { label: "About Us", href: "/about" },
+  {
+    label: "About Us",
+    href: "/about",
+    menuOnly: true,
+    children: [
+      { label: "About Us", href: "/about" },
+      { label: "Our Team", href: "/about/our-team" },
+    ],
+  },
   {
     label: "Our Business",
     href: "/our-business",

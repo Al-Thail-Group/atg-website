@@ -1,24 +1,24 @@
-import { Container, Eyebrow } from "./ui";
+import { Container } from "./ui";
 import { WHY } from "@/lib/home";
 
 /**
- * "Why Al Thail" reasons grid. Originally on the homepage, now on the
- * About Us page (rendered through the PageShell children slot).
+ * "Why Al Thail" reasons grid, on the About Us page. Transparent: it sits on
+ * the shared fixed photo behind Vision, Mission & Values (see about/page.tsx).
  */
 export function WhyAlThail() {
   return (
-    <section className="border-y border-line bg-surface py-16 sm:py-20">
+    <section className="relative py-16 text-white sm:py-20">
       <Container>
         <div className="mb-10 text-center">
-          <Eyebrow size="2xl">Why Al Thail</Eyebrow>
+          <h2 className="an-why-h">Why Al Thail</h2>
         </div>
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {WHY.map((w) => (
-            <div key={w.title} className="rounded-card border border-line bg-bg p-6">
-              <h3 className="text-sm font-extrabold uppercase tracking-[0.05em] text-ink">
+            <div key={w.title} className="rounded-card border border-white/30 bg-black/35 p-6">
+              <h3 className="text-sm font-extrabold uppercase tracking-[0.05em] text-white">
                 {w.title}
               </h3>
-              <p className="mt-2 text-sm leading-relaxed text-ink-soft">{w.body}</p>
+              <p className="mt-2 text-sm leading-relaxed text-white">{w.body}</p>
             </div>
           ))}
         </div>

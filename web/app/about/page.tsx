@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { PAGE_MAP, type OutlineSection } from "@/lib/pages";
 import { CtaBand } from "@/components/cta-band";
-import { OurCommitment } from "@/components/our-commitment";
 import { WhyAlThail } from "@/components/why-al-thail";
 import { ScrollLayer } from "./scroll-layer";
 import { StoryPhoto } from "./story-photo";
+import { PresenceStrip } from "./presence-strip";
 import "./about.css";
 
 /**
@@ -41,7 +41,6 @@ const STORY_ALTS = [
   "Aerial view of an industrial processing complex with mountains and sea beyond",
 ];
 
-const stripNumber = (s: string) => s.replace(/^\d+ · /, "");
 
 function Prose({ s }: { s: OutlineSection }) {
   return (
@@ -73,7 +72,7 @@ function Callout({ s }: { s: OutlineSection }) {
 
 export default function AboutPage() {
   const page = PAGE_MAP["about"];
-  const [who, stand, story, vmv, pillars, presence, leadership, esg, partner, group, philosophy] =
+  const [who, stand, story, vmv, , presence, , esg, , group] =
     page.sections;
   const [h1Lead, h1Accent] =
     page.h1Accent && page.h1.endsWith(page.h1Accent)
@@ -181,8 +180,16 @@ export default function AboutPage() {
           data-an-chapter
           data-sc-act="flow"
           aria-labelledby="an-stand"
-          className="bg-bg py-20 sm:py-28"
+          className="an-onimg py-20 sm:py-28"
         >
+          <Image
+            src="/backgrounds/what-we-stand-for.jpg"
+            alt=""
+            fill
+            sizes="100vw"
+            className="an-onimg__img"
+          />
+          <div aria-hidden className="an-onimg__scrim" />
           <div className="an-wrap an-split">
             <h2 id="an-stand" className="an-h2">
               {stand.title}
@@ -243,11 +250,24 @@ export default function AboutPage() {
         </section>
 
         {/* ACT 4 — foundations: hard change of ground, even columns */}
+        <div className="an-fixedbg">
+          <div aria-hidden className="an-fixedbg__clip">
+            <div className="an-fixedbg__pin">
+              <Image
+                src="/backgrounds/vision-mission-values.jpg"
+                alt=""
+                fill
+                sizes="100vw"
+                className="object-cover"
+              />
+              <div className="an-onimg__scrim" />
+            </div>
+          </div>
         <section
           data-an-chapter
           data-sc-act="flow"
           aria-labelledby="an-vmv"
-          className="bg-green-soft py-20 sm:py-28"
+          className="an-onimg py-20 sm:py-28"
         >
           <div className="an-wrap">
             <h2 id="an-vmv" className="an-h2">
@@ -276,30 +296,6 @@ export default function AboutPage() {
           </div>
         </section>
 
-        <section
-          data-an-chapter
-          data-sc-act="flow"
-          aria-labelledby="an-pillars"
-          className="bg-bg py-20 sm:py-28"
-        >
-          <div className="an-wrap an-split an-split--sticky">
-            <div className="an-sticky">
-              <h2 id="an-pillars" className="an-h2">
-                {pillars.title}
-              </h2>
-              <Prose s={pillars} />
-            </div>
-            <div data-sc-in data-sc-stagger="120" className="an-col">
-              {pillars.items?.map((it) => (
-                <div key={it.label} className="an-pillar">
-                  <h3>{stripNumber(it.label)}</h3>
-                  <p>{it.text}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
         {/* Existing component, unchanged, normal flow */}
         <WhyAlThail />
 
@@ -308,48 +304,16 @@ export default function AboutPage() {
           data-an-chapter
           data-sc-act="flow"
           aria-labelledby="an-presence"
-          className="relative overflow-hidden bg-bg py-20 sm:py-28"
+          className="an-light relative"
         >
-          <div className="an-wrap an-split relative">
-            <h2 id="an-presence" className="an-h2">
-              {presence.title}
-            </h2>
-            <div data-sc-in data-sc-stagger="100" className="an-col">
-              <Prose s={presence} />
-            </div>
-          </div>
-        </section>
-
-        <section
-          data-an-chapter
-          data-sc-act="flow"
-          aria-labelledby="an-leadership"
-          className="bg-surface py-20 sm:py-28"
-        >
-          <div className="an-wrap an-split">
-            <h2 id="an-leadership" className="an-h2">
-              {leadership.title}
-            </h2>
-            <div className="an-col">
-              {leadership.paragraphs?.map((p, i) => (
-                <blockquote
-                  key={p}
-                  data-sc-reveal="up"
-                  data-sc-reveal-at={i === 0 ? "0.12 0.3" : "0.18 0.36"}
-                  className="an-quote"
-                >
-                  {p}
-                </blockquote>
-              ))}
-            </div>
-          </div>
+          <PresenceStrip title={presence.title} />
         </section>
 
         <section
           data-an-chapter
           data-sc-act="flow"
           aria-labelledby="an-esg"
-          className="bg-bg pb-10 pt-20 sm:pb-14 sm:pt-28"
+          className="an-light pb-10 pt-20 sm:pb-14 sm:pt-28"
         >
           <div className="an-wrap">
             <h2 id="an-esg" className="an-h2">
@@ -368,41 +332,11 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* Existing component, unchanged, normal flow */}
-        <OurCommitment />
-
-        <section
-          data-an-chapter
-          data-sc-act="flow"
-          aria-labelledby="an-partner"
-          className="bg-surface py-20 sm:py-28"
-        >
-          <div className="an-wrap an-split">
-            <h2 id="an-partner" className="an-h2">
-              {partner.title}
-            </h2>
-            <dl className="an-col an-rules">
-              {partner.items?.map((it, i) => (
-                <div key={it.label} className="an-rule">
-                  <span
-                    aria-hidden
-                    className="an-rule__line"
-                    data-sc-reveal="right"
-                    data-sc-reveal-at={`${0.1 + i * 0.03} ${0.28 + i * 0.03}`}
-                  />
-                  <dt>{it.label}</dt>
-                  <dd>{it.text}</dd>
-                </div>
-              ))}
-            </dl>
-          </div>
-        </section>
-
         {/* Authored silence: plain flow, no effect, the quiet before the close */}
         <section
           data-an-chapter
           aria-labelledby="an-group"
-          className="bg-bg py-20 sm:py-28"
+          className="an-light py-20 sm:py-28"
         >
           <div className="an-wrap an-split">
             <h2 id="an-group" className="an-h2">
@@ -414,37 +348,8 @@ export default function AboutPage() {
             </div>
           </div>
         </section>
+        </div>
 
-        {/* ACT 6 — close: pinned, the lines accumulate, the line goes straight */}
-        <section
-          id="an-close-section"
-          data-an-chapter
-          data-an-pin="close"
-          data-sc-act="pin"
-          data-sc-span="3"
-          aria-labelledby="an-close"
-          className="an-dark bg-green-900 text-white"
-        >
-          <div data-sc-stage className="an-stage">
-            <div className="an-wrap an-stage__inner">
-              <h2 id="an-close" className="an-h2 an-h2--light">
-                {philosophy.title}
-              </h2>
-              <ul className="an-philosophy">
-                {philosophy.bullets?.map((b) => (
-                  <li key={b} className="an-row" data-an-row>
-                    {b}
-                  </li>
-                ))}
-              </ul>
-              {philosophy.callout ? (
-                <blockquote className="an-callout an-callout--light an-row" data-an-row data-an-last>
-                  {philosophy.callout}
-                </blockquote>
-              ) : null}
-            </div>
-          </div>
-        </section>
       </div>
 
       <CtaBand

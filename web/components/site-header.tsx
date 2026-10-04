@@ -76,17 +76,28 @@ export function SiteHeader() {
                 : pathname.startsWith(item.href);
             return (
               <div key={item.href} className="group relative">
-                <Link
-                  href={item.href}
-                  className={`inline-flex items-center gap-1 rounded px-2.5 py-2 text-[13px] font-bold uppercase tracking-[0.04em] transition-colors ${
+                {(() => {
+                  const cls = `inline-flex items-center gap-1 rounded px-2.5 py-2 text-[13px] font-bold uppercase tracking-[0.04em] transition-colors ${
                     active ? "text-green" : "text-ink-soft hover:text-green"
-                  }`}
-                >
-                  {item.label}
-                  {item.children ? <span aria-hidden>▾</span> : null}
-                </Link>
+                  }`;
+                  const inner = (
+                    <>
+                      {item.label}
+                      {item.children ? <span aria-hidden>▾</span> : null}
+                    </>
+                  );
+                  return item.menuOnly ? (
+                    <button type="button" className={`${cls} cursor-default uppercase`}>
+                      {inner}
+                    </button>
+                  ) : (
+                    <Link href={item.href} className={cls}>
+                      {inner}
+                    </Link>
+                  );
+                })()}
                 {item.children ? (
-                  <div className="invisible absolute left-0 top-full w-64 rounded-card border border-line bg-surface p-2 opacity-0 shadow-lg transition-all group-hover:visible group-hover:opacity-100">
+                  <div className="invisible absolute left-0 top-full w-64 rounded-card border border-line bg-surface p-2 opacity-0 shadow-lg transition-all group-has-[:focus-visible]:visible group-has-[:focus-visible]:opacity-100 group-hover:visible group-hover:opacity-100">
                     {item.children.map((c) => (
                       <Link
                         key={c.href}
