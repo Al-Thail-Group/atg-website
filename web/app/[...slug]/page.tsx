@@ -13,6 +13,7 @@ const OWN_ROUTE = new Set([
   "facilities/sohar",
   "facilities/oman-yards",
   "facilities/uae",
+  "facilities/samail-2027",
 ]);
 
 // Pages whose prototype outline (cards + note) has been removed.
