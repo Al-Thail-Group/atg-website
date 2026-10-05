@@ -16,11 +16,16 @@ export function PageShell({
   children,
   hideHeroCtas = false,
   hideOutlineLabel = false,
+  hideOutline = false,
+  hideEyebrow = false,
 }: {
   page: PageOutline;
   children?: ReactNode;
   hideHeroCtas?: boolean;
   hideOutlineLabel?: boolean;
+  /** Drop the whole prototype outline (cards + note), keeping hero, children and CTA band. */
+  hideOutline?: boolean;
+  hideEyebrow?: boolean;
 }) {
   const [h1Lead, h1Accent] = page.h1.split("—").map((s) => s.trim());
   // Explicit accent (no em dash in the heading): colour that tail, keep the lead as-is.
@@ -32,7 +37,7 @@ export function PageShell({
     <>
       <section className="border-b border-line bg-surface">
         <Container className="pt-8 pb-14 sm:pb-20">
-          <Eyebrow>{page.eyebrow}</Eyebrow>
+          {!hideEyebrow && <Eyebrow>{page.eyebrow}</Eyebrow>}
           <h1 className="max-w-4xl text-4xl font-extrabold uppercase leading-[1.05] tracking-tight text-ink sm:text-5xl">
             {tail ? (
               <>
@@ -63,6 +68,7 @@ export function PageShell({
         </Container>
       </section>
 
+      {!hideOutline && (
       <section className="py-14 sm:py-20">
         <Container>
           {!hideOutlineLabel && (
@@ -143,6 +149,7 @@ export function PageShell({
           )}
         </Container>
       </section>
+      )}
 
       {children}
 

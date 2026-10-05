@@ -1,0 +1,51 @@
+import type { Metadata } from "next";
+import { PAGE_MAP } from "@/lib/pages";
+import { OMAN_YARDS as S } from "@/lib/oman-yards";
+import { TwoToneH1 } from "@/components/two-tone-h1";
+import { AutoTypeSplit } from "@/components/auto-type";
+import { CtaBand } from "@/components/cta-band";
+import { ScrollLayer } from "../../about/scroll-layer";
+import "../../about/about.css";
+
+/**
+ * /facilities/oman-yards: same layout, type and spacing as the other rebuilt pages
+ * (about.css + ScrollLayer). The overview writes itself out automatically once
+ * it is on screen (components/auto-type.tsx). Copy is in lib/oman-yards.ts. No
+ * photos yet.
+ */
+
+const page = PAGE_MAP["facilities/oman-yards"];
+
+export const metadata: Metadata = {
+  title: page.h1,
+  description: S.overview.paragraphs[0],
+};
+
+export default function Page() {
+  return (
+    <>
+      <ScrollLayer />
+      <div className="an-root" data-about-new>
+        <section
+          data-an-chapter
+          data-sc-act="flow"
+          className="an-hero an-hero--top an-hero--compact relative overflow-hidden bg-bg"
+        >
+          <div className="an-wrap relative">
+            <TwoToneH1 text={page.h1} />
+          </div>
+        </section>
+
+        <section
+          data-an-chapter
+          aria-label="Overview"
+          className="bg-bg py-20 sm:py-28"
+        >
+          <AutoTypeSplit paragraphs={S.overview.paragraphs} />
+        </section>
+      </div>
+
+      <CtaBand heading="One industrial ecosystem. Multiple paths to value." ctas={page.ctas} />
+    </>
+  );
+}

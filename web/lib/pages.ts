@@ -105,7 +105,7 @@ export const PAGES: PageOutline[] = [
         ],
         items: [
           { label: "01 · Industrial Dismantling, Demolition & Decommissioning", text: "Planning and executing industrial asset dismantling while identifying and recovering material value." },
-          { label: "02 · Non-Ferrous Metal Recycling & Manufacturing", text: "Processing recyclable feedstock into secondary metal products including lead, aluminium, copper and brass, subject to approved specifications." },
+          { label: "02 · Ferrous & Non-Ferrous Metal Recycling & Manufacturing", text: "Processing recyclable feedstock into secondary metal products including lead, aluminium, copper and brass, subject to approved specifications." },
           { label: "03 · Ferrous & Non-Ferrous Scrap Trading, Processing & Resource Recovery", text: "Sourcing, purchasing, inspecting, processing and recovering value from approved industrial scrap materials." },
         ],
       },
@@ -189,7 +189,7 @@ export const PAGES: PageOutline[] = [
     sections: [
       { title: "The integrated ecosystem", note: "Scrap → Recovery → Processing → Recycling → Refining → Manufacturing → Supply → Circular economy" },
       { title: "Pillar 01 — Industrial Dismantling, Demolition & Decommissioning" },
-      { title: "Pillar 02 — Non-Ferrous Metal Recycling & Manufacturing" },
+      { title: "Pillar 02 — Ferrous & Non-Ferrous Metal Recycling & Manufacturing" },
       { title: "Pillar 03 — Ferrous & Non-Ferrous Scrap Trading, Processing & Resource Recovery" },
       { title: "Facilities & operating capability" },
       { title: "Industries served" },
@@ -220,8 +220,8 @@ export const PAGES: PageOutline[] = [
     slug: "our-business/metal-recycling-manufacturing",
     source: "file8.json — Pillar 02",
     eyebrow: "Our Business",
-    h1: "Non-Ferrous Metal Recycling & Manufacturing — Oman & UAE",
-    lead: "Recovering value from non-ferrous materials and transforming secondary raw materials into recycled metal products — lead, aluminium, copper and brass — subject to approved specifications and production capabilities.",
+    h1: "Ferrous & Non-Ferrous Metal Recycling & Manufacturing — Oman & UAE",
+    lead: "We connect the recovery of non-ferrous materials with secondary metal manufacturing. Through sorting, processing, melting, refining, alloying, casting and quality control, recyclable feedstock can be transformed into industrial metal products according to approved product specifications. Our current management-provided product direction includes lead, aluminium, copper and brass products, with customised alloy capability subject to technical and production approval.",
     sections: [
       { title: "Metals & product families — Lead, Aluminium, Copper, Brass, (Future) Steel" },
       { title: "Manufacturing processes", note: "Feedstock → Processing → Melting/Refining → Alloying → Casting → Testing → Finished ingots" },
@@ -239,7 +239,7 @@ export const PAGES: PageOutline[] = [
     source: "file8.json — Pillar 03",
     eyebrow: "Our Business",
     h1: "Scrap Trading, Processing & Resource Recovery — Oman & UAE",
-    lead: "Sourcing and processing approved ferrous and non-ferrous scrap through our operating network — procurement, inspection, segregation, processing and resource recovery.",
+    lead: "We source and process approved ferrous and non-ferrous scrap materials through our operating network. Our approach combines procurement, inspection, material segregation, processing and resource recovery to prepare materials for responsible downstream use.\n\nThe website should make a clear distinction between materials Al Thail purchases, materials it processes and materials it uses as manufacturing feedstock. These categories may overlap, but they must not be treated as automatically identical.",
     sections: [
       { title: "Core material categories", note: "16 categories — clear distinction between purchased / processed / feedstock" },
       { title: "Material handling & processing journey", note: "Source collection → Inspection → Sorting/Processing → Resource recovery → Storage/Dispatch" },
@@ -357,7 +357,8 @@ export const PAGES: PageOutline[] = [
     slug: "facilities/samail-2027",
     source: "file2.json — §11",
     eyebrow: "The Next Chapter",
-    h1: "Samail Steel Recycling & Manufacturing — Expected 2027",
+    h1: "Samail Steel Recycling & Manufacturing",
+    h1Accent: "Recycling & Manufacturing",
     lead: "The Samail development represents the next stage of Al Thail's resource-recovery and manufacturing journey. Management has stated that the steel plant is expected to begin operations from January 2027.",
     sections: [
       { title: "Project vision & status", note: "Badges: UPCOMING DEVELOPMENT | EXPECTED 2027 · NOT A CURRENT OPERATING FACILITY" },

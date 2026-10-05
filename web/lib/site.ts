@@ -35,6 +35,7 @@ export const NAV: NavItem[] = [
   {
     label: "Our Business",
     href: "/our-business",
+    menuOnly: true,
     children: [
       { label: "Industrial Dismantling", href: "/our-business/industrial-dismantling" },
       { label: "Metal Recycling & Manufacturing", href: "/our-business/metal-recycling-manufacturing" },
@@ -48,7 +49,7 @@ export const NAV: NavItem[] = [
       { label: "Sohar Industrial Hub", href: "/facilities/sohar" },
       { label: "Oman Yard Network", href: "/facilities/oman-yards" },
       { label: "UAE", href: "/facilities/uae" },
-      { label: "Samail 2027", href: "/facilities/samail-2027" },
+      { label: "Steel Industry", href: "/facilities/samail-2027" },
     ],
   },
   { label: "Projects", href: "/projects" },

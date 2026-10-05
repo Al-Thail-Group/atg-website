@@ -204,6 +204,10 @@ html:has([data-about-new]) body {
   padding-block: 3rem 4.5rem;
 }
 @media (min-width: 640px) { .an-hero { padding-block: 4rem 6rem; } }
+/* Text-only heroes: the first line always starts the same distance under the header. */
+.an-hero--top { align-items: flex-start; }
+/* Heading-only hero: no full-screen height; the next section's own padding (~1 inch) is the gap. */
+.an-hero--compact { min-height: 0; padding-bottom: 0; }
 .an-hero__img { object-fit: cover; object-position: 45% 50%; }
 @media (min-width: 860px) { .an-hero__img { object-position: 0% 50%; } }
 .an-hero__wash {

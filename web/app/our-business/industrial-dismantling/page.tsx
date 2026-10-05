@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { PAGE_MAP } from "@/lib/pages";
 import { DISMANTLING as D } from "@/lib/dismantling";
+import { TwoToneH1 } from "@/components/two-tone-h1";
 import { CtaBand } from "@/components/cta-band";
 import { ScrollLayer } from "../../about/scroll-layer";
 import { PresenceStrip } from "../../about/presence-strip";
@@ -34,12 +35,12 @@ export default function IndustrialDismantlingPage() {
         <section
           data-an-chapter
           data-sc-act="flow"
-          className="an-hero relative overflow-hidden bg-bg"
+          className="an-hero an-hero--top relative overflow-hidden bg-bg"
         >
           <div aria-hidden className="an-ph" />
           <div className="an-wrap relative">
             <p className="an-eyebrow">{D.eyebrow}</p>
-            <h1 className="an-h1">{D.h1}</h1>
+            <TwoToneH1 text={D.h1} accent="Demolition & Decommissioning" />
             <p className="an-lead">{D.lead}</p>
           </div>
         </section>

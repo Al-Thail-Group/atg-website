@@ -1,0 +1,70 @@
+import type { Metadata } from "next";
+import { PAGE_MAP } from "@/lib/pages";
+import { SCRAP_TRADING as S } from "@/lib/scrap-trading";
+import { TwoToneH1 } from "@/components/two-tone-h1";
+import { CtaBand } from "@/components/cta-band";
+import { ScrollLayer } from "../../about/scroll-layer";
+import "../../about/about.css";
+
+/**
+ * /our-business/scrap-trading-processing: same layout, type, spacing and scroll
+ * effects as the About, Industrial Dismantling and Metal Recycling pages. Copy
+ * is in lib/pages.ts (lead) and lib/scrap-trading.ts. No photos yet.
+ */
+
+const page = PAGE_MAP["our-business/scrap-trading-processing"];
+
+export const metadata: Metadata = {
+  title: page.h1,
+  description: page.lead,
+};
+
+export default function ScrapTradingPage() {
+  const leadParts = (page.lead ?? "").split("\n\n");
+
+  return (
+    <>
+      <ScrollLayer />
+      <div className="an-root" data-about-new>
+        <section
+          data-an-chapter
+          data-sc-act="flow"
+          className="an-hero an-hero--top relative overflow-hidden bg-bg"
+        >
+          <div className="an-wrap relative">
+            <p className="an-eyebrow">{page.eyebrow}</p>
+            <TwoToneH1 text={page.h1} />
+            {leadParts.map((t) => (
+              <p key={t} className="an-lead">
+                {t}
+              </p>
+            ))}
+          </div>
+        </section>
+
+        <section
+          data-an-chapter
+          data-sc-act="flow"
+          aria-labelledby="st-materials"
+          className="bg-bg py-20 sm:py-28"
+        >
+          <div className="an-wrap">
+            <h2 id="st-materials" className="an-h2">
+              {S.materials.title}
+            </h2>
+            <dl data-sc-in data-sc-stagger="80" className="an-values">
+              {S.materials.items.map((it) => (
+                <div key={it.title} className="an-card">
+                  <dt>{it.title}</dt>
+                  <dd>{it.text}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </section>
+      </div>
+
+      <CtaBand heading="One industrial ecosystem. Multiple paths to value." ctas={page.ctas} />
+    </>
+  );
+}

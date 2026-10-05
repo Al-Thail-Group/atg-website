@@ -2,11 +2,24 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { PAGES, PAGE_MAP } from "@/lib/pages";
 import { PageShell } from "@/components/page-shell";
-import { SamailFeature } from "@/components/samail-feature";
 
 // Pages with their own route (app/about, app/our-business/industrial-dismantling)
 // are not generated here.
-const OWN_ROUTE = new Set(["about", "our-business/industrial-dismantling"]);
+const OWN_ROUTE = new Set([
+  "about",
+  "our-business/industrial-dismantling",
+  "our-business/metal-recycling-manufacturing",
+  "our-business/scrap-trading-processing",
+  "facilities/sohar",
+  "facilities/oman-yards",
+  "facilities/uae",
+]);
+
+// Pages whose prototype outline (cards + note) has been removed.
+const HIDE_OUTLINE = new Set(["facilities/oman-yards", "facilities/uae", "facilities/samail-2027"]);
+
+// Facilities pages: no "Our Facilities" label and no hero buttons.
+const PLAIN_HERO = new Set(["facilities/oman-yards", "facilities/uae", "facilities/samail-2027"]);
 
 export function generateStaticParams() {
   return PAGES.filter((p) => !OWN_ROUTE.has(p.slug)).map((p) => ({
@@ -42,8 +55,11 @@ export default async function WalkthroughPage({
   const page = PAGE_MAP[path];
   if (!page || OWN_ROUTE.has(path)) notFound();
   return (
-    <PageShell page={page}>
-      {path === "facilities/samail-2027" ? <SamailFeature /> : null}
-    </PageShell>
+    <PageShell
+      page={page}
+      hideOutline={HIDE_OUTLINE.has(path)}
+      hideEyebrow={PLAIN_HERO.has(path)}
+      hideHeroCtas={PLAIN_HERO.has(path)}
+    />
   );
 }
