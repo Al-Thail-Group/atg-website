@@ -357,8 +357,7 @@ export const PAGES: PageOutline[] = [
     slug: "facilities/samail-2027",
     source: "file2.json — §11",
     eyebrow: "The Next Chapter",
-    h1: "Samail Steel Recycling & Manufacturing",
-    h1Accent: "Recycling & Manufacturing",
+    h1: "Samail Steel — Recycling & Manufacturing, Oman",
     lead: "The Samail development represents the next stage of Al Thail's resource-recovery and manufacturing journey. Management has stated that the steel plant is expected to begin operations from January 2027.",
     sections: [
       { title: "Project vision & status", note: "Badges: UPCOMING DEVELOPMENT | EXPECTED 2027 · NOT A CURRENT OPERATING FACILITY" },
