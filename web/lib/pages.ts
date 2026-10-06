@@ -542,7 +542,7 @@ export const PAGES: PageOutline[] = [
     slug: "contact",
     source: "file16.json — Contact & Conversion",
     eyebrow: "Contact",
-    h1: "Contact Al Thail Group — Scrap, Recycled Metals & Project Enquiries",
+    h1: "Contact Us — Scrap, Recycled Metals & Project Enquiries",
     lead: "A fast route to the right team — Scrap Purchasing, Metal Sales or Projects — plus general, HR and press contact.",
     sections: [
       { title: "Three primary actions", note: "Sell Your Scrap · Buy Recycled Metals · Start an Industrial Project" },

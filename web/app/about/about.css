@@ -513,3 +513,6 @@ html:has([data-about-new]) body {
   font-size: 0.7rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase;
   color: var(--color-green); background: rgb(255 255 255 / 0.65); border: 1px solid var(--color-green-line);
 }
+
+/* Facilities pages: overview paragraphs on the photo backdrop are black and bold. */
+.an-fac-text .an-p { color: #000; font-weight: 700; }

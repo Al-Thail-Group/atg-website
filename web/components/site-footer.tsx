@@ -7,7 +7,7 @@ import { Container } from "./ui";
 export function SiteFooter() {
   return (
     <footer className="mt-auto bg-green-900 text-white/80">
-      <Container className="grid gap-10 py-14 md:grid-cols-[1.4fr_1fr_1fr_1fr_1.3fr]">
+      <Container className="grid gap-10 py-14 md:grid-cols-[1.4fr_1fr_1fr_1.3fr]">
         <div>
           <div className="mb-4 flex items-center gap-2.5">
             <Image
@@ -27,7 +27,6 @@ export function SiteFooter() {
           </h2>
         </div>
 
-        <FooterCol title="Quick Links" links={FOOTER.quickLinks} />
         <FooterCol title="Our Solutions" links={FOOTER.solutions} />
 
         <div>

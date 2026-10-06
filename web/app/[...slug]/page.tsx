@@ -7,6 +7,8 @@ import { PageShell } from "@/components/page-shell";
 // are not generated here.
 const OWN_ROUTE = new Set([
   "about",
+  "projects",
+  "contact",
   "our-business/industrial-dismantling",
   "our-business/metal-recycling-manufacturing",
   "our-business/scrap-trading-processing",

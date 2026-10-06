@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { PAGE_MAP } from "@/lib/pages";
 import { SAMAIL as S } from "@/lib/samail";
 import { TwoToneH1 } from "@/components/two-tone-h1";
@@ -26,23 +27,38 @@ export default function Page() {
     <>
       <ScrollLayer />
       <div className="an-root" data-about-new>
-        <section
-          data-an-chapter
-          data-sc-act="flow"
-          className="an-hero an-hero--top an-hero--compact relative overflow-hidden bg-bg"
-        >
-          <div className="an-wrap relative">
-            <TwoToneH1 text={page.h1} />
+        <div className="an-fixedbg">
+          <div aria-hidden className="an-fixedbg__clip">
+            <div className="an-fixedbg__pin">
+              <Image
+                src="/backgrounds/vision-mission-values.jpg"
+                alt=""
+                fill
+                sizes="100vw"
+                className="object-cover"
+              />
+              <div className="an-onimg__scrim" />
+            </div>
           </div>
-        </section>
 
-        <section
-          data-an-chapter
-          aria-label="Overview"
-          className="bg-bg py-20 sm:py-28"
-        >
-          <AutoTypeSplit paragraphs={S.overview.paragraphs} />
-        </section>
+          <section
+            data-an-chapter
+            data-sc-act="flow"
+            className="an-hero an-hero--top an-hero--compact relative overflow-hidden text-black"
+          >
+            <div className="an-wrap relative">
+              <TwoToneH1 text={page.h1} />
+            </div>
+          </section>
+
+          <section
+            data-an-chapter
+            aria-label="Overview"
+            className="text-black py-20 sm:py-28 an-fac-text"
+          >
+            <AutoTypeSplit paragraphs={S.overview.paragraphs} />
+          </section>
+        </div>
       </div>
 
       <CtaBand heading="One industrial ecosystem. Multiple paths to value." ctas={page.ctas} />

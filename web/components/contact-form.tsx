@@ -1,0 +1,179 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+
+const SUBJECTS = [
+  "General enquiry",
+  "Sell scrap",
+  "Buy recycled metals",
+  "Start a project",
+  "Careers",
+  "Other",
+];
+
+const field =
+  "mt-1 w-full rounded-card border border-white/30 bg-black/35 px-4 py-3 text-base font-semibold text-white outline-none focus:border-white/70 focus:ring-2 focus:ring-white/30";
+const label = "block text-base font-bold text-black";
+
+/** Subject picker: custom list so the popup matches the nav dropdown (white panel, green-soft hover). */
+function SubjectSelect() {
+  const [open, setOpen] = useState(false);
+  const [value, setValue] = useState(SUBJECTS[0]);
+  const [active, setActive] = useState(0);
+  const root = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!open) return;
+    const close = (e: MouseEvent) => {
+      if (!root.current?.contains(e.target as Node)) setOpen(false);
+    };
+    document.addEventListener("mousedown", close);
+    return () => document.removeEventListener("mousedown", close);
+  }, [open]);
+
+  function choose(i: number) {
+    setValue(SUBJECTS[i]);
+    setOpen(false);
+  }
+
+  function onKeyDown(e: React.KeyboardEvent) {
+    if (e.key === "Escape") return setOpen(false);
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+      e.preventDefault();
+      if (!open) {
+        setActive(SUBJECTS.indexOf(value));
+        return setOpen(true);
+      }
+      setActive((a) => (a + (e.key === "ArrowDown" ? 1 : SUBJECTS.length - 1)) % SUBJECTS.length);
+    } else if ((e.key === "Enter" || e.key === " ") && open) {
+      e.preventDefault();
+      choose(active);
+    }
+  }
+
+  return (
+    <div ref={root} className="relative">
+      <span id="subject-label" className={label}>
+        Subject
+      </span>
+      <input type="hidden" name="subject" value={value} />
+      <button
+        type="button"
+        aria-haspopup="listbox"
+        aria-expanded={open}
+        aria-labelledby="subject-label"
+        onClick={() => {
+          setActive(SUBJECTS.indexOf(value));
+          setOpen((o) => !o);
+        }}
+        onKeyDown={onKeyDown}
+        className={`${field} flex items-center justify-between text-left`}
+      >
+        {value}
+        <span aria-hidden className="text-xs">▾</span>
+      </button>
+      {open ? (
+        <ul
+          role="listbox"
+          aria-labelledby="subject-label"
+          className="absolute left-0 top-full z-20 mt-2 w-full rounded-card border border-line bg-surface p-2 shadow-lg"
+        >
+          {SUBJECTS.map((s, i) => (
+            <li
+              key={s}
+              role="option"
+              aria-selected={s === value}
+              onMouseEnter={() => setActive(i)}
+              onClick={() => choose(i)}
+              className={`cursor-pointer rounded px-3 py-2 text-[13px] font-semibold ${
+                i === active ? "bg-green-soft text-green" : "text-ink-soft"
+              }`}
+            >
+              {s}
+            </li>
+          ))}
+        </ul>
+      ) : null}
+    </div>
+  );
+}
+
+export function ContactForm() {
+  const [state, setState] = useState<"idle" | "sending" | "sent" | "error">("idle");
+  const [error, setError] = useState("");
+
+  async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    const form = e.currentTarget;
+    setState("sending");
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(Object.fromEntries(new FormData(form))),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(data.error || "Something went wrong.");
+      form.reset();
+      setState("sent");
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Something went wrong.");
+      setState("error");
+    }
+  }
+
+  if (state === "sent") {
+    return (
+      <div role="status" className="rounded-card border border-black/25 bg-white/80 p-8 text-black">
+        <h3 className="text-xl font-extrabold">Thank you. Your message has been sent.</h3>
+        <p className="mt-2">We will get back to you as soon as we can.</p>
+      </div>
+    );
+  }
+
+  return (
+    <form onSubmit={onSubmit} className="grid gap-5">
+      <div className="grid gap-5 sm:grid-cols-2">
+        <label className={label}>
+          Your Name<span aria-hidden className="text-red-700"> *</span>
+          <input name="name" required maxLength={100} autoComplete="name" className={field} />
+        </label>
+        <label className={label}>
+          Your Email<span aria-hidden className="text-red-700"> *</span>
+          <input name="email" type="email" required maxLength={200} autoComplete="email" className={field} />
+        </label>
+        <label className={label}>
+          Phone
+          <input name="phone" type="tel" maxLength={40} autoComplete="tel" className={field} />
+        </label>
+        <SubjectSelect />
+      </div>
+      <label className={label}>
+        Message<span aria-hidden className="text-red-700"> *</span>
+        <textarea name="message" required maxLength={4000} rows={7} className={field} />
+      </label>
+      {/* Honeypot: hidden from people, filled in by bots. */}
+      <input
+        name="website"
+        tabIndex={-1}
+        autoComplete="off"
+        aria-hidden
+        className="absolute -left-[9999px] h-0 w-0 opacity-0"
+      />
+      {state === "error" ? (
+        <p role="alert" className="font-bold text-red-700">
+          {error}
+        </p>
+      ) : null}
+      <div>
+        <button
+          type="submit"
+          disabled={state === "sending"}
+          className="btn-hover-glow inline-flex items-center rounded-md btn-gradient px-6 py-3 text-sm font-bold uppercase tracking-[0.06em] text-white transition-all duration-500 ease-out disabled:opacity-60"
+        >
+          {state === "sending" ? "Sending..." : "Send message"}
+        </button>
+      </div>
+    </form>
+  );
+}

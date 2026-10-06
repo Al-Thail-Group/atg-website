@@ -45,6 +45,7 @@ export const NAV: NavItem[] = [
   {
     label: "Facilities",
     href: "/facilities",
+    menuOnly: true,
     children: [
       { label: "Sohar Industrial Hub", href: "/facilities/sohar" },
       { label: "Oman Yard Network", href: "/facilities/oman-yards" },
@@ -64,7 +65,8 @@ export const NAV: NavItem[] = [
       { label: "Oman Vision 2040", href: "/sustainability/oman-vision-2040" },
     ],
   },
-  { label: "Insights", href: "/insights" },
+  // Insights hidden from the nav for now — re-enable when ready.
+  // { label: "Insights", href: "/insights" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -83,11 +85,9 @@ export const FOOTER = {
     "Al Thail Group of Companies — Transforming industrial materials into resources for a more circular industrial future.",
   quickLinks: [
     { label: "About Us", href: "/about" },
-    { label: "Our Business", href: "/our-business" },
-    { label: "Facilities", href: "/facilities" },
+    { label: "Facilities", href: "/facilities/sohar" },
     { label: "Projects", href: "/projects" },
     { label: "Sustainability", href: "/sustainability" },
-    { label: "Insights", href: "/insights" },
     { label: "Contact", href: "/contact" },
   ],
   solutions: [

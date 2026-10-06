@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { PAGE_MAP } from "@/lib/pages";
 import { CtaBand } from "@/components/cta-band";
+import { TEAM } from "@/lib/team";
 import "../about.css";
 
 export const metadata: Metadata = {
@@ -47,6 +48,38 @@ export default function OurTeamPage() {
                   </blockquote>
                 ))}
               </div>
+            </div>
+          </section>
+
+          <section aria-labelledby="ot-leaders" className="an-light pb-20 sm:pb-28">
+            <div className="an-wrap">
+              <p className="an-eyebrow">Our Team</p>
+              <h2 id="ot-leaders" className="an-h2">
+                Our Leadership Team
+              </h2>
+              <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+                {TEAM.map((m) => (
+                  <li
+                    key={m.name}
+                    className="group overflow-hidden rounded-card border border-white/30 bg-black/35 text-white"
+                  >
+                    <div className="overflow-hidden">
+                      <Image
+                        src={`/team/${m.photo}`}
+                        alt={m.name}
+                        width={450}
+                        height={550}
+                        sizes="(min-width:1280px) 25vw, (min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw"
+                        className="aspect-[45/55] w-full object-cover transition-transform duration-500 ease-out group-hover:scale-110"
+                      />
+                    </div>
+                    <div className="p-5">
+                      <h3 className="text-sm font-extrabold uppercase tracking-[0.05em]">{m.name}</h3>
+                      <p className="mt-1 text-sm">{m.role}</p>
+                    </div>
+                  </li>
+                ))}
+              </ul>
             </div>
           </section>
 
