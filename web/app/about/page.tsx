@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { PAGE_MAP, type OutlineSection } from "@/lib/pages";
-import { CtaBand } from "@/components/cta-band";
 import { WhyAlThail } from "@/components/why-al-thail";
 import { ScrollLayer } from "./scroll-layer";
 import { StoryPhoto } from "./story-photo";
-import { PresenceStrip } from "./presence-strip";
+import { PresenceMap } from "@/components/presence-map";
 import "./about.css";
 
 /**
@@ -300,14 +299,7 @@ export default function AboutPage() {
         <WhyAlThail />
 
         {/* ACT 5 — trust: ordinary reading flow */}
-        <section
-          data-an-chapter
-          data-sc-act="flow"
-          aria-labelledby="an-presence"
-          className="an-light relative"
-        >
-          <PresenceStrip title={presence.title} />
-        </section>
+        <PresenceMap title={presence.title} />
 
         <section
           data-an-chapter
@@ -351,11 +343,6 @@ export default function AboutPage() {
         </div>
 
       </div>
-
-      <CtaBand
-        heading="One industrial ecosystem. Multiple paths to value."
-        ctas={page.ctas}
-      />
     </>
   );
 }

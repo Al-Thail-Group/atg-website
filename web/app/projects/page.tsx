@@ -81,7 +81,6 @@ export default function ProjectsPage() {
           </section>
         </div>
       </div>
-
     </>
   );
 }

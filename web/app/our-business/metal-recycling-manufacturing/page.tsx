@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { PAGE_MAP } from "@/lib/pages";
 import { METAL_RECYCLING as M } from "@/lib/metal-recycling";
 import { TwoToneH1 } from "@/components/two-tone-h1";
-import { CtaBand } from "@/components/cta-band";
 import { ScrollLayer } from "../../about/scroll-layer";
 import "../../about/about.css";
 
@@ -54,6 +53,7 @@ export default function MetalRecyclingPage() {
             <h2 id="mr-processes" className="an-h2">
               {M.processes.title}
             </h2>
+            <p className="an-subtag">No Compromise in Quality and Specification</p>
             <dl data-sc-in data-sc-stagger="110" className="an-values">
               {M.processes.items.map((it) => (
                 <div key={it.title} className="an-card">
@@ -65,8 +65,6 @@ export default function MetalRecyclingPage() {
           </div>
         </section>
       </div>
-
-      <CtaBand heading="One industrial ecosystem. Multiple paths to value." ctas={page.ctas} />
     </>
   );
 }

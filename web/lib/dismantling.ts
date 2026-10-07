@@ -9,7 +9,7 @@
 export const DISMANTLING = {
   eyebrow: "Our Business",
   h1: "Dismantling / Demolition & Decommissioning",
-  lead: "Al Thail Group (ATG) has been in the field of Demolition, Dismantling and Decommissioning since 2010. ATG has a team of professionals with expertise in dismantling, demolition, safety and risk management, and its operations are in compliance with the safety guidelines of OSHA and the HSE guidelines of regulators.",
+  lead: "Al Thail Group has been in the field of Demolition, Dismantling and Decommissioning since 2010. Al Thail Group has a team of professionals with expertise in dismantling, demolition, safety and risk management, and its operations are in compliance with the safety guidelines of OSHA and the HSE guidelines of regulators.",
 
   overview: {
     title: "Dismantling / Demolition & Decommissioning",
@@ -24,19 +24,19 @@ export const DISMANTLING = {
   about: {
     title: "About Al Thail Group of Companies",
     paragraphs: [
-      "ATG has decommissioned several projects in the Middle East, particularly in the Sultanate of Oman and the United Arab Emirates.",
+      "Al Thail Group has decommissioned several projects in the Middle East, particularly in the Sultanate of Oman and the United Arab Emirates.",
     ],
     bullets: [
-      "Dismantled metal and non-metal wastes, such as plastics and rubber, are taken to ATG's own yard for further processing and recycling.",
-      "ATG also specialises in recovering recyclates from waste electrical and electronic equipment, computers, monitors and similar items.",
-      "High safety standards are required when dismantling power plants and other industrial structures. ATG offers a comprehensive, reliable and professional industrial demolition service and removal of installations.",
+      "Dismantled metal and non-metal wastes, such as plastics and rubber, are taken to Al Thail Group's own yard for further processing and recycling.",
+      "Al Thail Group also specialises in recovering recyclates from waste electrical and electronic equipment, computers, monitors and similar items.",
+      "High safety standards are required when dismantling power plants and other industrial structures. Al Thail Group offers a comprehensive, reliable and professional industrial demolition service and removal of installations.",
     ],
-    callout: "ATG is an ISO and OSHA-certified Group.",
+    callout: "Al Thail Group is an ISO and OSHA-certified Group.",
   },
 
   scope: {
     title: "Scope",
-    lead: "ATG's scope of demolition, dismantling and decommissioning includes, but is not limited to:",
+    lead: "Al Thail Group's scope of demolition, dismantling and decommissioning includes, but is not limited to:",
     items: [
       "Power plants",
       "Desalination plants",
@@ -66,8 +66,8 @@ export const DISMANTLING = {
     title: "Process",
     paragraphs: [
       "As the Group's core business is scrap processing and recycling, there is synergy in the dismantling operations, whereby the dismantled remains, such as ferrous and non-ferrous metals, plastics, rubber and oils, are recycled into recyclates or reusable prime products with minimal impact on the environment and efficient utilisation of energy.",
-      "ATG adheres to sustainability standards, ensuring minimal environmental impact with high priority to safety, quality and accountability.",
-      "ATG has evolved its own Standard Operating Procedure (SOP), in which compliance with the safety standards and guidelines of regulatory authorities is given primary importance.",
+      "Al Thail Group adheres to sustainability standards, ensuring minimal environmental impact with high priority to safety, quality and accountability.",
+      "Al Thail Group has evolved its own Standard Operating Procedure (SOP), in which compliance with the safety standards and guidelines of regulatory authorities is given primary importance.",
     ],
   },
 
@@ -88,7 +88,7 @@ export const DISMANTLING = {
       },
       {
         title: "Adoption of safety measures",
-        text: "Workers, supervisors, engineers and operators are briefed on the hazards, process and plan. Flammable goods are removed or stored properly, firefighting appliances stay on site until completion, and OSHA guidelines and ATG's own HSE policy are followed throughout.",
+        text: "Workers, supervisors, engineers and operators are briefed on the hazards, process and plan. Flammable goods are removed or stored properly, firefighting appliances stay on site until completion, and OSHA guidelines and Al Thail Group's own HSE policy are followed throughout.",
       },
       {
         title: "Compliance with regulatory authorities",
@@ -99,7 +99,7 @@ export const DISMANTLING = {
 
   hse: {
     title: "Health, Safety & Environment",
-    lead: "The health and safety of employees at demolition sites, and of neighbours, clients, visitors and the public at large, is given utmost importance. ATG has evolved its own robust HSE Policy, which is followed meticulously during all operations.",
+    lead: "The health and safety of employees at demolition sites, and of neighbours, clients, visitors and the public at large, is given utmost importance. Al Thail Group has evolved its own robust HSE Policy, which is followed meticulously during all operations.",
     items: [
       { label: "HSE policy", text: "Implemented through active employee participation and by conducting risk assessments and mitigating all high-risk activities." },
       { label: "First aid guidance", text: "Guidelines for first aid for burns, chemical spills, adult resuscitation and care of mental health are displayed prominently, and workers are educated on them periodically." },
@@ -114,14 +114,14 @@ export const DISMANTLING = {
   guarantee: {
     title: "Our Guarantee",
     paragraphs: [
-      "ATG is committed to its customers, its employees and the public at large to provide a safe environment while dismantling structures.",
-      "ATG ensures that the demolition site is clean and free of hazardous materials once the work is completed, and that surrounding areas and habitats remain intact with minimal impact on flora and fauna.",
+      "Al Thail Group is committed to its customers, its employees and the public at large to provide a safe environment while dismantling structures.",
+      "Al Thail Group ensures that the demolition site is clean and free of hazardous materials once the work is completed, and that surrounding areas and habitats remain intact with minimal impact on flora and fauna.",
     ],
   },
 
   projects: {
     title: "Projects Completed",
-    lead: "An illustrative list of successful decommissioning projects completed by ATG:",
+    lead: "An illustrative list of successful decommissioning projects completed by Al Thail Group:",
     items: [
       { client: "Al Mirfa Power Company (Madinat Zayed power station)", work: "Power plant decommissioning & dismantling", country: "UAE" },
       { client: "Al Mirfa Power Company (Al Ain power station)", work: "Power plant decommissioning & dismantling", country: "UAE" },

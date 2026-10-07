@@ -4,7 +4,6 @@ import { PAGE_MAP } from "@/lib/pages";
 import { UAE as S } from "@/lib/uae";
 import { TwoToneH1 } from "@/components/two-tone-h1";
 import { AutoTypeSplit } from "@/components/auto-type";
-import { CtaBand } from "@/components/cta-band";
 import { ScrollLayer } from "../../about/scroll-layer";
 import "../../about/about.css";
 
@@ -60,8 +59,6 @@ export default function Page() {
           </section>
         </div>
       </div>
-
-      <CtaBand heading="One industrial ecosystem. Multiple paths to value." ctas={page.ctas} />
     </>
   );
 }

@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import { PAGE_MAP } from "@/lib/pages";
 import { DISMANTLING as D } from "@/lib/dismantling";
 import { TwoToneH1 } from "@/components/two-tone-h1";
-import { CtaBand } from "@/components/cta-band";
 import { ScrollLayer } from "../../about/scroll-layer";
+import { HeroSlides } from "./hero-slides";
+import { StoryPhoto } from "../../about/story-photo";
 import { PresenceStrip } from "../../about/presence-strip";
 import "../../about/about.css";
 
@@ -35,13 +36,11 @@ export default function IndustrialDismantlingPage() {
         <section
           data-an-chapter
           data-sc-act="flow"
-          className="an-hero an-hero--top relative overflow-hidden bg-bg"
+          className="an-hero an-hero--top an-hero--full relative overflow-hidden bg-bg"
         >
-          <div aria-hidden className="an-ph" />
-          <div className="an-wrap relative">
-            <p className="an-eyebrow">{D.eyebrow}</p>
+          <HeroSlides />
+          <div className="an-wrap relative an-herofade">
             <TwoToneH1 text={D.h1} accent="Demolition & Decommissioning" />
-            <p className="an-lead">{D.lead}</p>
           </div>
         </section>
 
@@ -63,22 +62,30 @@ export default function IndustrialDismantlingPage() {
                 >
                   {D.overview.title}
                 </h2>
-                <div className="an-who-media">
+                <div className="an-who-media an-zoomable">
                   <figure className="an-who-img" data-i="0">
-                    <div aria-hidden className="an-ph" />
+                    <StoryPhoto
+                      src="/pillars/industrial-dismantling-wide.jpg"
+                      onScroll
+                      alt="A yellow excavator working on the ruins of a demolished steel-framed building"
+                    />
                   </figure>
                   <figure className="an-who-img" data-i="1">
-                    <div aria-hidden className="an-ph" />
+                    <StoryPhoto
+                      src="/pillars/industrial-dismantling-wide.jpg"
+                      onScroll
+                      alt=""
+                    />
                   </figure>
                 </div>
               </div>
               <div className="an-col">
-                {D.overview.paragraphs.map((t, i) => (
+                {[D.lead, ...D.overview.paragraphs].map((t, i) => (
                   <p
                     key={t}
                     className="an-p"
-                    data-an-type={typeWindow(0.1 + i * 0.17, 0.27 + i * 0.17)}
-                    data-an-type-pin={typeWindow(0.03 + i * 0.24, 0.27 + i * 0.24)}
+                    data-an-type={typeWindow(0.1 + i * 0.13, 0.22 + i * 0.13)}
+                    data-an-type-pin={typeWindow(0.03 + i * 0.18, 0.21 + i * 0.18)}
                   >
                     {t}
                   </p>
@@ -95,7 +102,7 @@ export default function IndustrialDismantlingPage() {
           </div>
         </section>
 
-        {/* About ATG: statements arrive one at a time */}
+        {/* About Al Thail Group: statements arrive one at a time */}
         <section
           data-an-chapter
           data-sc-act="flow"
@@ -263,8 +270,6 @@ export default function IndustrialDismantlingPage() {
           </section>
         </div>
       </div>
-
-      <CtaBand heading="One industrial ecosystem. Multiple paths to value." ctas={page.ctas} />
     </>
   );
 }

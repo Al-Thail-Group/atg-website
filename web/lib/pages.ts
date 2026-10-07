@@ -496,7 +496,7 @@ export const PAGES: PageOutline[] = [
       { title: "Certifications", note: "ISO 9001 / 14001 / 45001 referenced in company material — number, scope, issuer, expiry all MANAGEMENT VERIFICATION REQUIRED; page renders verified certificates only" },
       { title: "Traceability", note: "Source → Collection → Inspection → Sorting → Processing → Storage → Batch ID → Testing → Manufacturing → Dispatch" },
     ],
-    ctas: [{ label: "Request a metal quotation", href: "/contact/buy-recycled-metals" }, S.project],
+    ctas: [{ label: "Request a metal quotation", href: "/contact" }, S.project],
   },
 
   /* ----------------------------------------------------------- INSIGHTS */

@@ -516,3 +516,96 @@ html:has([data-about-new]) body {
 
 /* Facilities pages: overview paragraphs on the photo backdrop are black and bold. */
 .an-fac-text .an-p { color: #000; font-weight: 700; }
+
+/* Sohar page: factory photo beside the copy on wide screens, stacked below on narrow ones. */
+.an-sohar-photo { margin: 2rem 1.5rem 0; overflow: hidden; border-radius: 0.75rem; box-shadow: 0 10px 30px rgb(0 0 0 / 0.25); }
+.an-sohar-photo img { width: 100%; height: auto; display: block; transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1); }
+.an-sohar-photo:hover img { transform: scale(1.1); }
+
+/* Dismantling hero: looping photo slideshow behind the heading. */
+.an-slides { position: absolute; inset: 0; }
+.an-slides__img { object-fit: cover; opacity: 0; transition: opacity 1.2s ease-in-out; }
+.an-slides__img.is-on { opacity: 1; animation: an-zoomout 3.3s ease-out forwards; }
+@keyframes an-zoomout { from { transform: scale(1.18); } to { transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) { .an-slides__img.is-on { animation: none; } }
+/* Hero that fills the whole first screen, so no gap shows under the photo. */
+.an-hero--full, body:has(header[data-hdr="sticky"]) .an-hero--full { min-height: 100svh; }
+
+/* Hero heading fades out as the page scrolls up (scroll-driven; no effect where unsupported). */
+@supports (animation-timeline: scroll()) {
+  .an-herofade, .an-hero > .an-wrap { animation: an-herofade linear both; animation-timeline: scroll(root); animation-range: 0 170px; }
+  @keyframes an-herofade { to { opacity: 0; transform: translateY(-1rem); } }
+}
+
+/* Photo boxes that zoom in slowly on hover (dismantling overview). */
+.an-zoomable .an-shot__img { transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1); }
+.an-zoomable:hover .an-shot__img { transform: scale(1.1); }
+
+/* Short green bold line under a section heading. */
+.an-subtag { margin-top: 0.5rem; font-size: clamp(1.1rem, 2vw, 1.5rem); font-weight: 800; color: var(--color-green); }
+
+/* Our Team: photo takes two thirds of the row, the Chairman's message the right third. */
+@media (min-width: 860px) {
+  .an-split--photo .an-quote { font-size: clamp(1rem, 1.25vw, 1.15rem); line-height: 1.6; }
+}
+
+/* Leaders message: darker quote text on a light white wash over the busy background. */
+.an-split--photo > .an-col {
+  padding: 1.25rem 1.25rem 1.25rem 0;
+  background: rgb(255 255 255 / 0.28);
+  box-shadow: 0 0 18px 14px rgb(255 255 255 / 0.28);
+  border-radius: 0.5rem;
+}
+.an-split--photo .an-quote { color: #000; font-weight: 600; }
+
+/* Name heading with the role in green underneath. */
+.an-h1-role { display: block; margin-top: 0.35rem; font-size: clamp(1.05rem, 1.8vw, 1.4rem); font-weight: 700; letter-spacing: 0.01em; color: var(--color-green); }
+
+/* Leaders messages: the photo floats (two thirds wide) and the message wraps beside it;
+   once the text passes the photo's bottom edge it continues full width from the left. */
+@media (min-width: 860px) {
+  .an-wrap.an-split--photo { display: block; }
+  .an-wrap.an-split--photo::after { content: ""; display: table; clear: both; }
+  .an-split--photo .an-photo-left { display: block; }
+  .an-split--photo .an-photo-left > figure {
+    float: left; width: calc((100% - 3rem) * 2 / 3); margin: 2rem 3rem 1.5rem 0;
+  }
+  .an-split--photo-r .an-photo-left > figure { float: right; margin: 2rem 0 1.5rem 3rem; }
+  .an-split--photo-r .an-photo-left > h2 { margin-left: calc(33.333% + 2rem); }
+  .an-split--photo > .an-col { margin-top: 2rem; padding-left: 0; }
+  .an-split--photo .an-quote { border-left: 0; padding-left: 0; max-width: none; }
+}
+
+/* Leaders messages: justified text (hyphenated so the narrow column doesn't get wide gaps). */
+.an-split--photo .an-quote { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+
+/* Sohar page: the photo floats right (about 40% wide) and the copy wraps beside it, then runs full width below it. */
+@media (min-width: 860px) {
+  .an-sohar-photo { float: right; width: 40%; max-width: 640px; margin: 0.5rem 3rem 1.5rem 3rem; }
+  .an-sohar-text::after { content: ""; display: table; clear: both; }
+}
+@media (min-width: 860px) {
+  .an-sohar-text .an-col, .an-sohar-text .an-p { max-width: none; }
+}
+
+/* Our presence: dot-matrix Gulf map with locations lighting up and a counter. */
+.pm-section { position: relative; color: #fff; background: radial-gradient(120% 90% at 70% 40%, #17391d 0%, #0e2413 55%, #0a1a0e 100%); padding: 5rem 0 5.5rem; overflow: hidden; }
+.pm-grid { display: grid; gap: 2.5rem; padding-inline: 50px 1.5rem; align-items: center; }
+@media (min-width: 640px) { .pm-grid { padding-right: 2.5rem; } }
+@media (min-width: 960px) { .pm-grid { grid-template-columns: minmax(18rem, 0.8fr) 1.2fr; gap: 3rem; padding-right: 3rem; } }
+.pm-eyebrow { font-size: 0.875rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-green-bright); margin-bottom: 1rem; }
+.pm-title { font-size: clamp(1.9rem, 3.6vw, 3rem); line-height: 1.08; font-weight: 800; letter-spacing: -0.01em; color: #fff; }
+.pm-count { display: flex; align-items: baseline; gap: 0.9rem; margin-top: 1.5rem; }
+.pm-num { font-size: clamp(3rem, 6vw, 4.5rem); font-weight: 800; line-height: 1; color: var(--color-green-bright); font-variant-numeric: tabular-nums; min-width: 2.1ch; }
+.pm-unit { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(255 255 255 / 0.65); }
+.pm-list { margin-top: 1.5rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.35rem 1.25rem; font-size: 0.85rem; font-weight: 600; }
+.pm-list li { position: relative; padding-left: 1rem; color: rgb(255 255 255 / 0.28); transition: color 0.5s ease; }
+.pm-list li::before { content: ""; position: absolute; left: 0; top: 0.5em; width: 0.45rem; height: 0.45rem; border-radius: 50%; background: rgb(255 255 255 / 0.2); transition: background 0.5s ease, box-shadow 0.5s ease; }
+.pm-list li.is-on { color: #fff; }
+.pm-list li.is-on::before { background: #7be26b; box-shadow: 0 0 8px 2px rgb(123 226 107 / 0.55); }
+.pm-map { position: relative; width: 100%; max-width: 560px; justify-self: center; }
+.pm-tip { position: absolute; transform: translate(-50%, calc(-100% - 14px)); padding: 0.3rem 0.65rem; border-radius: 0.4rem; background: rgb(8 24 12 / 0.92); border: 1px solid rgb(123 226 107 / 0.6); color: #fff; font-size: 0.8rem; font-weight: 700; white-space: nowrap; pointer-events: none; box-shadow: 0 4px 14px rgb(0 0 0 / 0.4); }
+.pm-canvas { display: block; width: 100%; }
+.pm-link { color: inherit; text-decoration: none; }
+.pm-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+.pm-tip-hint { font-weight: 500; color: rgb(255 255 255 / 0.7); }

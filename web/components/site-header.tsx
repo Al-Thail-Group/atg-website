@@ -11,14 +11,18 @@ export function SiteHeader() {
   const pathname = usePathname();
   const isHome = pathname === "/";
   const [scrolled, setScrolled] = useState(false);
+  // Narrow screens: the menu is open for the path it was opened on, so it closes on navigation.
+  const [menuPath, setMenuPath] = useState<string | null>(null);
+  const menuOpen = menuPath === pathname;
 
-  // Home only: the header floats transparent over the hero photo and turns
-  // solid white only once the hero has scrolled out from behind it.
+  // Every page: the header floats transparent over the first section (the hero)
+  // and turns solid white once that section has scrolled out from behind it.
+  // Non-home pages keep the header in the flow (sticky) and pull <main> up
+  // under it, see the [data-hdr] rule in globals.css.
   useEffect(() => {
-    if (!isHome) return;
     const onScroll = () => {
-      const hero = document.getElementById("home-hero");
-      const headerH = document.querySelector("header")?.offsetHeight ?? 97;
+      const hero = document.getElementById("home-hero") ?? document.querySelector<HTMLElement>("main > section, main .an-root > section, main .an-fixedbg > section");
+      const headerH = document.querySelector("header")?.offsetHeight ?? 96;
       setScrolled(hero ? hero.getBoundingClientRect().bottom <= headerH : window.scrollY > 8);
     };
     const raf = requestAnimationFrame(onScroll);
@@ -27,18 +31,19 @@ export function SiteHeader() {
       cancelAnimationFrame(raf);
       window.removeEventListener("scroll", onScroll);
     };
-  }, [isHome]);
+  }, [pathname]);
 
-  const overHero = isHome && !scrolled;
+  const overHero = !scrolled;
 
   return (
     <header
+      data-hdr={isHome ? "fixed" : "sticky"}
       className={`${isHome ? "fixed inset-x-0" : "sticky"} top-0 z-50`}
     >
       {/* Solid layer fades out over the hero; a soft white scrim keeps the nav readable on the photo. */}
       <div
         aria-hidden
-        className={`absolute inset-0 -z-10 border-b border-line bg-surface/95 backdrop-blur transition-opacity duration-300 ${
+        className={`absolute inset-0 -z-10 border-b border-line bg-surface transition-opacity duration-300 ${
           overHero ? "opacity-0" : "opacity-100"
         }`}
       />
@@ -59,16 +64,26 @@ export function SiteHeader() {
             priority
           />
           <span className="flex flex-col leading-tight">
-            <span className="text-[24px] font-extrabold uppercase tracking-tight text-ink">
+            <span className="text-[28px] font-extrabold uppercase tracking-tight text-ink">
               Al Thail
             </span>
-            <span className="text-[20px] font-bold tracking-[0.14em] text-green-bright [-webkit-text-stroke:0.6px_#144a03]">
+            <span className="text-[22px] font-bold tracking-[0.14em] text-green-bright [-webkit-text-stroke:0.6px_#144a03]">
               Group of Companies
             </span>
           </span>
         </Link>
 
-        <nav className="flex min-w-0 items-center gap-1">
+        <button
+          type="button"
+          aria-label={menuOpen ? "Close menu" : "Open menu"}
+          aria-expanded={menuOpen}
+          onClick={() => setMenuPath(menuOpen ? null : pathname)}
+          className="inline-flex size-11 items-center justify-center rounded-md text-ink xl:hidden"
+        >
+          <span aria-hidden className="text-2xl leading-none">{menuOpen ? "✕" : "☰"}</span>
+        </button>
+
+        <nav className="hidden min-w-0 items-center gap-1 xl:flex">
           {NAV.map((item) => {
             const active =
               item.href === "/"
@@ -77,8 +92,8 @@ export function SiteHeader() {
             return (
               <div key={item.href} className="group relative">
                 {(() => {
-                  const cls = `inline-flex items-center gap-1 rounded px-2.5 py-2 text-[13px] font-bold uppercase tracking-[0.04em] transition-colors ${
-                    active ? "text-green" : "text-ink-soft hover:text-green"
+                  const cls = `inline-flex items-center gap-1 rounded px-2.5 py-2 text-[14.5px] font-extrabold uppercase tracking-[0.04em] transition-colors ${
+                    active ? "text-green" : "text-black hover:text-green"
                   }`;
                   const inner = (
                     <>
@@ -114,6 +129,32 @@ export function SiteHeader() {
           })}
         </nav>
       </Container>
+
+      {menuOpen ? (
+        <nav
+          aria-label="Menu"
+          className="absolute inset-x-0 top-full max-h-[calc(100svh-var(--hdr-h))] overflow-y-auto border-b border-line bg-surface px-6 py-3 shadow-lg xl:hidden"
+        >
+          {NAV.map((item) => (
+            <div key={item.href} className="border-b border-line/60 py-2 last:border-0">
+              {item.menuOnly ? (
+                <span className="block px-2 py-2 text-[13px] font-bold uppercase tracking-[0.04em] text-ink-soft">
+                  {item.label}
+                </span>
+              ) : (
+                <Link href={item.href} className="block px-2 py-2 text-[13px] font-bold uppercase tracking-[0.04em] text-ink-soft hover:text-green">
+                  {item.label}
+                </Link>
+              )}
+              {item.children?.map((c) => (
+                <Link key={c.href} href={c.href} className="block px-5 py-1.5 text-[13px] font-semibold text-ink-soft hover:text-green">
+                  {c.label}
+                </Link>
+              ))}
+            </div>
+          ))}
+        </nav>
+      ) : null}
     </header>
   );
 }

@@ -57,8 +57,8 @@ export function AutoTypeSplit({
 
   useEffect(() => {
     if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      setCount(total);
-      return;
+      const id = requestAnimationFrame(() => setCount(total));
+      return () => cancelAnimationFrame(id);
     }
     const el = rootRef.current;
     if (!el) return;
@@ -89,13 +89,10 @@ export function AutoTypeSplit({
   }, [started, total]);
 
   // Characters available to each text, in order.
-  let left = count;
-  const shownFor = texts.map((t) => {
-    const len = Array.from(t).length;
-    const s = Math.min(left, len);
-    left -= s;
-    return s;
-  });
+  const lens = texts.map((t) => Array.from(t).length);
+  const shownFor = lens.map((len, i) =>
+    Math.max(0, Math.min(len, count - lens.slice(0, i).reduce((a, b) => a + b, 0))),
+  );
 
   const paras = (title ? shownFor.slice(1) : shownFor).map((s, i) => (
     <Typed key={i} as="p" className="an-p" text={paragraphs[i]} shown={s} />

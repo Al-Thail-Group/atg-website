@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Raleway } from "next/font/google";
 import "./globals.css";
 import { SiteHeader } from "@/components/site-header";
+import { MouseGlow } from "@/components/mouse-glow";
 import { SiteFooter } from "@/components/site-footer";
 
 const raleway = Raleway({
@@ -30,6 +31,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${raleway.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col bg-bg text-ink">
+        <MouseGlow />
         <SiteHeader />
         <main className="flex-1">{children}</main>
         <SiteFooter />

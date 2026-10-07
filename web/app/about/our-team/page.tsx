@@ -1,18 +1,14 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { PAGE_MAP } from "@/lib/pages";
-import { CtaBand } from "@/components/cta-band";
 import { TEAM } from "@/lib/team";
 import "../about.css";
 
 export const metadata: Metadata = {
-  title: "Our Team — Leadership & Chairman's Message",
-  description: "Leadership and the Chairman's message from Al Thail Group of Companies.",
+  title: "Our Team — Al Thail Group Leadership Team",
+  description: "Meet the leadership team of Al Thail Group of Companies.",
 };
 
 export default function OurTeamPage() {
-  const page = PAGE_MAP["about"];
-  const leadership = page.sections.find((s) => s.title.startsWith("Leadership"))!;
 
   return (
     <>
@@ -30,33 +26,11 @@ export default function OurTeamPage() {
               <div className="an-onimg__scrim" />
             </div>
           </div>
-          <section
-            aria-labelledby="ot-title"
-            className="an-light pb-20 pt-12 sm:pb-28 sm:pt-12"
-          >
-            <div className="an-wrap an-split">
-              <div>
-                <p className="an-eyebrow">Our Team</p>
-                <h1 id="ot-title" className="an-h2">
-                  {leadership.title}
-                </h1>
-              </div>
-              <div className="an-col">
-                {leadership.paragraphs?.map((p) => (
-                  <blockquote key={p} className="an-quote">
-                    {p}
-                  </blockquote>
-                ))}
-              </div>
-            </div>
-          </section>
-
-          <section aria-labelledby="ot-leaders" className="an-light pb-20 sm:pb-28">
+          <section aria-labelledby="ot-leaders" className="an-light pb-20 pt-[calc(3rem+var(--hdr-h))] sm:pb-28 sm:pt-[calc(4rem+var(--hdr-h))]">
             <div className="an-wrap">
-              <p className="an-eyebrow">Our Team</p>
-              <h2 id="ot-leaders" className="an-h2">
+              <h1 id="ot-leaders" className="an-h2">
                 Our Leadership Team
-              </h2>
+              </h1>
               <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
                 {TEAM.map((m) => (
                   <li
@@ -82,31 +56,8 @@ export default function OurTeamPage() {
               </ul>
             </div>
           </section>
-
-          <section aria-labelledby="ot-commitment" className="an-light pb-20 sm:pb-28">
-            <div className="an-wrap">
-              <div className="rounded-card bg-green-soft p-8 sm:p-12">
-                <p id="ot-commitment" className="an-eyebrow">
-                  Our Commitment
-                </p>
-                <p className="an-p">
-                  We are committed to building a sustainable future through responsible
-                  recycling, innovation and environmental stewardship.
-                </p>
-                <p className="an-h2 mt-4 uppercase text-green">
-                  From Scrap
-                  <br />
-                  to Sky.
-                </p>
-              </div>
-            </div>
-          </section>
         </div>
       </div>
-      <CtaBand
-        heading="One industrial ecosystem. Multiple paths to value."
-        ctas={page.ctas}
-      />
     </>
   );
 }

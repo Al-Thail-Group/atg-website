@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { PAGES, PAGE_MAP } from "@/lib/pages";
-import { PageShell } from "@/components/page-shell";
+import { AboutStylePage } from "@/components/about-style-page";
 
 // Pages with their own route (app/about, app/our-business/industrial-dismantling)
 // are not generated here.
@@ -58,7 +58,7 @@ export default async function WalkthroughPage({
   const page = PAGE_MAP[path];
   if (!page || OWN_ROUTE.has(path)) notFound();
   return (
-    <PageShell
+    <AboutStylePage
       page={page}
       hideOutline={HIDE_OUTLINE.has(path)}
       hideEyebrow={PLAIN_HERO.has(path)}

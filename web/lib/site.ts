@@ -29,6 +29,7 @@ export const NAV: NavItem[] = [
     menuOnly: true,
     children: [
       { label: "About Us", href: "/about" },
+      { label: "Our Leaders Message", href: "/about/leaders-message" },
       { label: "Our Team", href: "/about/our-team" },
     ],
   },
@@ -72,9 +73,12 @@ export const NAV: NavItem[] = [
 
 export type Cta = { label: string; href: string };
 
+/** Buttons not shown for now (their target page is not built yet). */
+export const visibleCtas = (ctas: Cta[]) => ctas.filter((c) => c.href !== CTAS.project.href);
+
 export const CTAS = {
-  sell: { label: "Sell Your Scrap", href: "/contact/sell-your-scrap" },
-  buy: { label: "Buy Recycled Metals", href: "/contact/buy-recycled-metals" },
+  sell: { label: "Sell Your Scrap", href: "/contact" },
+  buy: { label: "Buy Recycled Metals", href: "/contact" },
   project: { label: "Start an Industrial Project", href: "/contact/start-a-project" },
   projects: { label: "Our Projects", href: "/projects" },
   quote: { label: "Get a Quote", href: "/contact" },

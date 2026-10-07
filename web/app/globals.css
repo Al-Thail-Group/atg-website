@@ -68,7 +68,6 @@
 
   ::selection {
     background: var(--color-green);
-    color: #fff;
   }
 
   a {
@@ -173,4 +172,27 @@
 .diagram-paused .orbit-spin,
 .diagram-paused .orbit-counter-spin {
   animation-play-state: paused;
+}
+
+/* Header height (h-24), shared by everything that has to clear the header. */
+:root { --hdr-h: 96px; }
+
+/* Inner pages: the header is transparent over the hero, so <main> slides up
+   under it and the hero's own top padding grows by the header height. */
+body:has(header[data-hdr="sticky"]) main { margin-top: calc(-1 * var(--hdr-h)); }
+body:has(header[data-hdr="sticky"]) .an-hero { padding-top: calc(3rem + var(--hdr-h)); }
+@media (min-width: 640px) {
+  body:has(header[data-hdr="sticky"]) .an-hero { padding-top: calc(4rem + var(--hdr-h)); }
+}
+
+/* Mouse-following green glow + green arrow cursor (mouse devices only). */
+.mouse-glow { display: none; }
+@media (hover: hover) and (pointer: fine) {
+  .mouse-glow {
+    display: block; position: fixed; inset: 0; z-index: 2; pointer-events: none; opacity: 0;
+    transition: opacity 0.4s ease;
+    background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgb(87 166 60 / 0.22), rgb(87 166 60 / 0.08) 45%, transparent 70%);
+  }
+  html, body { cursor: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2724%27%20height%3D%2724%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20d%3D%27M3%202L3%2018L7.5%2013.8L10.6%2021L13.4%2019.8L10.3%2012.7L16.5%2012.5Z%27%20fill%3D%27%23144a03%27%20stroke%3D%27%23ffffff%27%20stroke-width%3D%271.5%27%20stroke-linejoin%3D%27round%27%2F%3E%3C%2Fsvg%3E") 3 2, auto; }
+  a, button, [role="button"], summary, select, label[for], input[type="submit"] { cursor: pointer; }
 }

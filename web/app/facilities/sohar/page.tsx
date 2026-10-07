@@ -4,7 +4,7 @@ import { PAGE_MAP } from "@/lib/pages";
 import { SOHAR as S } from "@/lib/sohar";
 import { TwoToneH1 } from "@/components/two-tone-h1";
 import { AutoTypeSplit } from "@/components/auto-type";
-import { CtaBand } from "@/components/cta-band";
+import { SoharPhoto } from "./sohar-photo";
 import { ScrollLayer } from "../../about/scroll-layer";
 import "../../about/about.css";
 
@@ -54,14 +54,13 @@ export default function SoharPage() {
           <section
             data-an-chapter
             aria-label="Overview"
-            className="text-black py-20 sm:py-28 an-fac-text"
+            className="text-black py-20 sm:py-28 an-fac-text an-sohar-text relative"
           >
+            <SoharPhoto />
             <AutoTypeSplit paragraphs={S.overview.paragraphs} />
           </section>
         </div>
       </div>
-
-      <CtaBand heading="One industrial ecosystem. Multiple paths to value." ctas={page.ctas} />
     </>
   );
 }

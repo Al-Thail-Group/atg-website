@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { PAGE_MAP } from "@/lib/pages";
 import { SCRAP_TRADING as S } from "@/lib/scrap-trading";
 import { TwoToneH1 } from "@/components/two-tone-h1";
-import { CtaBand } from "@/components/cta-band";
 import { ScrollLayer } from "../../about/scroll-layer";
 import "../../about/about.css";
 
@@ -63,8 +62,6 @@ export default function ScrapTradingPage() {
           </div>
         </section>
       </div>
-
-      <CtaBand heading="One industrial ecosystem. Multiple paths to value." ctas={page.ctas} />
     </>
   );
 }

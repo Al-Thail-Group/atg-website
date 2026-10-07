@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import Link from "next/link";
 import Image from "next/image";
 import { Container, Eyebrow, VerifyFlag } from "@/components/ui";
 import { PRODUCTS, PRODUCT_DESCRIPTIONS } from "@/lib/home";
@@ -92,9 +91,9 @@ export function ProductsProduced() {
         <div ref={wrapperRef} onMouseLeave={close} onBlur={handleBlur}>
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
             {PRODUCTS.map((p, i) => (
-              <Link
+              <div
                 key={p.title}
-                href={p.href}
+                tabIndex={0}
                 onMouseEnter={() => scheduleOpenAt(i)}
                 onFocus={() => openAtImmediately(i)}
                 className={`btn-hover-glow flex flex-col rounded-card border border-line bg-surface p-5 ${HOVER_TRANSITION}`}
@@ -131,7 +130,7 @@ export function ProductsProduced() {
                     </li>
                   ))}
                 </ul>
-              </Link>
+              </div>
             ))}
           </div>
 
