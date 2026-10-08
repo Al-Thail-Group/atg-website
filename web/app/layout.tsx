@@ -4,6 +4,7 @@ import "./globals.css";
 import { SiteHeader } from "@/components/site-header";
 import { MouseGlow } from "@/components/mouse-glow";
 import { SiteFooter } from "@/components/site-footer";
+import { BrandLoader } from "@/components/loader/brand-loader";
 
 const raleway = Raleway({
   variable: "--font-raleway",
@@ -29,8 +30,21 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="en"
       className={`${raleway.variable} h-full antialiased`}
+      suppressHydrationWarning
     >
+      <head>
+        <link rel="preload" as="image" href="/brand/atg-outer.webp" type="image/webp" />
+        <link rel="preload" as="image" href="/brand/atg-inner.webp" type="image/webp" />
+        {/* Skip the loader (before first paint) when this session has already seen it; ?loader= always shows it. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              'try{if(sessionStorage.getItem("atg-loader-seen")&&!/[?&]loader=/.test(location.search))document.documentElement.dataset.loader="skip"}catch(e){}',
+          }}
+        />
+      </head>
       <body className="flex min-h-full flex-col bg-bg text-ink">
+        <BrandLoader />
         <MouseGlow />
         <SiteHeader />
         <main className="flex-1">{children}</main>
