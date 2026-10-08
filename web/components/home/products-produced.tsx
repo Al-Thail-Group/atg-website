@@ -83,7 +83,7 @@ export function ProductsProduced() {
   }, [open]);
 
   return (
-    <section className="py-16 sm:py-20">
+    <section id="products-we-produce" className="scroll-mt-24 py-16 sm:py-20">
       <Container>
         <div className="mb-8 text-center">
           <Eyebrow size="2xl">Products We Produce</Eyebrow>

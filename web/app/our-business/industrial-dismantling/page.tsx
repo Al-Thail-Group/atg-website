@@ -25,8 +25,6 @@ export const metadata: Metadata = {
   description: D.lead,
 };
 
-const typeWindow = (from: number, end: number) => `${from.toFixed(3)} ${end.toFixed(3)}`;
-
 export default function IndustrialDismantlingPage() {
   return (
     <>
@@ -44,10 +42,9 @@ export default function IndustrialDismantlingPage() {
           </div>
         </section>
 
-        {/* Overview: pinned while its text types out, then released. */}
+        {/* Overview: paragraphs fade and rise one after another. */}
         <section
           data-an-chapter
-          data-an-typepin
           aria-labelledby="dm-overview"
           className="an-whopin bg-bg"
         >
@@ -57,8 +54,6 @@ export default function IndustrialDismantlingPage() {
                 <h2
                   id="dm-overview"
                   className="an-h2"
-                  data-an-type={typeWindow(0.04, 0.1)}
-                  data-an-type-pin={typeWindow(0, 0.03)}
                 >
                   {D.overview.title}
                 </h2>
@@ -79,22 +74,13 @@ export default function IndustrialDismantlingPage() {
                   </figure>
                 </div>
               </div>
-              <div className="an-col">
-                {[D.lead, ...D.overview.paragraphs].map((t, i) => (
-                  <p
-                    key={t}
-                    className="an-p"
-                    data-an-type={typeWindow(0.1 + i * 0.13, 0.22 + i * 0.13)}
-                    data-an-type-pin={typeWindow(0.03 + i * 0.18, 0.21 + i * 0.18)}
-                  >
+              <div className="an-col" data-sc-in data-sc-stagger="110">
+                {[D.lead, ...D.overview.paragraphs].map((t) => (
+                  <p key={t} className="an-p">
                     {t}
                   </p>
                 ))}
-                <blockquote
-                  className="an-callout"
-                  data-an-type={typeWindow(0.61, 0.7)}
-                  data-an-type-pin={typeWindow(0.75, 0.9)}
-                >
+                <blockquote className="an-callout">
                   {D.overview.callout}
                 </blockquote>
               </div>

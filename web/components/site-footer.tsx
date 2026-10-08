@@ -42,7 +42,7 @@ export function SiteFooter() {
           <h3 className="mb-3 text-xs font-bold uppercase tracking-[0.12em] text-white">
             Our Presence
           </h3>
-          <div className="h-40 overflow-hidden rounded-card border border-white/10">
+          <div className="relative z-0 isolate h-40 overflow-hidden rounded-card border border-white/10">
             <PresenceMap />
           </div>
         </div>

@@ -95,8 +95,8 @@ export const FOOTER = {
     { label: "Contact", href: "/contact" },
   ],
   solutions: [
-    { label: "Materials We Buy", href: "/materials-we-buy" },
-    { label: "Metal Products", href: "/our-products" },
+    { label: "Materials We Buy", href: "/#materials-we-buy" },
+    { label: "Metal Products", href: "/#products-we-produce" },
     { label: "Industrial Dismantling", href: "/our-business/industrial-dismantling" },
     { label: "Battery Recycling", href: "/facilities/sohar" },
     { label: "Resource Recovery", href: "/our-business/scrap-trading-processing" },

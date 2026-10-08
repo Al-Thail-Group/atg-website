@@ -113,7 +113,7 @@ export function MaterialsGrid() {
   }, [open]);
 
   return (
-    <section className="border-y border-line bg-surface py-16 sm:py-20">
+    <section id="materials-we-buy" className="scroll-mt-24 border-y border-line bg-surface py-16 sm:py-20">
       <Container>
         <div className="mb-8 text-center">
           <Eyebrow size="2xl">Materials We Buy</Eyebrow>

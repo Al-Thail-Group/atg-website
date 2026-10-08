@@ -24,12 +24,6 @@ const COO_MESSAGE = [
   "Let us dream big and aim high to create a better earth for our future generations!",
 ];
 
-/** Scroll-typed paragraphs: paragraph i of n types out in its own slice of the section's scroll. */
-const typeWindow = (i: number, n: number) => {
-  const slice = 0.62 / n;
-  const from = 0.1 + i * slice;
-  return `${from.toFixed(3)} ${(from + slice).toFixed(3)}`;
-};
 
 const FOUNDER_MESSAGE = [
   "Since inception in 1998, Al Thail Group has registered steady growth to the present level as an Independent, Self Reliant market leader.",
@@ -86,9 +80,9 @@ export default function LeadersMessagePage() {
                   />
                 </figure>
               </div>
-              <div className="an-col">
-                {FOUNDER_MESSAGE.map((p, i, a) => (
-                  <blockquote key={p} className="an-quote" data-an-type={typeWindow(i, a.length)}>
+              <div className="an-col" data-sc-in data-sc-stagger="110">
+                {FOUNDER_MESSAGE.map((p) => (
+                  <blockquote key={p} className="an-quote">
                     {p}
                   </blockquote>
                 ))}
@@ -114,9 +108,9 @@ export default function LeadersMessagePage() {
                   />
                 </figure>
               </div>
-              <div className="an-col">
-                {CHAIRMAN_MESSAGE.map((p, i, a) => (
-                  <blockquote key={p} className="an-quote" data-an-type={typeWindow(i, a.length)}>
+              <div className="an-col" data-sc-in data-sc-stagger="110">
+                {CHAIRMAN_MESSAGE.map((p) => (
+                  <blockquote key={p} className="an-quote">
                     {p}
                   </blockquote>
                 ))}
@@ -142,9 +136,9 @@ export default function LeadersMessagePage() {
                   />
                 </figure>
               </div>
-              <div className="an-col">
-                {CEO_MESSAGE.map((p, i, a) => (
-                  <blockquote key={p} className="an-quote" data-an-type={typeWindow(i, a.length)}>
+              <div className="an-col" data-sc-in data-sc-stagger="110">
+                {CEO_MESSAGE.map((p) => (
+                  <blockquote key={p} className="an-quote">
                     {p}
                   </blockquote>
                 ))}
@@ -170,9 +164,9 @@ export default function LeadersMessagePage() {
                   />
                 </figure>
               </div>
-              <div className="an-col">
-                {COO_MESSAGE.map((p, i, a) => (
-                  <blockquote key={p} className="an-quote" data-an-type={typeWindow(i, a.length)}>
+              <div className="an-col" data-sc-in data-sc-stagger="110">
+                {COO_MESSAGE.map((p) => (
+                  <blockquote key={p} className="an-quote">
                     {p}
                   </blockquote>
                 ))}
@@ -180,24 +174,6 @@ export default function LeadersMessagePage() {
             </div>
           </section>
 
-          <section aria-labelledby="ot-commitment" className="an-light pb-20 sm:pb-28">
-            <div className="an-wrap">
-              <div className="rounded-card bg-green-soft p-8 sm:p-12">
-                <p id="ot-commitment" className="an-eyebrow">
-                  Our Commitment
-                </p>
-                <p className="an-p">
-                  We are committed to building a sustainable future through responsible
-                  recycling, innovation and environmental stewardship.
-                </p>
-                <p className="an-h2 mt-4 uppercase text-green">
-                  From Scrap
-                  <br />
-                  to Sky.
-                </p>
-              </div>
-            </div>
-          </section>
         </div>
       </div>
     </>

@@ -57,7 +57,21 @@ export default function SoharPage() {
             className="text-black py-20 sm:py-28 an-fac-text an-sohar-text relative"
           >
             <SoharPhoto />
-            <AutoTypeSplit paragraphs={S.overview.paragraphs} />
+            <AutoTypeSplit
+              paragraphs={S.overview.paragraphs}
+              insertBefore={{
+                index: 3,
+                node: (
+                  <SoharPhoto
+                    side="left"
+                    src="/backgrounds/sohar-plant.jpg"
+                    alt="Inside the Sohar Industrial Hub production hall"
+                    width={1920}
+                    height={1080}
+                  />
+                ),
+              }}
+            />
           </section>
         </div>
       </div>

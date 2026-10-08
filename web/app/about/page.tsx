@@ -27,8 +27,6 @@ export const metadata: Metadata = {
  * progress `from` and `end` of its chapter (0 = chapter enters at the bottom of
  * the screen, 1 = it has left at the top), and un-types when scrolling back.
  */
-const typeWindow = (from: number, end: number) => `${from.toFixed(3)} ${end.toFixed(3)}`;
-
 // One photo per timeline stage, in order (public/story/story-1..7.jpg).
 const STORY_ALTS = [
   "A collector standing beside a pickup piled high with scrap metal, with mountains behind",
@@ -117,7 +115,6 @@ export default function AboutPage() {
         {/* Who we are: pinned while its text types out, then released. */}
         <section
           data-an-chapter
-          data-an-typepin
           aria-labelledby="an-who"
           className="an-whopin bg-bg"
         >
@@ -127,47 +124,49 @@ export default function AboutPage() {
                 <h2
                   id="an-who"
                   className="an-h2"
-                  data-an-type={typeWindow(0.04, 0.1)}
-                  data-an-type-pin={typeWindow(0, 0.03)}
                 >
                   {who.title}
                 </h2>
-                <div className="an-who-media">
+                <div className="an-who-media an-who-media--show">
                   <figure className="an-who-img" data-i="0">
                     <StoryPhoto
-                      src="/who/who-1.jpg"
+                      src="/who/who-3.jpg"
                       onScroll
-                      alt="A worker in a hard hat and hi-vis vest inspecting copper wire at a scrap yard, with a loader behind"
+                      alt="Al Thail Group employees standing in a circle holding hands in the yard at Sohar"
                     />
                   </figure>
                   <figure className="an-who-img" data-i="1">
                     <StoryPhoto
-                      src="/who/who-2.jpg"
+                      src="/who/who-4.jpg"
                       onScroll
-                      alt="Molten metal poured in a foundry hall, with rows of cast ingots in the foreground"
+                      alt="Workers in hi-vis vests and hard hats loading a bucket with a chain hoist inside the Sohar plant"
+                    />
+                  </figure>
+                  <figure className="an-who-img" data-i="2">
+                    <StoryPhoto
+                      src="/who/who-5.jpg"
+                      onScroll
+                      alt="Workers in hi-vis vests and hard hats operating the ingot casting line at the Sohar plant"
                     />
                   </figure>
                 </div>
               </div>
               <div className="an-col">
-                {who.paragraphs?.map((t, i) => (
-                  <p
-                    key={t}
-                    className="an-p"
-                    data-an-type={typeWindow(0.1 + i * 0.17, 0.27 + i * 0.17)}
-                    data-an-type-pin={typeWindow(0.03 + i * 0.24, 0.27 + i * 0.24)}
-                  >
-                    {t}
-                  </p>
-                ))}
+                <div data-sc-in data-sc-stagger="110">
+                  {who.paragraphs?.map((t) => (
+                    <p key={t} className="an-p">
+                      {t}
+                    </p>
+                  ))}
+                </div>
                 {who.callout ? (
-                  <blockquote
-                    className="an-callout"
-                    data-an-type={typeWindow(0.61, 0.7)}
-                    data-an-type-pin={typeWindow(0.75, 0.9)}
+                  <div
+                    data-sc-reveal="left"
+                    data-sc-reveal-at="0.18 0.36"
+                    className="an-reveal"
                   >
-                    {who.callout}
-                  </blockquote>
+                    <blockquote className="an-callout">{who.callout}</blockquote>
+                  </div>
                 ) : null}
               </div>
             </div>

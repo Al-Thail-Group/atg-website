@@ -419,8 +419,8 @@ html:has([data-about-new]) body {
   background: var(--color-surface-2);
 }
 .an-who-img { position: absolute; inset: 0; margin: 0; }
-.an-who-img[data-i="1"] { display: none; }
-.an-js .an-who-img[data-i="1"] { display: block; }
+.an-who-img[data-i="1"], .an-who-img[data-i="2"] { display: none; }
+.an-js .an-who-img[data-i="1"], .an-js .an-who-img[data-i="2"] { display: block; }
 .an-js .an-who-img {
   opacity: 0;
   filter: blur(12px);
@@ -432,6 +432,9 @@ html:has([data-about-new]) body {
 }
 .an-whopin.is-img1 .an-who-img[data-i="0"],
 .an-whopin.is-img2 .an-who-img[data-i="1"] { opacity: 1; filter: blur(0); transform: none; }
+/* The text no longer types out, so nothing switches the photos any more: the first one is simply shown. */
+.an-js .an-whopin .an-who-img[data-i="0"] { opacity: 1; filter: none; transform: none; }
+.an-js .an-whopin .an-who-img[data-i="1"] { display: none; }
 
 /* "Who we are": wider photo column, exactly 1cm between the photo and the text. */
 @media (min-width: 860px) {
@@ -582,6 +585,7 @@ html:has([data-about-new]) body {
 /* Sohar page: the photo floats right (about 40% wide) and the copy wraps beside it, then runs full width below it. */
 @media (min-width: 860px) {
   .an-sohar-photo { float: right; width: 40%; max-width: 640px; margin: 0.5rem 3rem 1.5rem 3rem; }
+  .an-sohar-photo--left { float: left; margin: 0.5rem 3rem 1.5rem 0; }
   .an-sohar-text::after { content: ""; display: table; clear: both; }
 }
 @media (min-width: 860px) {
@@ -609,3 +613,54 @@ html:has([data-about-new]) body {
 .pm-link { color: inherit; text-decoration: none; }
 .pm-link:hover { text-decoration: underline; text-underline-offset: 3px; }
 .pm-tip-hint { font-weight: 500; color: rgb(255 255 255 / 0.7); }
+
+
+/* Fade-and-rise reveals: hide the text from the very first paint (the scroll engine's own stylesheet is injected
+   after first paint, so text already on screen at load used to show, vanish, then fade back in). The engine adds
+   .sc-in when the block scrolls into view. Skipped for reduced motion, where the engine is not started. */
+@media (prefers-reduced-motion: no-preference) {
+  .an-root [data-sc-in],
+  .an-root [data-sc-stagger] > * {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+    transition: opacity 1500ms cubic-bezier(0.23, 1, 0.32, 1), transform 1500ms cubic-bezier(0.23, 1, 0.32, 1);
+  }
+  .an-root [data-sc-in].sc-in,
+  .an-root [data-sc-stagger] > .sc-in { opacity: 1; transform: none; }
+}
+
+/* About > Who we are: two photos swap every 3 s (crossfade + slow push-in) under a cinematic grade
+   (teal shadows / warm highlights, heavy vignette, slight contrast). */
+.an-js .an-whopin .an-who-media--show .an-who-img {
+  display: block;
+  opacity: 0;
+  filter: contrast(1.1) saturate(1.12);
+  transform: scale(1);
+  transition: none;
+  animation: an-who-swap 9s ease-in-out infinite;
+}
+.an-js .an-whopin .an-who-media--show .an-who-img[data-i="1"] { animation-delay: -6s; }
+.an-js .an-whopin .an-who-media--show .an-who-img[data-i="2"] { animation-delay: -3s; }
+@keyframes an-who-swap {
+  0%    { opacity: 1; transform: scale(1); }
+  30%   { opacity: 1; transform: scale(1.055); }
+  33.3% { opacity: 0; transform: scale(1.06); }
+  33.4% { opacity: 0; transform: scale(1); }
+  96.7% { opacity: 0; transform: scale(1); }
+  100%  { opacity: 1; transform: scale(1); }
+}
+.an-who-media--show::before,
+.an-who-media--show::after { content: ""; position: absolute; inset: 0; z-index: 2; pointer-events: none; }
+.an-who-media--show::before {
+  background: linear-gradient(180deg, rgb(8 60 70 / 0.38), transparent 45%, rgb(255 140 40 / 0.22));
+  mix-blend-mode: soft-light;
+}
+.an-who-media--show::after {
+  background: radial-gradient(ellipse 85% 80% at 50% 50%, transparent 40%, rgb(0 0 0 / 0.6) 100%);
+  box-shadow: inset 0 0 70px rgb(0 0 0 / 0.55);
+}
+@media (prefers-reduced-motion: reduce) {
+  .an-js .an-whopin .an-who-media--show .an-who-img { animation: none; }
+  .an-js .an-whopin .an-who-media--show .an-who-img[data-i="1"], .an-js .an-whopin .an-who-media--show .an-who-img[data-i="2"] { display: none; }
+  .an-js .an-whopin .an-who-media--show .an-who-img[data-i="0"] { opacity: 1; }
+}
