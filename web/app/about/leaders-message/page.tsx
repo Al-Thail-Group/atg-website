@@ -70,10 +70,11 @@ export default function LeadersMessagePage() {
                 </h1>
                 <figure className="mt-8 overflow-hidden rounded-card">
                   <Image
-                    src="/team/chairman.jpg"
-                    alt="The Chairman of Al Thail Group, seated at his desk"
-                    width={1000}
-                    height={671}
+                    src="/team/ibrahim-abdul-rahim.jpg"
+                    alt="Ibrahim Abdul Rahim, Founder and Group Chairman of Al Thail Group, seated at his desk"
+                    width={1600}
+                    height={1072}
+                    unoptimized
                     sizes="(min-width: 860px) 40vw, 90vw"
                     className="h-auto w-full transition-transform duration-500 ease-out hover:scale-105"
                     priority
@@ -99,10 +100,11 @@ export default function LeadersMessagePage() {
                 </h2>
                 <figure className="mt-8 overflow-hidden rounded-card">
                   <Image
-                    src="/team/chairman-oman.jpg"
-                    alt="The Chairman, Mohammed Said Abdullah Al Siyabi, seated at his desk"
-                    width={1600}
-                    height={1067}
+                    src="/team/mohammed-said-al-siyabi.jpg"
+                    alt="Mohammed Said Abdullah Al Siyabi, Chairman of Al Thail Group, seated at his desk"
+                    width={6000}
+                    height={4000}
+                    unoptimized
                     sizes="(min-width: 860px) 60vw, 90vw"
                     className="h-auto w-full transition-transform duration-500 ease-out hover:scale-105"
                   />
@@ -127,10 +129,11 @@ export default function LeadersMessagePage() {
                 </h2>
                 <figure className="mt-8 overflow-hidden rounded-card">
                   <Image
-                    src="/team/ceo.jpg"
+                    src="/team/ceo-rawther.jpg"
                     alt="Shihab Sulaiman Rawther, Group CEO and Director"
-                    width={1600}
-                    height={1067}
+                    width={6000}
+                    height={4000}
+                    unoptimized
                     sizes="(min-width: 860px) 60vw, 90vw"
                     className="h-auto w-full transition-transform duration-500 ease-out hover:scale-105"
                   />
@@ -155,10 +158,11 @@ export default function LeadersMessagePage() {
                 </h2>
                 <figure className="mt-8 overflow-hidden rounded-card">
                   <Image
-                    src="/team/coo.jpg"
+                    src="/team/coo-rahina.jpg"
                     alt="Dr Rahina Shihab Jameela Abdul Rahim, Group COO and Director"
-                    width={1600}
-                    height={1067}
+                    width={6000}
+                    height={4000}
+                    unoptimized
                     sizes="(min-width: 860px) 60vw, 90vw"
                     className="h-auto w-full transition-transform duration-500 ease-out hover:scale-105"
                   />

@@ -7,7 +7,7 @@ import { useEffect } from "react";
  * component adds, after mount only:
  *   - the scroll-craft engine (stylesheet + script from /sc-engine, injected on
  *     mount and removed on unmount, so no other route ever sees it),
- *   - the typewriter text and the row / photo state of the two pinned acts.
+ *   - the row / photo state of the two pinned acts.
  * prefers-reduced-motion: the engine is not loaded at all and every block
  * stays readable.
  */
@@ -73,16 +73,8 @@ export function ScrollLayer() {
 
     // Pinning only suits a tall, wide viewport: on phones and short windows the
     // pinned acts become ordinary flow and their rows reveal as they are read.
-    const typePins = Array.from(
-      root.querySelectorAll<HTMLElement>("[data-an-typepin]"),
-    );
     const applyMode = () => {
       const compact = compactMQ.matches;
-      // "Who we are": pinned while its text types out (not on phones / short windows).
-      typePins.forEach((el) => {
-        if (compact || el.hasAttribute("data-an-done")) el.removeAttribute("data-an-pinned");
-        else el.setAttribute("data-an-pinned", "");
-      });
       for (const p of pins) {
         if (compact) {
           p.el.setAttribute("data-sc-act", "flow");
@@ -105,93 +97,8 @@ export function ScrollLayer() {
       }
     };
 
-    // ---- typewriter text ----------------------------------------------------
-    // Each [data-an-type] element becomes: typed text + the letter at the caret
-    // + the not-yet-typed remainder (visibility:hidden, so it still takes up
-    // its space and the wrapping never changes). Three nodes per element, not
-    // one per letter. A visually hidden copy keeps the full text for screen
-    // readers; the original text is restored on unmount.
-    type Typed = {
-      el: HTMLElement;
-      sec: HTMLElement;
-      letters: string[];
-      typedNode: Text;
-      cur: HTMLElement;
-      rest: HTMLElement;
-      from: number;
-      end: number;
-      pinFrom: number;
-      pinEnd: number;
-      shown: number;
-      original: string;
-    };
-    const typed: Typed[] = [];
-    root.querySelectorAll<HTMLElement>("[data-an-type]").forEach((el) => {
-      if (reduce) {
-        el.setAttribute("data-an-ready", "");
-        return;
-      }
-      const [from, end] = (el.getAttribute("data-an-type") ?? "0 1").split(" ").map(Number);
-      const pinWin = (el.getAttribute("data-an-type-pin") ?? "").split(" ").map(Number);
-      const original = el.textContent ?? "";
-      const sec = el.closest<HTMLElement>("[data-an-chapter]") ?? root;
-      const sr = document.createElement("span");
-      sr.className = "sr-only";
-      sr.textContent = original;
-      const vis = document.createElement("span");
-      vis.setAttribute("aria-hidden", "true");
-      const typedNode = document.createTextNode("");
-      const cur = document.createElement("span");
-      cur.className = "an-cur";
-      const rest = document.createElement("span");
-      rest.className = "an-rest";
-      rest.textContent = original;
-      vis.append(typedNode, cur, rest);
-      el.textContent = "";
-      el.append(sr, vis);
-      el.setAttribute("data-an-ready", "");
-      typed.push({
-        el,
-        sec,
-        letters: Array.from(original),
-        typedNode,
-        cur,
-        rest,
-        from,
-        end,
-        pinFrom: pinWin[0],
-        pinEnd: pinWin[1],
-        shown: 0,
-        original,
-      });
-    });
-
     const measure = () => {
       root.style.setProperty("--an-header-h", `${header?.offsetHeight ?? 97}px`);
-    };
-
-    // When "Who we are" has finished typing, release its pin so the page scrolls
-    // normally from there. The scroll position is corrected by exactly the
-    // height removed, so nothing visibly moves.
-    const unpin = (sec: HTMLElement, H: number) => {
-      const stick = sec.querySelector<HTMLElement>(".an-whopin__stick");
-      const r = sec.getBoundingClientRect();
-      // Keep whatever the reader is looking at where it is: the next section if
-      // it is on screen (the pinned content ends right above it, so that stays put
-      // too), otherwise the pinned content while it is on screen.
-      let ref: Element | null = null;
-      const next = sec.nextElementSibling;
-      const sr = stick?.getBoundingClientRect();
-      if (next && r.top <= H + 1 && next.getBoundingClientRect().top < innerHeight) ref = next;
-      else if (stick && sr && sr.bottom > H + 20 && sr.top < innerHeight - 20) ref = stick;
-      else if (r.top <= H + 1) ref = next;
-      const before = ref ? ref.getBoundingClientRect().top : 0;
-      sec.removeAttribute("data-an-pinned");
-      if (ref) {
-        const delta = ref.getBoundingClientRect().top - before;
-        if (Math.abs(delta) > 0.5) scrollBy({ top: delta, behavior: "instant" });
-      }
-      engine?.layout();
     };
 
     const frame = () => {
@@ -199,53 +106,6 @@ export function ScrollLayer() {
       const vh = innerHeight;
       const H = header?.offsetHeight ?? 97;
       const live = !reduce;
-
-      // Typewriter: letters shown = scroll progress through this element's window.
-      for (const t of typed) {
-        const r = t.sec.getBoundingClientRect();
-        const n = t.letters.length;
-        let from = t.from;
-        let end = t.end;
-        let p = (vh - r.top) / (r.height + vh);
-        if (t.sec.hasAttribute("data-an-pinned") && !Number.isNaN(t.pinFrom)) {
-          // pinned: typing starts as the section pops up from the bottom of the
-          // screen and runs on through the stuck distance
-          const stick = t.sec.querySelector<HTMLElement>(".an-whopin__stick");
-          const S = vh - 80;
-          p = (S - r.top) / Math.max(S - H + (r.height - (stick?.offsetHeight ?? 0)), 1);
-          from = t.pinFrom;
-          end = t.pinEnd;
-        }
-        // Once the whole section has been typed it stays fully shown (one-way).
-        const k = t.sec.hasAttribute("data-an-done")
-          ? n
-          : Math.round(clamp((p - from) / Math.max(end - from, 0.001)) * n);
-        if (k === t.shown) continue;
-        t.shown = k;
-        t.typedNode.nodeValue = t.letters.slice(0, Math.max(k - 1, 0)).join("");
-        t.cur.textContent = k > 0 ? t.letters[k - 1] : "";
-        t.cur.classList.toggle("is-caret", k > 0 && k < n);
-        t.rest.textContent = t.letters.slice(k).join("");
-        t.el.classList.toggle("is-started", k > 0);
-      }
-      // "Who we are" photos: the first shows once typing starts, the second takes
-      // over when the text is half typed (reversible).
-      for (const sec of typePins) {
-        let n = 0;
-        let k = 0;
-        for (const t of typed) {
-          if (t.sec !== sec) continue;
-          n += t.letters.length;
-          k += t.shown;
-        }
-        if (n > 0 && k >= n && !sec.hasAttribute("data-an-done")) {
-          sec.setAttribute("data-an-done", "");
-          if (sec.hasAttribute("data-an-pinned")) unpin(sec, H);
-        }
-        const half = n > 0 && k / n >= 0.5;
-        sec.classList.toggle("is-img1", k > 0 && !half);
-        sec.classList.toggle("is-img2", half);
-      }
 
       // Pinned acts: rows switch on as the pin progresses (or as they are read,
       // when the act has fallen back to ordinary flow).
@@ -287,12 +147,25 @@ export function ScrollLayer() {
     };
 
     // ---- engine lifecycle ---------------------------------------------------
+    // The fade-in text (data-sc-in / data-sc-stagger) is hidden by CSS from the
+    // first paint and revealed by the engine. If the engine cannot start, show
+    // all of it so real content is never left invisible.
+    const revealAll = () => {
+      root
+        .querySelectorAll("[data-sc-in], [data-sc-stagger] > *")
+        .forEach((el) => el.classList.add("sc-in"));
+    };
     const boot = () => {
       if (cancelled || !window.ScrollCraft) return;
-      applyMode();
-      engine = window.ScrollCraft.mount(root);
-      root.classList.add("an-js");
-      remeasure();
+      try {
+        applyMode();
+        engine = window.ScrollCraft.mount(root);
+        root.classList.add("an-js");
+        remeasure();
+      } catch {
+        engine = null;
+        revealAll();
+      }
     };
     const onModeChange = () => {
       if (!engine) return;
@@ -319,7 +192,8 @@ ${css}
           styleEl = el;
         });
       Promise.all([cssReady, loadScript()]).then(boot, () => {
-        /* engine unavailable: the page stays plain and fully readable */
+        // Engine unavailable: show all the fade-in text.
+        if (!cancelled) revealAll();
       });
       compactMQ.addEventListener("change", onModeChange);
     }
@@ -345,16 +219,6 @@ ${css}
       engine = null;
       styleEl?.remove();
       root.classList.remove("an-js");
-      typePins.forEach((el) => {
-        el.removeAttribute("data-an-pinned");
-        el.removeAttribute("data-an-done");
-        el.classList.remove("is-img1", "is-img2");
-      });
-      for (const t of typed) {
-        t.el.textContent = t.original;
-        t.el.classList.remove("is-started");
-      }
-      root.querySelectorAll("[data-an-ready]").forEach((e) => e.removeAttribute("data-an-ready"));
       root.style.removeProperty("--an-header-h");
       for (const p of pins) {
         p.rows.forEach((row) => row.classList.remove("is-on"));

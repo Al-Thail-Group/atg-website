@@ -7,6 +7,9 @@ import { usePathname } from "next/navigation";
 import { NAV, BRAND } from "@/lib/site";
 import { Container } from "./ui";
 
+// These pages get their white background as soon as scrolling starts, not after their first section has passed.
+const SCROLL_BG_PATHS = ["/about/leaders-message", "/about/our-team"];
+
 export function SiteHeader() {
   const pathname = usePathname();
   const isHome = pathname === "/";
@@ -23,7 +26,7 @@ export function SiteHeader() {
     const onScroll = () => {
       const hero = document.getElementById("home-hero") ?? document.querySelector<HTMLElement>("main > section, main .an-root > section, main .an-fixedbg > section");
       const headerH = document.querySelector("header")?.offsetHeight ?? 96;
-      setScrolled(hero ? hero.getBoundingClientRect().bottom <= headerH : window.scrollY > 8);
+      setScrolled(SCROLL_BG_PATHS.includes(pathname) ? window.scrollY > 8 : hero ? hero.getBoundingClientRect().bottom <= headerH : window.scrollY > 8);
     };
     const raf = requestAnimationFrame(onScroll);
     window.addEventListener("scroll", onScroll, { passive: true });
