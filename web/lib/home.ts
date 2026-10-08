@@ -179,7 +179,7 @@ export const PRODUCTS = [
   },
   {
     title: "Future Steel Products",
-    items: ["Steel recycling & manufacturing", "Samail Steel Plant (2027)"],
+    items: ["Steel recycling & manufacturing", "Samail Steel Plant"],
     href: "/facilities/samail-2027",
     future: true,
   },
