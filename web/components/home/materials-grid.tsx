@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import Link from "next/link";
 import { Container, Eyebrow, Button } from "@/components/ui";
 import { CTAS } from "@/lib/site";
 import { MATERIALS, MATERIAL_DESCRIPTIONS } from "@/lib/home";
@@ -126,15 +125,15 @@ export function MaterialsGrid() {
         <div ref={wrapperRef} onMouseLeave={close} onBlur={handleBlur}>
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
             {MATERIALS.map((m, i) => (
-              <Link
+              <div
                 key={m}
-                href="/materials-we-buy"
+                tabIndex={0}
                 onMouseEnter={() => scheduleOpenAt(i)}
                 onFocus={() => openAtImmediately(i)}
                 className={`btn-hover-glow rounded-lg border border-line bg-bg px-4 py-5 text-center text-sm font-semibold text-ink-soft hover:text-green ${HOVER_TRANSITION}`}
               >
                 {m}
-              </Link>
+              </div>
             ))}
           </div>
 

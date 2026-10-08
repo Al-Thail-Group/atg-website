@@ -3,6 +3,7 @@ import Image from "next/image";
 import { PAGE_MAP, type OutlineSection } from "@/lib/pages";
 import { WhyAlThail } from "@/components/why-al-thail";
 import { ScrollLayer } from "./scroll-layer";
+import { WhoPhotos } from "./who-photos";
 import { StoryPhoto } from "./story-photo";
 import { PresenceMap } from "@/components/presence-map";
 import "./about.css";
@@ -127,29 +128,7 @@ export default function AboutPage() {
                 >
                   {who.title}
                 </h2>
-                <div className="an-who-media an-who-media--show">
-                  <figure className="an-who-img" data-i="0">
-                    <StoryPhoto
-                      src="/who/who-3.jpg"
-                      onScroll
-                      alt="Al Thail Group employees standing in a circle holding hands in the yard at Sohar"
-                    />
-                  </figure>
-                  <figure className="an-who-img" data-i="1">
-                    <StoryPhoto
-                      src="/who/who-4.jpg"
-                      onScroll
-                      alt="Workers in hi-vis vests and hard hats loading a bucket with a chain hoist inside the Sohar plant"
-                    />
-                  </figure>
-                  <figure className="an-who-img" data-i="2">
-                    <StoryPhoto
-                      src="/who/who-5.jpg"
-                      onScroll
-                      alt="Workers in hi-vis vests and hard hats operating the ingot casting line at the Sohar plant"
-                    />
-                  </figure>
-                </div>
+                <WhoPhotos />
               </div>
               <div className="an-col">
                 <div data-sc-in data-sc-stagger="110">
