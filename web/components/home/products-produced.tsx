@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
-import { Container, Eyebrow, VerifyFlag } from "@/components/ui";
+import { Container, Eyebrow } from "@/components/ui";
 import { PRODUCTS, PRODUCT_DESCRIPTIONS } from "@/lib/home";
 import { HOVER_TRANSITION, HoverPreviewOverlay } from "./hover-preview";
 
@@ -115,11 +115,6 @@ export function ProductsProduced() {
                 <h3 className="text-sm font-extrabold uppercase leading-snug tracking-tight text-ink">
                   {p.title}
                 </h3>
-                {p.future ? (
-                  <p className="mt-2">
-                    <VerifyFlag>Expected 2027</VerifyFlag>
-                  </p>
-                ) : null}
                 <ul className="mt-3 space-y-1 text-xs text-ink-soft">
                   {p.items.map((it) => (
                     <li key={it} className="flex gap-1.5">
