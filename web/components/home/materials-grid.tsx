@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { Container, Eyebrow, Button } from "@/components/ui";
 import { CTAS } from "@/lib/site";
 import { MATERIALS, MATERIAL_DESCRIPTIONS } from "@/lib/home";
-import { HOVER_TRANSITION, HoverPreviewOverlay } from "./hover-preview";
+import { HOVER_TRANSITION, HoverPreviewOverlay, isPhone } from "./hover-preview";
 
 // Filled in per material as real photography is supplied — materials
 // without an entry here fall back to the "Photo pending" placeholder.
@@ -66,7 +66,7 @@ export function MaterialsGrid() {
   };
 
   const scheduleOpenAt = (i: number) => {
-    if (open) return;
+    if (open || isPhone()) return;
     clearSettleTimer();
     settleTimer.current = setTimeout(() => {
       setIndex(i);
@@ -76,7 +76,14 @@ export function MaterialsGrid() {
   };
   // Keyboard focus should react immediately — no "settle" delay for a11y.
   const openAtImmediately = (i: number) => {
-    if (open) return;
+    if (open || isPhone()) return;
+    clearSettleTimer();
+    setIndex(i);
+    setOpen(true);
+  };
+  // Phones: no hover; a tap on a card opens the preview.
+  const openOnTap = (i: number) => {
+    if (!isPhone()) return;
     clearSettleTimer();
     setIndex(i);
     setOpen(true);
@@ -89,6 +96,8 @@ export function MaterialsGrid() {
   const next = () => setIndex((i) => (i + 1) % MATERIALS.length);
 
   const handleBlur = (e: React.FocusEvent<HTMLDivElement>) => {
+    // Phones: the preview only closes from its ✕ button or the backdrop, never because focus moved.
+    if (isPhone()) return;
     if (!wrapperRef.current?.contains(e.relatedTarget as Node)) {
       close();
     }
@@ -122,7 +131,7 @@ export function MaterialsGrid() {
           </p>
         </div>
 
-        <div ref={wrapperRef} onMouseLeave={close} onBlur={handleBlur}>
+        <div ref={wrapperRef} onMouseLeave={() => !isPhone() && close()} onBlur={handleBlur}>
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
             {MATERIALS.map((m, i) => (
               <div
@@ -130,6 +139,7 @@ export function MaterialsGrid() {
                 tabIndex={0}
                 onMouseEnter={() => scheduleOpenAt(i)}
                 onFocus={() => openAtImmediately(i)}
+                onClick={() => openOnTap(i)}
                 className={`btn-hover-glow rounded-lg border border-line bg-bg px-4 py-5 text-center text-sm font-semibold text-ink-soft hover:text-green ${HOVER_TRANSITION}`}
               >
                 {m}
@@ -139,6 +149,7 @@ export function MaterialsGrid() {
 
           <HoverPreviewOverlay
             hovered={open}
+            onClose={close}
             displayKey={MATERIALS[index]}
             images={MATERIAL_IMAGES}
             descriptions={MATERIAL_DESCRIPTIONS}

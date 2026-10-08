@@ -37,7 +37,7 @@ export default function IndustrialDismantlingPage() {
           className="an-hero an-hero--top an-hero--full relative overflow-hidden bg-bg"
         >
           <HeroSlides />
-          <div className="an-wrap relative an-herofade">
+          <div className="an-wrap relative an-herofade max-sm:sr-only">
             <TwoToneH1 text={D.h1} accent="Demolition & Decommissioning" />
           </div>
         </section>
@@ -138,7 +138,7 @@ export default function IndustrialDismantlingPage() {
                 {D.scope.title}
               </h2>
               <p className="an-p">{D.scope.lead}</p>
-              <dl data-sc-in data-sc-stagger="80" className="an-values">
+              <dl data-sc-in data-sc-stagger="80" className="an-values an-values--chips">
                 {D.scope.items.map((it) => (
                   <div key={it} className="an-card">
                     <dt>{it}</dt>

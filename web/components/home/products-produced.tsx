@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { Container, Eyebrow } from "@/components/ui";
 import { PRODUCTS, PRODUCT_DESCRIPTIONS } from "@/lib/home";
-import { HOVER_TRANSITION, HoverPreviewOverlay } from "./hover-preview";
+import { HOVER_TRANSITION, HoverPreviewOverlay, isPhone } from "./hover-preview";
 
 // Filled in per product as real photography is supplied — products
 // without an entry here fall back to the "Photo pending" placeholder.
@@ -39,7 +39,7 @@ export function ProductsProduced() {
   };
   // Opens on wherever the mouse settles, not the first card it sweeps over.
   const scheduleOpenAt = (i: number) => {
-    if (open) return;
+    if (open || isPhone()) return;
     clearSettleTimer();
     settleTimer.current = setTimeout(() => {
       setIndex(i);
@@ -48,7 +48,14 @@ export function ProductsProduced() {
     }, SETTLE_DELAY_MS);
   };
   const openAtImmediately = (i: number) => {
-    if (open) return;
+    if (open || isPhone()) return;
+    clearSettleTimer();
+    setIndex(i);
+    setOpen(true);
+  };
+  // Phones: no hover; a tap on a card opens the preview.
+  const openOnTap = (i: number) => {
+    if (!isPhone()) return;
     clearSettleTimer();
     setIndex(i);
     setOpen(true);
@@ -62,6 +69,8 @@ export function ProductsProduced() {
   const next = () => setIndex((i) => Math.min(last, i + 1));
 
   const handleBlur = (e: React.FocusEvent<HTMLDivElement>) => {
+    // Phones: the preview only closes from its ✕ button or the backdrop, never because focus moved.
+    if (isPhone()) return;
     if (!wrapperRef.current?.contains(e.relatedTarget as Node)) close();
   };
 
@@ -88,7 +97,7 @@ export function ProductsProduced() {
         <div className="mb-8 text-center">
           <Eyebrow size="2xl">Products We Produce</Eyebrow>
         </div>
-        <div ref={wrapperRef} onMouseLeave={close} onBlur={handleBlur}>
+        <div ref={wrapperRef} onMouseLeave={() => !isPhone() && close()} onBlur={handleBlur}>
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
             {PRODUCTS.map((p, i) => (
               <div
@@ -96,6 +105,7 @@ export function ProductsProduced() {
                 tabIndex={0}
                 onMouseEnter={() => scheduleOpenAt(i)}
                 onFocus={() => openAtImmediately(i)}
+                onClick={() => openOnTap(i)}
                 className={`btn-hover-glow flex flex-col rounded-card border border-line bg-surface p-5 ${HOVER_TRANSITION}`}
               >
                 <div
@@ -131,6 +141,7 @@ export function ProductsProduced() {
 
           <HoverPreviewOverlay
             hovered={open}
+            onClose={close}
             displayKey={PRODUCTS[index].title}
             images={PRODUCT_IMAGES}
             descriptions={PRODUCT_DESCRIPTIONS}

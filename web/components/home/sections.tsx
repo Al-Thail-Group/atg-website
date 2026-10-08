@@ -40,8 +40,8 @@ export function Hero() {
       <Image src="/hero/main-bg.png" alt="" fill priority sizes="100vw" className="object-cover" />
       {/* Very light black fade (5% to 1%) over the photo; hero text keeps its original colours. */}
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-black/5 to-black/[0.01]" />
-      <Container className="relative grid items-center gap-12 pb-16 pt-[161px] lg:grid-cols-[1.3fr_0.7fr] lg:pb-24 lg:pt-[193px]">
-        <div>
+      <Container className="relative grid grid-cols-1 items-center gap-12 pb-16 pt-[161px] lg:grid-cols-[1.3fr_0.7fr] lg:pb-24 lg:pt-[193px]">
+        <div className="min-w-0">
           <div className="relative">
             {/* 50% white wash behind the headline block only, feathered at the edges. */}
             <div className="pointer-events-none absolute -inset-x-10 -inset-y-8 bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.5)_45%,transparent_75%)]" />
@@ -53,12 +53,12 @@ export function Hero() {
                 {HERO.h1Lead}{" "}
                 <span className="text-green-bright">{HERO.h1Accent}</span>
               </h1>
-              <p className="mt-6 max-w-xl text-lg font-semibold leading-relaxed text-[#22241f]">
+              <p className="mt-6 hidden max-w-xl text-lg font-semibold leading-relaxed text-[#22241f] sm:block">
                 {HERO.paragraph}
               </p>
             </div>
           </div>
-          <div className="-mb-6 mt-2 flex flex-nowrap gap-3 overflow-x-auto py-6">
+          <div className="-mb-6 mt-2 hidden flex-nowrap gap-3 overflow-x-auto py-6 sm:flex">
             <Button href={CTAS.sell.href} className="shrink-0">
               {CTAS.sell.label}
             </Button>

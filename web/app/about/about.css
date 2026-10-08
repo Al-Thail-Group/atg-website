@@ -71,7 +71,9 @@ html:has([data-about-new]) body {
 @media (min-width: 640px) { .an-eyebrow { font-size: 1rem; } }
 .an-h1 {
   max-width: 56rem;
-  font-size: 2.25rem;
+  /* Shrinks on narrow phones so long words (DECOMMISSIONING, MANUFACTURING) stay inside the column. */
+  font-size: clamp(1.35rem, 7vw, 2.25rem);
+  overflow-wrap: break-word;
   font-weight: 800;
   text-transform: uppercase;
   line-height: 1.05;
@@ -181,6 +183,12 @@ html:has([data-about-new]) body {
   text-transform: uppercase;
   letter-spacing: 0.14em;
   color: var(--color-green);
+}
+/* Short label-only cards (dismantling scope list): two side by side on phones, with smaller type and padding. */
+@media (max-width: 639px) {
+  .an-values--chips { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
+  .an-values--chips .an-card { padding: 0.7rem 0.75rem; }
+  .an-values--chips .an-card dt { font-size: 0.62rem; letter-spacing: 0.08em; line-height: 1.35; overflow-wrap: anywhere; }
 }
 .an-card dd { margin-top: 0.5rem; line-height: 1.6; color: var(--color-ink-soft); }
 .an-esg + .an-callout, .an-esg ~ .an-callout { margin-top: 2rem; }

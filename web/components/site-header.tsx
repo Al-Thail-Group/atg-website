@@ -63,14 +63,14 @@ export function SiteHeader() {
             alt="Al Thail Group of Companies"
             width={86}
             height={86}
-            className="size-[86px] object-contain"
+            className="size-[60px] object-contain sm:size-[86px]"
             priority
           />
           <span className="flex flex-col leading-tight">
-            <span className="text-[28px] font-extrabold uppercase tracking-tight text-ink">
+            <span className="text-[20px] font-extrabold uppercase tracking-tight text-ink sm:text-[28px]">
               Al Thail
             </span>
-            <span className="text-[22px] font-bold tracking-[0.14em] text-green-bright [-webkit-text-stroke:0.6px_#144a03]">
+            <span className="text-[14px] font-bold tracking-[0.08em] text-[#1f6a14] [-webkit-text-stroke:0.6px_#144a03] sm:text-[22px] sm:tracking-[0.14em] sm:text-green-bright">
               Group of Companies
             </span>
           </span>
