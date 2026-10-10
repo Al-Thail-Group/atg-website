@@ -445,7 +445,7 @@ html:has([data-about-new]) body {
 .an-fixedbg__clip { position: absolute; inset: 0; z-index: -1; clip-path: inset(0); }
 .an-fixedbg__pin { position: fixed; inset: 0; }
 .an-fixedbg .an-onimg { background: transparent; }
-.an-fixedbg #an-vmv { color: #000; }
+.an-fixedbg #an-vmv, .an-fixedbg .an-vmv-values { color: #000; }
 .an-fixedbg .an-statements .an-label { color: var(--color-green-bright); }
 .an-fixedbg .an-statements .an-statement { color: #3a3d3f; }
 .an-fixedbg .an-statements .an-label { font-size: clamp(1.5rem, 2.8vw, 2.1rem); line-height: 1.1; letter-spacing: 0.08em; }
@@ -759,3 +759,7 @@ html:has([data-about-new]) body {
 @media (prefers-reduced-motion: reduce) {
   .an-ss__slide, .an-ss__head { transition: none; }
 }
+
+/* Vision & Mission: same cards as the values, two across. */
+.an-vm { grid-template-columns: 1fr !important; }
+@media (min-width: 860px) { .an-vm { grid-template-columns: repeat(2, 1fr) !important; } }

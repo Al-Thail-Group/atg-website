@@ -9,7 +9,7 @@
 export const DISMANTLING = {
   eyebrow: "Our Business",
   h1: "Dismantling / Demolition & Decommissioning",
-  lead: "Al Thail Group has been in the field of Demolition, Dismantling and Decommissioning since 2010. Al Thail Group has a team of professionals with expertise in dismantling, demolition, safety and risk management, and its operations are in compliance with the safety guidelines of OSHA and the HSE guidelines of regulators.",
+  lead: "Al Thail Group has been in the field of Demolition, Dismantling and Decommissioning since 2012. Al Thail Group has a team of professionals with expertise in dismantling, demolition, safety and risk management, and its operations are in compliance with the safety guidelines of OSHA and the HSE guidelines of regulators.",
 
   overview: {
     title: "Dismantling / Demolition & Decommissioning",
@@ -46,6 +46,7 @@ export const DISMANTLING = {
       "Overhead distribution network",
       "Telecommunication distribution network",
       "Transformers: oil filled, dry type, pole mount, pad mount and substation units",
+      "Electrical Substations",
       // Added from the services list. Left out as already covered by the items above:
       // Industrial Plant Dismantling, Industrial Demolition, Commercial Demolition, Structural Dismantling.
       "Factory dismantling",
@@ -53,8 +54,6 @@ export const DISMANTLING = {
       "Equipment dismantling",
       "Tank dismantling",
       "Pipeline dismantling",
-      "Site clearance",
-      "Asset recovery",
       "Scrap recovery",
       "Material segregation",
       "Transportation",

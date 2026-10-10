@@ -88,12 +88,12 @@ export const PAGES: PageOutline[] = [
       {
         title: "Vision, Mission & Values",
         items: [
-          { label: "Vision", text: "To become the Middle East's most trusted industrial and circular economy group." },
-          { label: "Mission", text: "Deliver world-class industrial solutions while protecting people, the environment and future generations." },
+          { label: "Vision", text: "To be a leading environmentally responsible enterprise, enhancing quality of life and contributing to a sustainable future through innovative, efficient, and eco-friendly waste recycling and management solutions." },
+          { label: "Mission", text: "To achieve business excellence through the optimal utilization of resources, continuous improvement, and the highest standards of integrity, ethics, and professionalism in all our business dealings. We are committed to sustainable growth by strategically expanding and diversifying our business across the Middle East, with the ambition of tripling our revenue every three years while creating long-term value for our customers, employees, stakeholders, and the communities we serve." },
           { label: "Integrity", text: "We act responsibly, communicate honestly and build trust through our actions." },
           { label: "Excellence", text: "We pursue disciplined execution, quality and continuous improvement." },
           { label: "Innovation", text: "We seek better ways to recover resources, improve processes and create industrial value." },
-          { label: "Sustainability", text: "We focus on responsible resource use, recycling and long-term value creation." },
+          { label: "Sustainability", text: "We focus on sustainable and environment-friendly recycling of waste and promoting a circular economy through responsible waste management." },
           { label: "Accountability", text: "We take ownership of our responsibilities, decisions and outcomes." },
           { label: "Partnership", text: "We build long-term relationships with customers, suppliers, employees and stakeholders." },
         ],
@@ -239,7 +239,7 @@ export const PAGES: PageOutline[] = [
     source: "file8.json — Pillar 03",
     eyebrow: "Our Business",
     h1: "Scrap Trading, Processing & Resource Recovery — Oman & UAE",
-    lead: "We source and process approved ferrous and non-ferrous scrap materials through our operating network. Our approach combines procurement, inspection, material segregation, processing and resource recovery to prepare materials for responsible downstream use.\n\nThe website should make a clear distinction between materials Al Thail purchases, materials it processes and materials it uses as manufacturing feedstock. These categories may overlap, but they must not be treated as automatically identical.",
+    lead: "We source and process approved ferrous and non-ferrous scrap materials through our operating network. Our approach combines procurement, inspection, material segregation, processing and resource recovery to prepare materials for responsible downstream use.",
     sections: [
       { title: "Core material categories", note: "16 categories — clear distinction between purchased / processed / feedstock" },
       { title: "Material handling & processing journey", note: "Source collection → Inspection → Sorting/Processing → Resource recovery → Storage/Dispatch" },

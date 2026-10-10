@@ -42,11 +42,11 @@ export type Metric = {
 
 export const METRICS: Metric[] = [
   { value: "27+", label: "Years of experience", sub: "Journey began in 1998", icon: "leaf" },
-  { value: "13", label: "Yards & facilities", sub: "Oman & UAE", icon: "pin" },
+  { value: "12", label: "Yards & facilities", sub: "Oman & UAE", icon: "pin" },
   { value: "2", label: "Countries",  icon: "globe" },
   { value: "100+", label: "Industrial projects",  icon: "briefcase" },
-  { value: "20000+", label: "Tonnes processed", sub: "Annual",  icon: "recycle" },
-  { value: "50000+", label: "Tonnes recycled", sub: "Annual", icon: "bar-chart" },
+  { value: "5 Million+", label: "Tonnes processed", sub: "Annual",  icon: "recycle" },
+  { value: "2 Million+", label: "Tonnes recycled", sub: "Annual", icon: "bar-chart" },
   { value: "400+", label: "Employees", icon: "users" },
   { value: "8+", label: "Material categories", icon: "grid" },
 ];
@@ -145,7 +145,7 @@ export const MATERIAL_DESCRIPTIONS: Record<string, string> = {
 export const PRODUCTS = [
   {
     title: "Lead Ingots & Alloys",
-    items: ["Remelted lead ingots", "Refined lead ingots", "Lead alloy ingots", "Custom lead alloys"],
+    items: ["Pure Lead ingots", "Lead alloy ingots", "Custom lead alloys"],
     href: "/our-products",
   },
   {
@@ -155,17 +155,17 @@ export const PRODUCTS = [
   },
   {
     title: "Copper Ingots",
-    items: ["Recycled copper ingots", "Approved copper products"],
+    items: ["Custom copper products"],
     href: "/our-products",
   },
   {
     title: "Brass Ingots",
-    items: ["Recycled brass ingots", "Approved brass alloys"],
+    items: ["Custom brass alloys"],
     href: "/our-products",
   },
   {
     title: "Zinc Ingots",
-    items: ["Recycled zinc ingots", "Approved zinc alloys"],
+    items: ["Custom zinc alloys"],
     href: "/our-products",
   },
   {
@@ -183,7 +183,7 @@ export const PRODUCT_DESCRIPTIONS: Record<string, string> = {
   "Copper Ingots": "Copper ingots recycled from recovered copper scrap and cable. Used for wire, tube, sheet, electrical components and further alloy production.",
   "Brass Ingots": "Brass ingots and alloys made from recycled brass and copper-zinc scrap. Used for valves, fittings, taps and machined and cast components.",
   "Zinc Ingots": "Zinc ingots and alloys produced from recycled zinc scrap. Used for galvanizing, die-casting, brass production and general industrial applications.",
-  "Steel Billets": "Steel products planned for the Samail Steel Plant, expected 2027, made from recycled ferrous scrap. Intended for construction and industrial supply.",
+  "Steel Billets": "Steel billets produced from recycled ferrous scrap, supplied to rolling mills and steel manufacturers. Used to make bars, rebar and sections for construction and industrial supply.",
 };
 
 export const FACILITIES = [

@@ -68,6 +68,9 @@ function Callout({ s }: { s: OutlineSection }) {
   return <blockquote className="an-callout">{s.callout}</blockquote>;
 }
 
+// "Our Group — broader activities" section is hidden for now.
+const SHOW_GROUP = false;
+
 export default function AboutPage() {
   const page = PAGE_MAP["about"];
   const [who, stand, story, vmv, , presence, , esg, , group] =
@@ -229,20 +232,17 @@ export default function AboutPage() {
         >
           <div className="an-wrap">
             <h2 id="an-vmv" className="an-h2">
-              {vmv.title}
+              Vision &amp; Mission
             </h2>
-            <div className="an-statements">
-              {vmvStatements.map((it, i) => (
-                <div
-                  key={it.label}
-                  data-sc-reveal="up"
-                  data-sc-reveal-at={i === 0 ? "0.12 0.28" : "0.16 0.32"}
-                >
-                  <h3 className="an-label">{it.label}</h3>
-                  <p className="an-statement">{it.text}</p>
+            <dl data-sc-in data-sc-stagger="80" className="an-values an-vm">
+              {vmvStatements.map((it) => (
+                <div key={it.label} className="an-card">
+                  <dt>{it.label}</dt>
+                  <dd>{it.text}</dd>
                 </div>
               ))}
-            </div>
+            </dl>
+            <h2 className="an-h2 an-vmv-values mt-16">Values</h2>
             <dl data-sc-in data-sc-stagger="80" className="an-values">
               {vmvValues.map((it) => (
                 <div key={it.label} className="an-card">
@@ -283,22 +283,24 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* Authored silence: plain flow, no effect, the quiet before the close */}
-        <section
-          data-an-chapter
-          aria-labelledby="an-group"
-          className="an-light py-20 sm:py-28"
-        >
-          <div className="an-wrap an-split">
-            <h2 id="an-group" className="an-h2">
-              {group.title}
-            </h2>
-            <div className="an-col">
-              <Prose s={group} />
-              <Bullets s={group} />
+        {/* "Our Group — broader activities": hidden for now. Set SHOW_GROUP to true to restore. */}
+        {SHOW_GROUP ? (
+          <section
+            data-an-chapter
+            aria-labelledby="an-group"
+            className="an-light py-20 sm:py-28"
+          >
+            <div className="an-wrap an-split">
+              <h2 id="an-group" className="an-h2">
+                {group.title}
+              </h2>
+              <div className="an-col">
+                <Prose s={group} />
+                <Bullets s={group} />
+              </div>
             </div>
-          </div>
-        </section>
+          </section>
+        ) : null}
         </div>
 
       </div>

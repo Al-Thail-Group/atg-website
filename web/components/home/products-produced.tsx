@@ -9,10 +9,11 @@ import { HOVER_TRANSITION, HoverPreviewOverlay, isPhone } from "./hover-preview"
 // Filled in per product as real photography is supplied — products
 // without an entry here fall back to the "Photo pending" placeholder.
 const PRODUCT_IMAGES: Partial<Record<string, string>> = {
-  "Lead Ingots & Alloys": "/products/lead-ingots.png",
-  "Aluminium Ingots & Alloys": "/products/aluminium-ingots.png",
-  "Copper Ingots": "/products/copper-ingots.png",
-  "Brass Ingots": "/products/brass-ingots.png",
+  "Lead Ingots & Alloys": "/products/lead-ingots-new.jpg",
+  "Aluminium Ingots & Alloys": "/products/aluminium-ingots-final.jpg",
+  "Copper Ingots": "/products/copper-ingots-new.jpg",
+  "Brass Ingots": "/products/brass-ingots-new.jpg",
+  "Zinc Ingots": "/products/zinc-ingots-new.jpg",
   "Steel Billets": "/products/steel-billets.jpg",
 };
 
