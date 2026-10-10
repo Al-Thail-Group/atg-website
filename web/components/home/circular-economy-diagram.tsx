@@ -11,9 +11,8 @@ const STEP_ICONS: Record<string, string> = {
   Inspect: "/icons/circular-economy/inspect.png",
   Sort: "/icons/circular-economy/sort.png",
   Process: "/icons/circular-economy/process.png",
-  Recycle: "/icons/circular-economy/recycle.png",
   Refine: "/icons/circular-economy/refine.png",
-  Manufacture: "/icons/circular-economy/manufacture.png",
+  "Recycle & Manufacture": "/icons/circular-economy/manufacture.png",
   "Quality control": "/icons/circular-economy/quality-control.png",
   "Industrial supply": "/icons/circular-economy/supply.png",
 };
@@ -26,9 +25,8 @@ const STEP_PHOTOS: Partial<Record<string, string>> = {
   Inspect: "/circular-economy/inspect.png",
   Sort: "/circular-economy/sort.png",
   Process: "/circular-economy/process.png",
-  Recycle: "/circular-economy/recycle.png",
   Refine: "/circular-economy/refine.png",
-  Manufacture: "/circular-economy/manufacture.png",
+  "Recycle & Manufacture": "/circular-economy/manufacture.png",
   "Quality control": "/circular-economy/quality-control.png",
   "Industrial supply": "/circular-economy/industrial-supply.png",
 };

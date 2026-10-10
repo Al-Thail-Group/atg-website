@@ -67,19 +67,6 @@ export const PILLARS = [
   },
   {
     number: "02",
-    title: "Ferrous & Non-Ferrous Metal Recycling & Manufacturing",
-    body: "Recovering value from non-ferrous materials and transforming secondary raw materials into recycled metal products.",
-    points: [
-      "Aluminium, lead, copper, brass & more",
-      "Advanced recycling & smelting",
-      "Ingots & customised alloys",
-      "Quality-assured metal products",
-    ],
-    href: "/our-business/metal-recycling-manufacturing",
-    cta: "Explore metal manufacturing",
-  },
-  {
-    number: "03",
     title: "Ferrous & Non-Ferrous Scrap Trading, Processing & Resource Recovery",
     body: "Sourcing and processing a broad range of scrap materials through our operating network.",
     points: [
@@ -91,6 +78,19 @@ export const PILLARS = [
     href: "/our-business/scrap-trading-processing",
     cta: "View materials we buy",
   },
+  {
+    number: "03",
+    title: "Manufacturing & Recycling of Ferrous, Non Ferrous Metals & Plastics",
+    body: "Recovering value from non-ferrous materials and transforming secondary raw materials into recycled metal products.",
+    points: [
+      "Aluminium, lead, copper, brass, steel, plastics & more",
+      "Advanced recycling & smelting",
+      "Ingots & customised alloys",
+      "Quality-assured metal products",
+    ],
+    href: "/our-business/metal-recycling-manufacturing",
+    cta: "Explore metal manufacturing",
+  },
 ];
 
 export const LIFECYCLE = [
@@ -99,9 +99,8 @@ export const LIFECYCLE = [
   "Inspect",
   "Sort",
   "Process",
-  "Recycle",
   "Refine",
-  "Manufacture",
+  "Recycle & Manufacture",
   "Quality control",
   "Industrial supply",
 ];
@@ -112,9 +111,8 @@ export const LIFECYCLE_DESCRIPTIONS: Record<(typeof LIFECYCLE)[number], string> 
   Inspect: "Incoming loads are checked on arrival to confirm material type and condition.",
   Sort: "Materials separated by type, grade and alloy to maximise recovery value.",
   Process: "Shredding, baling and preparation turn raw scrap into mill-ready feedstock.",
-  Recycle: "Recovered scrap is broken down and reintroduced into the production cycle.",
   Refine: "Purification and quality control bring output up to certified specification.",
-  Manufacture: "Recovered metal is recast and formed into new industrial products. No compromise in quality and spec in manufacturing.",
+  "Recycle & Manufacture": "Recovered metal is recast and formed into new industrial products. No compromise in quality and spec in manufacturing.",
   "Quality control": "Finished products are checked against specification before release.",
   "Industrial supply": "Finished materials and products delivered back into regional supply chains.",
 };
@@ -122,38 +120,26 @@ export const LIFECYCLE_DESCRIPTIONS: Record<(typeof LIFECYCLE)[number], string> 
 export const MATERIALS = [
   "Ferrous Scrap",
   "Non-Ferrous Scrap",
-  "Aluminium Scrap",
-  "Copper Scrap",
-  "Brass Scrap",
-  "Lead Scrap",
-  "Zinc Scrap",
-  "Stainless Steel",
   "Cables",
   "Motors",
   "Batteries",
   "Electrical Scrap",
   "Industrial Scrap",
   "Demolition Scrap",
-  "Other Materials",
+  "Plastics",
 ];
 
 /** Two-line "what it is / where it comes from" blurbs shown under each Materials We Buy preview photo. */
 export const MATERIAL_DESCRIPTIONS: Record<string, string> = {
-  "Ferrous Scrap": "Iron and steel scrap that contains iron and is magnetic, recycled into new steel. Sourced from demolition, shipyards, industrial plants, vehicles and construction.",
-  "Non-Ferrous Scrap": "Metal scrap without iron, such as aluminium, copper, brass and zinc, valued for its high recycling worth. Collected from factories, utilities, workshops and dismantled equipment.",
-  "Aluminium Scrap": "Lightweight, corrosion-resistant metal in profiles, sheets, castings and cans. Comes from building offcuts, window frames, vehicles and manufacturing waste.",
-  "Copper Scrap": "High-value conductive metal in wire, tube, sheet and offcuts. Recovered from power and telecom cabling, plumbing, motors and electrical installations.",
-  "Brass Scrap": "A copper-zinc alloy used in fittings, valves, taps and machined parts. Sourced from plumbing works, machine shops, marine and industrial maintenance.",
-  "Lead Scrap": "Dense, soft metal found in wheel weights, sheet, pipe and cable sheathing. Collected from workshops, tyre shops, battery plants and construction.",
-  "Zinc Scrap": "Metal used for die-castings and galvanizing, recycled into new alloys. Comes from automotive and hardware castings, die-casting plants and industrial offcuts.",
-  "Stainless Steel": "Corrosion-resistant iron-chromium alloy from food, chemical and process equipment. Sourced from plant decommissioning, fabrication offcuts, kitchens and tanks.",
+  "Ferrous Scrap": "Iron and steel scrap, including stainless steel, recycled into new steel. Sourced from demolition, shipyards, industrial plants, vehicles and construction.",
+  "Non-Ferrous Scrap": "Aluminium, Copper, Brass, Lead and Zinc. Metal scrap without iron, valued for its high recycling worth, collected from factories, utilities, workshops and dismantled equipment.",
   "Cables": "Insulated copper and aluminium wire and cable, stripped to recover the metal. Sourced from power and telecom networks, buildings, and decommissioned sites.",
   "Motors": "Electric motors and rotors containing copper windings and steel cores. Recovered from industrial plants, pumps, compressors and decommissioned equipment.",
   "Batteries": "Spent lead-acid and other batteries, recycled to recover lead and plastics safely. Collected from vehicles, workshops, telecom sites and industrial backup power.",
   "Electrical Scrap": "Electrical and electronic equipment holding mixed metals and components. Sourced from offices, switchgear, appliances and decommissioned installations.",
   "Industrial Scrap": "Mixed metal offcuts, machinery and plant waste from production and maintenance. Collected from factories, fabrication yards, refineries and workshops.",
   "Demolition Scrap": "Structural steel, pipes and mixed metals from dismantled structures. Sourced from decommissioned plants, buildings, platforms and industrial demolition projects.",
-  "Other Materials": "Other approved metal-bearing materials not listed above, assessed case by case. Sourced from industrial, commercial and project-based clearances.",
+  "Plastics": "Industrial and post-consumer plastics, including battery casings, drums, pipes and packaging, sorted and recycled into reusable material. Sourced from industrial plants, workshops, battery recycling and project clearances.",
 };
 
 export const PRODUCTS = [
@@ -178,7 +164,12 @@ export const PRODUCTS = [
     href: "/our-products",
   },
   {
-    title: "Future Steel Products",
+    title: "Zinc Ingots",
+    items: ["Recycled zinc ingots", "Approved zinc alloys"],
+    href: "/our-products",
+  },
+  {
+    title: "Steel Billets",
     items: ["Steel recycling & manufacturing", "Samail Steel Plant"],
     href: "/facilities/samail-2027",
     future: true,
@@ -191,7 +182,8 @@ export const PRODUCT_DESCRIPTIONS: Record<string, string> = {
   "Aluminium Ingots & Alloys": "Aluminium ingots and casting alloys produced from recycled aluminium scrap. Supplied to foundries and manufacturers for automotive, building and general engineering parts.",
   "Copper Ingots": "Copper ingots recycled from recovered copper scrap and cable. Used for wire, tube, sheet, electrical components and further alloy production.",
   "Brass Ingots": "Brass ingots and alloys made from recycled brass and copper-zinc scrap. Used for valves, fittings, taps and machined and cast components.",
-  "Future Steel Products": "Steel products planned for the Samail Steel Plant, expected 2027, made from recycled ferrous scrap. Intended for construction and industrial supply.",
+  "Zinc Ingots": "Zinc ingots and alloys produced from recycled zinc scrap. Used for galvanizing, die-casting, brass production and general industrial applications.",
+  "Steel Billets": "Steel products planned for the Samail Steel Plant, expected 2027, made from recycled ferrous scrap. Intended for construction and industrial supply.",
 };
 
 export const FACILITIES = [

@@ -578,7 +578,10 @@ html:has([data-about-new]) body {
 .pm-count { display: flex; align-items: baseline; gap: 0.9rem; margin-top: 1.5rem; }
 .pm-num { font-size: clamp(3rem, 6vw, 4.5rem); font-weight: 800; line-height: 1; color: var(--color-green-bright); font-variant-numeric: tabular-nums; min-width: 2.1ch; }
 .pm-unit { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(255 255 255 / 0.65); }
-.pm-list { margin-top: 1.5rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.35rem 1.25rem; font-size: 0.85rem; font-weight: 600; }
+.pm-group { margin-top: 1.5rem; }
+.pm-group + .pm-group { margin-top: 1.25rem; }
+.pm-country { font-size: 0.8rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #7be26b; padding-bottom: 0.35rem; border-bottom: 1px solid rgb(123 226 107 / 0.35); }
+.pm-list { margin-top: 0.75rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.35rem 1.25rem; font-size: 0.85rem; font-weight: 600; }
 .pm-list li { position: relative; padding-left: 1rem; color: rgb(255 255 255 / 0.28); transition: color 0.5s ease; }
 .pm-list li::before { content: ""; position: absolute; left: 0; top: 0.5em; width: 0.45rem; height: 0.45rem; border-radius: 50%; background: rgb(255 255 255 / 0.2); transition: background 0.5s ease, box-shadow 0.5s ease; }
 .pm-list li.is-on { color: #fff; }
@@ -648,3 +651,111 @@ html:has([data-about-new]) body {
 
 /* Leaders message: the portraits stay put (always on, never part of the text's fade-in); the text block fades above/beside them. */
 .an-split--photo .an-photo-left > figure { position: relative; z-index: 1; }
+
+/* ------------------------------------------- "Our story" auto slideshow -- */
+.an-ss {
+  position: relative;
+  height: min(78svh, 46rem);
+  min-height: 26rem;
+  overflow: hidden;
+  background: var(--color-green-900);
+}
+.an-ss__slide {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  filter: blur(12px);
+  transform: scale(1.02);
+  transition:
+    opacity 1500ms cubic-bezier(0.4, 0, 0.2, 1),
+    filter 1500ms cubic-bezier(0.4, 0, 0.2, 1),
+    transform 1500ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+.an-ss__slide.is-active { opacity: 1; filter: blur(0); transform: none; }
+.an-ss__shade {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(to top, rgb(0 0 0 / 0.72), rgb(0 0 0 / 0) 58%),
+    linear-gradient(to left, rgb(0 0 0 / 0.3), rgb(0 0 0 / 0) 55%);
+}
+.an-ss__slide:first-of-type .an-ss__shade {
+  background:
+    linear-gradient(to bottom, rgb(0 0 0 / 0.68), rgb(0 0 0 / 0) 52%),
+    linear-gradient(to top, rgb(0 0 0 / 0.72), rgb(0 0 0 / 0) 58%);
+}
+.an-ss__cap {
+  position: absolute;
+  left: var(--an-pl, 50px);
+  right: 1.5rem;
+  bottom: 3.25rem;
+  z-index: 1;
+}
+.an-ss__h {
+  font-size: clamp(1.4rem, 2.4vw, 2.2rem);
+  font-weight: 800;
+  line-height: 1.1;
+  color: #fff;
+  text-shadow: 0 1px 12px rgb(0 0 0 / 0.45);
+}
+.an-ss__p {
+  margin-top: 0.4rem;
+  max-width: 46rem;
+  line-height: 1.55;
+  color: rgb(255 255 255 / 0.92);
+  text-shadow: 0 1px 10px rgb(0 0 0 / 0.5);
+}
+@media (min-width: 860px) {
+  .an-ss__cap { left: auto; right: var(--an-pr, 3rem); max-width: 46rem; text-align: right; }
+  .an-ss__p { margin-left: auto; font-size: 1rem; }
+}
+/* Chapter title + intro: over the first photo only. */
+.an-ss__head {
+  position: absolute;
+  top: 2rem;
+  left: 0;
+  right: 0;
+  z-index: 5;
+  opacity: 0;
+  transition: opacity 1500ms cubic-bezier(0.4, 0, 0.2, 1);
+  pointer-events: none;
+}
+.an-ss__head.is-on { opacity: 1; }
+.an-ss__head > * { max-width: 44rem; }
+.an-ss__head .an-h2 { color: #fff; text-shadow: 0 1px 14px rgb(0 0 0 / 0.5); }
+.an-ss__head .an-p { color: rgb(255 255 255 / 0.94); text-shadow: 0 1px 12px rgb(0 0 0 / 0.55); }
+.an-ss__dots {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 1.25rem;
+  z-index: 6;
+  display: flex;
+  gap: 6px;
+}
+.an-ss__dots button {
+  width: 26px;
+  height: 14px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  position: relative;
+  cursor: pointer;
+}
+.an-ss__dots button::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 5px;
+  height: 3px;
+  border-radius: 2px;
+  background: rgb(255 255 255 / 0.4);
+  transition: background-color 300ms;
+}
+.an-ss__dots button.is-on::after { background: var(--color-green-bright); }
+@media (prefers-reduced-motion: reduce) {
+  .an-ss__slide, .an-ss__head { transition: none; }
+}

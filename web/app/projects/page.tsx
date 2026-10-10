@@ -58,7 +58,7 @@ export default function ProjectsPage() {
             <Container>
               <div className="mb-10 text-center">
                 <h2 id="pj-title" className="an-why-h">
-                  {D.projects.title}
+                  Projects Portfolio
                 </h2>
               </div>
               <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">

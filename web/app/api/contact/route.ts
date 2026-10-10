@@ -6,12 +6,9 @@ import { NextResponse } from "next/server";
  */
 
 const SUBJECTS = [
-  "General enquiry",
-  "Sell scrap",
-  "Buy recycled metals",
-  "Start a project",
-  "Careers",
-  "Other",
+  "Sell Scrap",
+  "Buy Products",
+  "Start Project",
 ];
 
 const hits = new Map<string, number[]>();
@@ -45,16 +42,23 @@ export async function POST(req: Request) {
 
   const name = clean(body.name, 100);
   const email = clean(body.email, 200);
+  const company = clean(body.company, 150);
   const phone = clean(body.phone, 40);
-  const subject = SUBJECTS.includes(String(body.subject)) ? String(body.subject) : "General enquiry";
+  const subject = SUBJECTS.includes(String(body.subject)) ? String(body.subject) : "";
   const message = clean(body.message, 4000);
 
-  if (!name || !message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-    return NextResponse.json({ error: "Please fill in your name, a valid email and a message." }, { status: 400 });
+  if (!name || !company || !subject || !message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    return NextResponse.json(
+      { error: "Please fill in your name, a valid email, your company, a subject and a message." },
+      { status: 400 },
+    );
   }
 
   const key = process.env.RESEND_API_KEY;
-  const to = process.env.CONTACT_TO;
+  // Buy Products enquiries go to their own mailbox; Sell Scrap and Start Project use CONTACT_TO.
+  const to =
+    (subject === "Buy Products" ? process.env.CONTACT_TO_PRODUCTS : undefined) ||
+    process.env.CONTACT_TO;
   if (!key || !to) {
     console.error("Contact form: RESEND_API_KEY or CONTACT_TO is not set.");
     return NextResponse.json({ error: "The contact form is not available right now." }, { status: 500 });
@@ -70,6 +74,7 @@ export async function POST(req: Request) {
       subject: `[Website] ${subject} - ${name}`.replace(/[\r\n]+/g, " "),
       html: `<p><b>Name:</b> ${esc(name)}</p>
 <p><b>Email:</b> ${esc(email)}</p>
+<p><b>Company:</b> ${esc(company)}</p>
 <p><b>Phone:</b> ${esc(phone) || "-"}</p>
 <p><b>Subject:</b> ${esc(subject)}</p>
 <p><b>Message:</b></p>

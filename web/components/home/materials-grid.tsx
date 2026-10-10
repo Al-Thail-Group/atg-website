@@ -14,19 +14,13 @@ import { HOVER_TRANSITION, HoverPreviewOverlay, isPhone } from "./hover-preview"
 const MATERIAL_IMAGES: Partial<Record<string, string>> = {
   "Ferrous Scrap": "/materials/ferrous-scrap.png",
   "Non-Ferrous Scrap": "/materials/non-ferrous-scrap.png",
-  "Aluminium Scrap": "/materials/aluminium-scrap.png",
-  "Copper Scrap": "/materials/copper-scrap.png",
-  "Brass Scrap": "/materials/brass-scrap.png",
-  "Lead Scrap": "/materials/lead-scrap.jpg",
-  "Zinc Scrap": "/materials/zinc-scrap.png",
-  "Stainless Steel": "/materials/stainless-steel.png",
   Cables: "/materials/cables.png",
   Motors: "/materials/motors.png",
   Batteries: "/materials/batteries.png",
   "Electrical Scrap": "/materials/electrical-scrap.png",
   "Industrial Scrap": "/materials/industrial-scrap.png",
   "Demolition Scrap": "/materials/demolition-scrap.png",
-  "Other Materials": "/materials/other-materials.png",
+  Plastics: "/materials/plastics.jpg",
 };
 
 /**
@@ -132,7 +126,7 @@ export function MaterialsGrid() {
         </div>
 
         <div ref={wrapperRef} onMouseLeave={() => !isPhone() && close()} onBlur={handleBlur}>
-          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-3">
             {MATERIALS.map((m, i) => (
               <div
                 key={m}

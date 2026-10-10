@@ -13,7 +13,7 @@ const PRODUCT_IMAGES: Partial<Record<string, string>> = {
   "Aluminium Ingots & Alloys": "/products/aluminium-ingots.png",
   "Copper Ingots": "/products/copper-ingots.png",
   "Brass Ingots": "/products/brass-ingots.png",
-  "Future Steel Products": "/products/future-steel-products.png",
+  "Steel Billets": "/products/steel-billets.jpg",
 };
 
 /**
@@ -98,7 +98,7 @@ export function ProductsProduced() {
           <Eyebrow size="2xl">Products We Produce</Eyebrow>
         </div>
         <div ref={wrapperRef} onMouseLeave={() => !isPhone() && close()} onBlur={handleBlur}>
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-6 lg:gap-3">
             {PRODUCTS.map((p, i) => (
               <div
                 key={p.title}
@@ -106,7 +106,7 @@ export function ProductsProduced() {
                 onMouseEnter={() => scheduleOpenAt(i)}
                 onFocus={() => openAtImmediately(i)}
                 onClick={() => openOnTap(i)}
-                className={`btn-hover-glow flex flex-col rounded-card border border-line bg-surface p-5 ${HOVER_TRANSITION}`}
+                className={`btn-hover-glow flex flex-col rounded-card border border-line bg-surface p-4 ${HOVER_TRANSITION}`}
               >
                 <div
                   className="relative mb-4 h-24 overflow-hidden rounded-md bg-surface-2"
@@ -117,7 +117,7 @@ export function ProductsProduced() {
                       src={PRODUCT_IMAGES[p.title]!}
                       alt=""
                       fill
-                      sizes="(min-width: 1024px) 20vw, (min-width: 640px) 50vw, 100vw"
+                      sizes="(min-width: 1024px) 16vw, (min-width: 640px) 50vw, 100vw"
                       className="object-cover object-[50%_35%]"
                     />
                   ) : null}

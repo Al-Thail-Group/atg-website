@@ -3,12 +3,9 @@
 import { useEffect, useRef, useState } from "react";
 
 const SUBJECTS = [
-  "General enquiry",
-  "Sell scrap",
-  "Buy recycled metals",
-  "Start a project",
-  "Careers",
-  "Other",
+  "Sell Scrap",
+  "Buy Products",
+  "Start Project",
 ];
 
 const field =
@@ -18,7 +15,7 @@ const label = "block text-base font-bold text-black";
 /** Subject picker: custom list so the popup matches the nav dropdown (white panel, green-soft hover). */
 function SubjectSelect() {
   const [open, setOpen] = useState(false);
-  const [value, setValue] = useState(SUBJECTS[0]);
+  const [value, setValue] = useState("");
   const [active, setActive] = useState(0);
   const root = useRef<HTMLDivElement>(null);
 
@@ -41,7 +38,7 @@ function SubjectSelect() {
     if (e.key === "ArrowDown" || e.key === "ArrowUp") {
       e.preventDefault();
       if (!open) {
-        setActive(SUBJECTS.indexOf(value));
+        setActive(Math.max(0, SUBJECTS.indexOf(value)));
         return setOpen(true);
       }
       setActive((a) => (a + (e.key === "ArrowDown" ? 1 : SUBJECTS.length - 1)) % SUBJECTS.length);
@@ -52,24 +49,35 @@ function SubjectSelect() {
   }
 
   return (
-    <div ref={root} className="relative">
-      <span id="subject-label" className={label}>
-        Subject
+    <div ref={root} className="flex items-center gap-3 px-4 py-2">
+      <span id="subject-label" className="text-base font-bold text-white">
+        Subject<span aria-hidden className="text-red-300"> *</span>
       </span>
-      <input type="hidden" name="subject" value={value} />
+      <div className="relative w-56 sm:w-72">
+      {/* Invisible required input so the browser blocks submit until a subject is chosen. */}
+      <input
+        name="subject"
+        value={value}
+        required
+        readOnly
+        tabIndex={-1}
+        aria-hidden
+        onFocus={() => setOpen(true)}
+        className="pointer-events-none absolute inset-0 h-full w-full opacity-0"
+      />
       <button
         type="button"
         aria-haspopup="listbox"
         aria-expanded={open}
         aria-labelledby="subject-label"
         onClick={() => {
-          setActive(SUBJECTS.indexOf(value));
+          setActive(Math.max(0, SUBJECTS.indexOf(value)));
           setOpen((o) => !o);
         }}
         onKeyDown={onKeyDown}
-        className={`${field} flex items-center justify-between text-left`}
+        className="flex w-full items-center justify-between gap-3 rounded-card border border-white/30 bg-black/20 px-3 py-2 text-left text-base font-semibold text-white outline-none focus-visible:border-white/70"
       >
-        {value}
+        {value || <span className="text-white/60">Select subject</span>}
         <span aria-hidden className="text-xs">▾</span>
       </button>
       {open ? (
@@ -94,6 +102,7 @@ function SubjectSelect() {
           ))}
         </ul>
       ) : null}
+      </div>
     </div>
   );
 }
@@ -143,15 +152,29 @@ export function ContactForm() {
           <input name="email" type="email" required maxLength={200} autoComplete="email" className={field} />
         </label>
         <label className={label}>
+          Company<span aria-hidden className="text-red-700"> *</span>
+          <input name="company" required maxLength={150} autoComplete="organization" className={field} />
+        </label>
+        <label className={label}>
           Phone
           <input name="phone" type="tel" maxLength={40} autoComplete="tel" className={field} />
         </label>
-        <SubjectSelect />
       </div>
-      <label className={label}>
+      <div className={label}>
         Message<span aria-hidden className="text-red-700"> *</span>
-        <textarea name="message" required maxLength={4000} rows={7} className={field} />
-      </label>
+        <div className="mt-1 rounded-card border border-white/30 bg-black/35 focus-within:border-white/70 focus-within:ring-2 focus-within:ring-white/30">
+          <SubjectSelect />
+          <div className="border-t border-white/25" />
+          <textarea
+            name="message"
+            required
+            maxLength={4000}
+            rows={7}
+            aria-label="Message"
+            className="block w-full resize-y bg-transparent px-4 py-3 text-base font-semibold text-white outline-none"
+          />
+        </div>
+      </div>
       {/* Honeypot: hidden from people, filled in by bots. */}
       <input
         name="website"

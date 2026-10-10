@@ -4,7 +4,7 @@ import { PAGE_MAP, type OutlineSection } from "@/lib/pages";
 import { WhyAlThail } from "@/components/why-al-thail";
 import { ScrollLayer } from "./scroll-layer";
 import { WhoPhotos } from "./who-photos";
-import { StoryPhoto } from "./story-photo";
+import { StorySlideshow } from "./story-slideshow";
 import { PresenceMap } from "@/components/presence-map";
 import "./about.css";
 
@@ -186,44 +186,25 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* ACT 3 — story (the peak): pinned, the line drawn from 1998 to today */}
+        {/* ACT 3 — story: auto-advancing slideshow, a new photo every 4 seconds */}
         <section
           id="an-story-section"
           data-an-chapter
-          data-an-pin="story"
-          data-sc-act="pin"
-          data-sc-span="1.75"
+          data-sc-act="flow"
           aria-labelledby="an-story"
           className="an-story bg-surface"
         >
-          <div data-sc-stage className="an-stage">
-            <div className="an-wrap an-stage__inner">
-              <div className="an-story-head">
-                <h2 id="an-story" className="an-h2">
-                  {story.title.split(" — ")[0]}
-                </h2>
-                <Prose s={story} />
-              </div>
-              <div className="an-shots">
-                {story.items?.map((it, i) => (
-                  <figure key={it.label} className="an-shot" data-an-stage>
-                    <div className="an-shot__media">
-                      <StoryPhoto src={`/story/story-${i + 1}.jpg`} alt={STORY_ALTS[i] ?? ""} />
-                    </div>
-                    <figcaption className="an-shot__cap">
-                      <h3 className="an-shot__h">{it.label}</h3>
-                      <p className="an-shot__p">{it.text}</p>
-                    </figcaption>
-                  </figure>
-                ))}
-                <div aria-hidden className="an-shots__dots">
-                  {story.items?.map((it) => (
-                    <span key={it.label} data-an-dot />
-                  ))}
-                </div>
-              </div>
-            </div>
-          </div>
+          <StorySlideshow
+            id="an-story"
+            title={story.title.split(" — ")[0]}
+            paragraphs={story.paragraphs ?? []}
+            slides={(story.items ?? []).map((it, i) => ({
+              label: it.label,
+              text: it.text,
+              src: `/story/story-${i + 1}.jpg`,
+              alt: STORY_ALTS[i] ?? "",
+            }))}
+          />
         </section>
 
         {/* ACT 4 — foundations: hard change of ground, even columns */}

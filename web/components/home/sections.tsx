@@ -116,8 +116,8 @@ export function StatBar() {
 // Card photo per pillar, keyed by PILLARS[].number.
 const PILLAR_IMAGES: Record<string, string> = {
   "01": "/pillars/industrial-dismantling.png",
-  "02": "/pillars/non-ferrous-recycling.png",
-  "03": "/pillars/scrap-trading.png",
+  "03": "/pillars/non-ferrous-recycling.png",
+  "02": "/pillars/scrap-trading.png",
 };
 
 export function Pillars() {

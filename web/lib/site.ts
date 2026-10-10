@@ -55,17 +55,18 @@ export const NAV: NavItem[] = [
     ],
   },
   { label: "Projects", href: "/projects" },
-  {
-    label: "Sustainability",
-    href: "/sustainability",
-    children: [
-      { label: "Environment", href: "/sustainability/environment" },
-      { label: "Social", href: "/sustainability/social" },
-      { label: "Governance", href: "/sustainability/governance" },
-      { label: "Our Impact", href: "/sustainability/our-impact" },
-      { label: "Oman Vision 2040", href: "/sustainability/oman-vision-2040" },
-    ],
-  },
+  // Sustainability hidden from the nav for now — re-enable when ready.
+  // {
+  //   label: "Sustainability",
+  //   href: "/sustainability",
+  //   children: [
+  //     { label: "Environment", href: "/sustainability/environment" },
+  //     { label: "Social", href: "/sustainability/social" },
+  //     { label: "Governance", href: "/sustainability/governance" },
+  //     { label: "Our Impact", href: "/sustainability/our-impact" },
+  //     { label: "Oman Vision 2040", href: "/sustainability/oman-vision-2040" },
+  //   ],
+  // },
   // Insights hidden from the nav for now — re-enable when ready.
   // { label: "Insights", href: "/insights" },
   { label: "Contact", href: "/contact" },
@@ -78,7 +79,7 @@ export const visibleCtas = (ctas: Cta[]) => ctas.filter((c) => c.href !== CTAS.p
 
 export const CTAS = {
   sell: { label: "Sell Your Scrap", href: "/contact" },
-  buy: { label: "Buy Recycled Metals", href: "/contact" },
+  buy: { label: "Buy Our Product", href: "/contact" },
   project: { label: "Start an Industrial Project", href: "/contact/start-a-project" },
   projects: { label: "Our Projects", href: "/projects" },
   quote: { label: "Get a Quote", href: "/contact" },

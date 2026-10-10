@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { GULF_MAP as M } from "@/lib/gulf-map";
+import { GULF_MAP as M, OMAN_UAE_BORDER } from "@/lib/gulf-map";
 
 /**
  * Our presence: a dot-matrix map of the Gulf with Al Thail's locations lighting up one
@@ -11,26 +11,27 @@ import { GULF_MAP as M } from "@/lib/gulf-map";
  * The others are APPROXIMATE (town level), not linked, and need their Plus Codes from management.
  */
 
-type Loc = { name: string; lon: number; lat: number; hub?: boolean; verified?: boolean };
+type Loc = { name: string; lon: number; lat: number; hub?: boolean; verified?: boolean; country?: "UAE" };
 
 /** Google Maps link; only for locations whose coordinates are verified (from Google Plus Codes). */
 const mapsUrl = (l: Loc) =>
   l.verified ? `https://www.google.com/maps/search/?api=1&query=${l.lat},${l.lon}` : null;
 
 export const LOCATIONS: Loc[] = [
-  { name: "Sohar Industrial Hub", lon: 56.72, lat: 24.36, hub: true },
-  { name: "Gadafan Yard", lon: 56.45, lat: 24.1 },
-  // Verified, exact coordinates from Google Plus Codes F6CR+RF (same point as the home page map).
-  { name: "Al Thail Jifnain Yard", lon: 58.2411875, lat: 23.4720625, verified: true },
-  { name: "Nizwa", lon: 57.53, lat: 22.93 },
   // Verified, Plus Code F67J+Q8 (Misfah As Safil).
   { name: "Al Thail Head Office", lon: 58.2308125, lat: 23.4644375, verified: true },
+  // Verified, exact coordinates from Google Plus Codes F6CR+RF (same point as the home page map).
+  { name: "Misfah", lon: 58.2411875, lat: 23.4720625, verified: true },
   { name: "Ghala", lon: 58.35, lat: 23.58 },
-  { name: "OHI Yard", lon: 58.0, lat: 23.25 },
-  { name: "Duqm", lon: 57.71, lat: 19.67 },
+  { name: "Sohar Industrial Hub", lon: 56.72, lat: 24.36, hub: true },
+  { name: "Madayn Sohar", lon: 56.65, lat: 24.45 },
+  { name: "Samail Madayn", lon: 57.97, lat: 23.3 },
   { name: "Salalah", lon: 54.09, lat: 17.02 },
-  { name: "UAE · Abu Dhabi", lon: 54.38, lat: 24.45 },
-  { name: "Samail Steel Plant", lon: 57.97, lat: 23.3 },
+  { name: "Duqm", lon: 57.71, lat: 19.67 },
+  { name: "Nizwa", lon: 57.53, lat: 22.93 },
+  { name: "UAE · Abu Dhabi", lon: 54.38, lat: 24.45, country: "UAE" },
+  { name: "UAE · Sharjah", lon: 55.39, lat: 25.35, country: "UAE" },
+  { name: "UAE · Dubai", lon: 55.27, lat: 25.2, country: "UAE" },
 ];
 
 const STEP_MS = 520; // one location every half second or so
@@ -93,7 +94,7 @@ export function PresenceMap({ title, headingId = "an-presence" }: { title: strin
       oy = (h - spanY * scale) / 2;
     };
 
-    const hub = LOCATIONS[0];
+    const hub = LOCATIONS.find((l) => l.hub)!;
     const place = () => {
       pts.current = LOCATIONS.map((l) => ({ x: px(l.lon), y: py(l.lat) }));
     };
@@ -118,6 +119,20 @@ export function PresenceMap({ title, headingId = "an-presence" }: { title: strin
         }
       }
 
+      // Oman / UAE border: a light fluorescent-green line with a soft glow.
+      ctx.save();
+      ctx.strokeStyle = "rgba(170,255,150,0.9)";
+      ctx.lineWidth = 1.6;
+      ctx.lineJoin = "round";
+      ctx.shadowColor = "rgba(150,255,130,0.75)";
+      ctx.shadowBlur = 6;
+      OMAN_UAE_BORDER.forEach((line) => {
+        ctx.beginPath();
+        line.forEach(([lon, lat], i) => (i === 0 ? ctx.moveTo(px(lon), py(lat)) : ctx.lineTo(px(lon), py(lat))));
+        ctx.stroke();
+      });
+      ctx.restore();
+
       // How many locations are lit.
       const n = rm ? total : el < 0 ? 0 : clamp(Math.floor((el - START_MS) / STEP_MS) + 1, 0, total);
       if (n !== shown) {
@@ -131,7 +146,7 @@ export function PresenceMap({ title, headingId = "an-presence" }: { title: strin
 
       // Arcs from the hub, drawn progressively as each location appears.
       LOCATIONS.forEach((loc, i) => {
-        if (i === 0 || i >= n) return;
+        if (loc.hub || i >= n) return;
         const born = rm ? -1e9 : START_MS + i * STEP_MS;
         const k = rm ? 1 : ease(clamp((el - born) / ARC_MS));
         const x = px(loc.lon);
@@ -258,19 +273,26 @@ export function PresenceMap({ title, headingId = "an-presence" }: { title: strin
             <span className="pm-num">{lit}</span>
             <span className="pm-unit">locations, and growing</span>
           </p>
-          <ul className="pm-list">
-            {LOCATIONS.map((l, i) => (
-              <li key={l.name} className={i < lit ? "is-on" : ""}>
-                {mapsUrl(l) ? (
-                  <a href={mapsUrl(l)!} target="_blank" rel="noopener noreferrer" className="pm-link">
-                    {l.name}
-                  </a>
-                ) : (
-                  l.name
+          {(["Oman", "UAE"] as const).map((country) => (
+            <div key={country} className="pm-group">
+              <h3 className="pm-country">{country}</h3>
+              <ul className="pm-list">
+                {LOCATIONS.map((l, i) =>
+                  (l.country ?? "Oman") !== country ? null : (
+                    <li key={l.name} className={i < lit ? "is-on" : ""}>
+                      {mapsUrl(l) ? (
+                        <a href={mapsUrl(l)!} target="_blank" rel="noopener noreferrer" className="pm-link">
+                          {l.name}
+                        </a>
+                      ) : (
+                        l.name.replace(/^UAE · /, "")
+                      )}
+                    </li>
+                  ),
                 )}
-              </li>
-            ))}
-          </ul>
+              </ul>
+            </div>
+          ))}
         </div>
         <div ref={wrap} className="pm-map" onPointerMove={onMove} onPointerLeave={() => setTip(null)}
           onClick={() => {
