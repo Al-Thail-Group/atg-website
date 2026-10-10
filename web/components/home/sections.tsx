@@ -37,23 +37,21 @@ const METRIC_ICONS: Record<MetricIcon, typeof LeafIcon> = {
 export function Hero() {
   return (
     <section id="home-hero" className="relative overflow-hidden border-b border-line bg-surface">
-      <Image src="/hero/main-bg.png" alt="" fill priority sizes="100vw" className="object-cover" />
-      {/* Very light black fade (5% to 1%) over the photo; hero text keeps its original colours. */}
+      <Image src="/hero/main-bg-inauguration.jpg" alt="" fill priority sizes="100vw" className="object-cover" />
+      {/* Very light black fade (5% to 1%) over the photo; hero text is white with a soft shadow. */}
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-black/5 to-black/[0.01]" />
       <Container className="relative grid grid-cols-1 items-center gap-12 pb-16 pt-[161px] lg:grid-cols-[1.3fr_0.7fr] lg:pb-24 lg:pt-[193px]">
         <div className="min-w-0">
           <div className="relative">
-            {/* 50% white wash behind the headline block only, feathered at the edges. */}
-            <div className="pointer-events-none absolute -inset-x-10 -inset-y-8 bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.5)_45%,transparent_75%)]" />
             <div className="relative">
-  <h2 className="mb-4 text-[20px] font-black uppercase tracking-[0.14em] text-green sm:text-[22px]">
+  <h2 className="mb-4 text-[20px] font-black uppercase tracking-[0.14em] text-white [text-shadow:0_2px_14px_rgba(0,0,0,0.6),0_1px_3px_rgba(0,0,0,0.45)] sm:text-[22px]">
                 {HERO.eyebrow}
               </h2>
-              <h1 className="max-w-4xl text-4xl font-extrabold uppercase leading-[1.03] tracking-tight text-ink sm:text-5xl">
+              <h1 className="max-w-4xl text-4xl font-extrabold uppercase leading-[1.03] tracking-tight text-white [text-shadow:0_2px_14px_rgba(0,0,0,0.6),0_1px_3px_rgba(0,0,0,0.45)] sm:text-5xl">
                 {HERO.h1Lead}{" "}
-                <span className="text-green-bright">{HERO.h1Accent}</span>
+                <span className="text-white">{HERO.h1Accent}</span>
               </h1>
-              <p className="mt-6 hidden max-w-xl text-lg font-semibold leading-relaxed text-[#22241f] sm:block">
+              <p className="mt-6 hidden max-w-xl text-lg font-semibold leading-relaxed text-white [text-shadow:0_2px_14px_rgba(0,0,0,0.6),0_1px_3px_rgba(0,0,0,0.45)] sm:block">
                 {HERO.paragraph}
               </p>
             </div>
