@@ -68,18 +68,18 @@ html:has([data-about-new]) body {
   color: var(--color-green);
   margin-bottom: 1rem;
 }
-@media (min-width: 640px) { .an-eyebrow { font-size: 1rem; } }
+@media (min-width: 640px) { .an-eyebrow { font-size: 0.9rem; } }
 .an-h1 {
   max-width: 56rem;
   /* Shrinks on narrow phones so long words (DECOMMISSIONING, MANUFACTURING) stay inside the column. */
-  font-size: clamp(1.35rem, 7vw, 2.25rem);
+  font-size: clamp(1.2rem, 5.6vw, 1.85rem);
   overflow-wrap: break-word;
   font-weight: 800;
   text-transform: uppercase;
   line-height: 1.05;
   letter-spacing: -0.025em;
 }
-@media (min-width: 640px) { .an-h1 { font-size: 3rem; } }
+@media (min-width: 640px) { .an-h1 { font-size: 2.5rem; } }
 .an-lead {
   margin-top: 1.5rem;
   max-width: 36rem;
@@ -763,3 +763,28 @@ html:has([data-about-new]) body {
 /* Vision & Mission: same cards as the values, two across. */
 .an-vm { grid-template-columns: 1fr !important; }
 @media (min-width: 860px) { .an-vm { grid-template-columns: repeat(2, 1fr) !important; } }
+
+/* Cinematic hero (metal recycling page): dark graded overlay + vignette over the slideshow, light type. */
+.an-hero--cine::before {
+  content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background:
+    radial-gradient(120% 90% at 50% 45%, rgb(0 0 0 / 0) 35%, rgb(0 0 0 / 0.55) 100%),
+    linear-gradient(180deg, rgb(8 14 10 / 0.1) 0%, rgb(8 14 10 / 0.3) 30%, rgb(8 14 10 / 0.7) 100%),
+    linear-gradient(100deg, rgb(20 74 3 / 0.28) 0%, rgb(0 0 0 / 0) 55%, rgb(255 140 40 / 0.14) 100%);
+}
+
+/* Text left, photos right (metal recycling intro). */
+@media (min-width: 860px) {
+  .an-whopin .an-split.an-split--rev { grid-template-columns: 1.6fr minmax(14rem, 1fr); align-items: center; }
+  .an-split--rev .an-who-media { margin-top: 0; }
+}
+
+/* Heading laid over a hero photo: white with a soft shadow. */
+.an-h1--onphoto { color: #fff; text-shadow: 0 2px 18px rgb(0 0 0 / 0.65), 0 1px 3px rgb(0 0 0 / 0.45); }
+
+/* Photo heroes with the heading in the bottom-left corner. */
+.an-hero--bottom { align-items: flex-end; padding-bottom: 3rem; }
+@media (min-width: 640px) { .an-hero--bottom { padding-bottom: 4rem; } }
+
+/* Whole heading white (including the green tail) when laid over a hero photo. */
+.an-onphoto .an-h1, .an-onphoto .an-h1 span { color: #fff; text-shadow: 0 2px 18px rgb(0 0 0 / 0.65), 0 1px 3px rgb(0 0 0 / 0.45); }

@@ -238,7 +238,7 @@ export const PAGES: PageOutline[] = [
     slug: "our-business/scrap-trading-processing",
     source: "file8.json — Pillar 03",
     eyebrow: "Our Business",
-    h1: "Scrap Trading, Processing & Resource Recovery — Oman & UAE",
+    h1: "Scrap Trading, Processing & Resource Recovery",
     lead: "We source and process approved ferrous and non-ferrous scrap materials through our operating network. Our approach combines procurement, inspection, material segregation, processing and resource recovery to prepare materials for responsible downstream use.",
     sections: [
       { title: "Core material categories", note: "16 categories — clear distinction between purchased / processed / feedstock" },
@@ -358,7 +358,7 @@ export const PAGES: PageOutline[] = [
     source: "file2.json — §11",
     eyebrow: "The Next Chapter",
     h1: "Samail Steel — Recycling & Manufacturing, Oman",
-    lead: "The Samail development represents the next stage of Al Thail's resource-recovery and manufacturing journey. Management has stated that the steel plant is expected to begin operations from January 2027.",
+    lead: "Samail Steel is Al Thail's steel recycling and manufacturing plant in Oman, turning recovered ferrous scrap into steel billets.",
     sections: [
       { title: "Project vision & status", note: "Badges: UPCOMING DEVELOPMENT | EXPECTED 2027 · NOT A CURRENT OPERATING FACILITY" },
       { title: "Location · Technology · Feedstock · Processing" },

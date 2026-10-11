@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { PAGE_MAP } from "@/lib/pages";
 import { SCRAP_TRADING as S } from "@/lib/scrap-trading";
 import { TwoToneH1 } from "@/components/two-tone-h1";
@@ -25,27 +26,40 @@ export default function ScrapTradingPage() {
     <>
       <ScrollLayer />
       <div className="an-root" data-about-new>
-        <section
-          data-an-chapter
-          data-sc-act="flow"
-          className="an-hero an-hero--top relative overflow-hidden bg-bg"
-        >
-          <div className="an-wrap relative">
-            <p className="an-eyebrow">{page.eyebrow}</p>
-            <TwoToneH1 text={page.h1} />
-            {leadParts.map((t) => (
-              <p key={t} className="an-lead">
-                {t}
-              </p>
-            ))}
+        <div className="an-fixedbg">
+          <div aria-hidden className="an-fixedbg__clip">
+            <div className="an-fixedbg__pin">
+              <Image
+                src="/backgrounds/vision-mission-values.jpg"
+                alt=""
+                fill
+                sizes="100vw"
+                className="object-cover"
+              />
+              <div className="an-onimg__scrim" />
+            </div>
           </div>
-        </section>
+
+          <section
+            data-an-chapter
+            data-sc-act="flow"
+            className="an-hero an-hero--top an-hero--compact relative overflow-hidden text-black"
+          >
+            <div className="an-wrap relative">
+              <TwoToneH1 text={page.h1} />
+              {leadParts.map((t) => (
+                <p key={t} className="an-lead">
+                  {t}
+                </p>
+              ))}
+            </div>
+          </section>
 
         <section
           data-an-chapter
           data-sc-act="flow"
           aria-labelledby="st-materials"
-          className="bg-bg py-20 sm:py-28"
+          className="an-light py-20 sm:py-28"
         >
           <div className="an-wrap">
             <h2 id="st-materials" className="an-h2">
@@ -61,6 +75,7 @@ export default function ScrapTradingPage() {
             </dl>
           </div>
         </section>
+        </div>
       </div>
     </>
   );

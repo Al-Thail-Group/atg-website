@@ -34,10 +34,10 @@ export default function IndustrialDismantlingPage() {
         <section
           data-an-chapter
           data-sc-act="flow"
-          className="an-hero an-hero--top an-hero--full relative overflow-hidden bg-bg"
+          className="an-hero an-hero--top an-hero--bottom an-hero--full relative overflow-hidden bg-bg"
         >
           <HeroSlides />
-          <div className="an-wrap relative an-herofade max-sm:sr-only">
+          <div className="an-wrap relative an-herofade an-onphoto max-sm:sr-only">
             <TwoToneH1 text={D.h1} accent="Demolition & Decommissioning" />
           </div>
         </section>
@@ -60,14 +60,14 @@ export default function IndustrialDismantlingPage() {
                 <div className="an-who-media an-zoomable">
                   <figure className="an-who-img" data-i="0">
                     <StoryPhoto
-                      src="/pillars/industrial-dismantling-wide.jpg"
+                      src="/pillars/industrial-dismantling-dg67.jpg"
                       onScroll
-                      alt="A yellow excavator working on the ruins of a demolished steel-framed building"
+                      alt="A heavy-lift crane lifting an engine onto a low-loader truck at a dismantling site"
                     />
                   </figure>
                   <figure className="an-who-img" data-i="1">
                     <StoryPhoto
-                      src="/pillars/industrial-dismantling-wide.jpg"
+                      src="/pillars/industrial-dismantling-dg67.jpg"
                       onScroll
                       alt=""
                     />

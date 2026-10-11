@@ -1,7 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Container, Eyebrow, Button, DataPending } from "@/components/ui";
-import { CircularDiagram } from "./circular-diagram";
 import { CircularEconomyDiagram } from "./circular-economy-diagram";
 import { CountUpValue } from "./count-up";
 import { CTAS } from "@/lib/site";
@@ -36,27 +35,32 @@ const METRIC_ICONS: Record<MetricIcon, typeof LeafIcon> = {
 /* ------------------------------------------------------------------ HERO */
 export function Hero() {
   return (
-    <section id="home-hero" className="relative overflow-hidden border-b border-line bg-surface">
-      <Image src="/hero/main-bg-inauguration.jpg" alt="" fill priority sizes="100vw" className="object-cover" />
+    <section id="home-hero" className="relative flex min-h-svh flex-col justify-end overflow-hidden lg:justify-center border-b border-line bg-surface">
+      <picture>
+        <source media="(max-width: 1023px) and (orientation: portrait), (max-width: 639px)" srcSet="/hero/office-entrance-sm.jpg" />
+        <source media="(max-width: 1023px)" srcSet="/hero/office-entrance-md.jpg" />
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/hero/office-entrance-lg.jpg" alt="" fetchPriority="high" className="absolute inset-x-0 top-0 h-full w-full object-cover lg:-top-[86px] lg:h-[calc(100%+86px)] lg:object-top" />
+      </picture>
       {/* Very light black fade (5% to 1%) over the photo; hero text is white with a soft shadow. */}
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-black/5 to-black/[0.01]" />
-      <Container className="relative grid grid-cols-1 items-center gap-12 pb-16 pt-[161px] lg:grid-cols-[1.3fr_0.7fr] lg:pb-24 lg:pt-[193px]">
+      <Container className="relative grid w-full grid-cols-1 items-center gap-12 pb-16 pt-[161px] lg:pb-24 lg:pt-[193px]">
         <div className="min-w-0">
           <div className="relative">
             <div className="relative">
-  <h2 className="mb-4 text-[20px] font-black uppercase tracking-[0.14em] text-white [text-shadow:0_2px_14px_rgba(0,0,0,0.6),0_1px_3px_rgba(0,0,0,0.45)] sm:text-[22px]">
+  <h2 className="mb-3 text-[14px] font-black uppercase tracking-[0.14em] text-white [text-shadow:0_2px_14px_rgba(0,0,0,0.6),0_1px_3px_rgba(0,0,0,0.45)] sm:text-[18px]">
                 {HERO.eyebrow}
               </h2>
-              <h1 className="max-w-4xl text-4xl font-extrabold uppercase leading-[1.03] tracking-tight text-white [text-shadow:0_2px_14px_rgba(0,0,0,0.6),0_1px_3px_rgba(0,0,0,0.45)] sm:text-5xl">
+              <h1 className="max-w-4xl text-[1.65rem] font-extrabold uppercase leading-[1.08] tracking-tight text-white [text-shadow:0_2px_14px_rgba(0,0,0,0.6),0_1px_3px_rgba(0,0,0,0.45)] sm:text-4xl lg:text-5xl">
                 {HERO.h1Lead}{" "}
                 <span className="text-white">{HERO.h1Accent}</span>
               </h1>
-              <p className="mt-6 hidden max-w-xl text-lg font-semibold leading-relaxed text-white [text-shadow:0_2px_14px_rgba(0,0,0,0.6),0_1px_3px_rgba(0,0,0,0.45)] sm:block">
+              <p className="mt-5 hidden max-w-xl text-base font-semibold leading-relaxed text-white [text-shadow:0_2px_14px_rgba(0,0,0,0.6),0_1px_3px_rgba(0,0,0,0.45)] lg:block">
                 {HERO.paragraph}
               </p>
             </div>
           </div>
-          <div className="-mb-6 mt-2 hidden flex-nowrap gap-3 overflow-x-auto py-6 sm:flex">
+          <div className="-mb-6 mt-2 hidden flex-nowrap gap-3 overflow-x-auto py-6 lg:flex">
             <Button href={CTAS.sell.href} className="shrink-0">
               {CTAS.sell.label}
             </Button>
@@ -67,9 +71,6 @@ export function Hero() {
               {CTAS.projects.label}
             </Button>
           </div>
-        </div>
-        <div className="mx-auto w-full max-w-sm">
-          <CircularDiagram className="w-full" />
         </div>
       </Container>
     </section>
@@ -113,8 +114,8 @@ export function StatBar() {
 /* --------------------------------------------------------------- PILLARS */
 // Card photo per pillar, keyed by PILLARS[].number.
 const PILLAR_IMAGES: Record<string, string> = {
-  "01": "/pillars/industrial-dismantling.png",
-  "03": "/pillars/non-ferrous-recycling.png",
+  "01": "/pillars/industrial-dismantling-dg67-card.jpg",
+  "03": "/pillars/casting-card.jpg",
   "02": "/pillars/scrap-trading.png",
 };
 

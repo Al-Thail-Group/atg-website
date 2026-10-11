@@ -3,14 +3,18 @@ import { PAGE_MAP } from "@/lib/pages";
 import { METAL_RECYCLING as M } from "@/lib/metal-recycling";
 import { TwoToneH1 } from "@/components/two-tone-h1";
 import { ScrollLayer } from "../../about/scroll-layer";
+import { StoryPhoto } from "../../about/story-photo";
+import { HeroSlides } from "../industrial-dismantling/hero-slides";
 import "../../about/about.css";
 
 /**
  * /our-business/metal-recycling-manufacturing: same layout, type, spacing and
  * scroll effects as the About and Industrial Dismantling pages (about.css and
  * the scroll-craft ScrollLayer). Copy is in lib/pages.ts (lead) and
- * lib/metal-recycling.ts. No photos yet.
+ * lib/metal-recycling.ts. Hero is a photo slideshow with cinematic gradients.
  */
+
+const HERO_SLIDES = [1, 2, 3].map((n) => `/metal-hero/metal-hero-${n}.jpg`);
 
 const page = PAGE_MAP["our-business/metal-recycling-manufacturing"];
 
@@ -30,16 +34,37 @@ export default function MetalRecyclingPage() {
         <section
           data-an-chapter
           data-sc-act="flow"
-          className="an-hero an-hero--top relative overflow-hidden bg-bg"
+          className="an-hero an-hero--top an-hero--bottom an-hero--full an-hero--cine relative overflow-hidden bg-bg"
         >
-          <div className="an-wrap relative">
-            <p className="an-eyebrow">{page.eyebrow}</p>
-            <TwoToneH1 text={page.h1} />
-            {leadParts.map((t) => (
-              <p key={t} className="an-lead">
-                {t}
-              </p>
-            ))}
+          <HeroSlides slides={HERO_SLIDES} />
+          <div className="an-wrap relative an-herofade max-sm:sr-only">
+            <h2 className="an-h1 an-h1--onphoto">
+              Manufacturing &amp; Recycling of Ferrous, Non Ferrous Metals &amp; Plastics
+            </h2>
+          </div>
+        </section>
+
+        <section data-an-chapter aria-label="Overview" className="an-whopin bg-bg">
+          <div className="an-whopin__stick py-20 sm:py-28">
+            <div className="an-wrap an-split an-split--rev">
+              <div>
+                <TwoToneH1 text="Manufacturing & Recycling of Ferrous, Non Ferrous Metals & Plastics" />
+                {leadParts.map((t) => (
+                  <p key={t} className="an-lead">
+                    {t}
+                  </p>
+                ))}
+              </div>
+              <div className="an-who-media an-zoomable">
+                <figure className="an-who-img" data-i="0">
+                  <StoryPhoto
+                    src="/pillars/casting-card.jpg"
+                    onScroll
+                    alt="Molten metal being tapped from a furnace ladle in a recycling plant"
+                  />
+                </figure>
+              </div>
+            </div>
           </div>
         </section>
 
