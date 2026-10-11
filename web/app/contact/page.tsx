@@ -67,7 +67,7 @@ export default async function ContactPage({
             className="relative py-6 text-black sm:py-8"
           >
             <Container>
-              <div className={`grid gap-6 lg:gap-10 ${list ? "lg:grid-cols-[1fr_2fr]" : "lg:max-w-3xl"}`}>
+              <div className={`grid gap-6 lg:gap-10 ${list ? "lg:grid-cols-[1fr_2fr]" : "lg:grid-cols-[2fr_1fr]"}`}>
                 {list ? (
                   <aside className="lg:pr-6">
                     <h3 className="mb-4 text-lg font-extrabold uppercase tracking-[0.1em] text-black">{list.title}</h3>
@@ -79,6 +79,14 @@ export default async function ContactPage({
                         </li>
                       ))}
                     </ul>
+                  </aside>
+                ) : null}
+                {!list ? (
+                  <aside className="lg:order-2 lg:self-center lg:pl-6">
+                    <h3 className="text-2xl font-extrabold leading-tight text-black sm:text-3xl">Write to us for any enquiry</h3>
+                    <p className="mt-3 max-w-sm text-lg font-semibold leading-relaxed text-black">
+                      Tell us what you need and our team will get back to you shortly.
+                    </p>
                   </aside>
                 ) : null}
                 <ContactForm defaultSubject={mode === "sell" ? "Sell Scrap" : mode === "buy" ? "Buy Products" : ""} />
