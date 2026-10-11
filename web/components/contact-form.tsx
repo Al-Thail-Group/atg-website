@@ -13,9 +13,9 @@ const field =
 const label = "block text-base font-bold text-black";
 
 /** Subject picker: custom list so the popup matches the nav dropdown (white panel, green-soft hover). */
-function SubjectSelect() {
+function SubjectSelect({ defaultValue = "" }: { defaultValue?: string }) {
   const [open, setOpen] = useState(false);
-  const [value, setValue] = useState("");
+  const [value, setValue] = useState(defaultValue);
   const [active, setActive] = useState(0);
   const root = useRef<HTMLDivElement>(null);
 
@@ -107,7 +107,7 @@ function SubjectSelect() {
   );
 }
 
-export function ContactForm() {
+export function ContactForm({ defaultSubject = "" }: { defaultSubject?: string }) {
   const [state, setState] = useState<"idle" | "sending" | "sent" | "error">("idle");
   const [error, setError] = useState("");
 
@@ -141,8 +141,8 @@ export function ContactForm() {
   }
 
   return (
-    <form onSubmit={onSubmit} className="grid gap-5">
-      <div className="grid gap-5 sm:grid-cols-2">
+    <form onSubmit={onSubmit} className="grid gap-4">
+      <div className="grid gap-4 sm:grid-cols-2">
         <label className={label}>
           Your Name<span aria-hidden className="text-red-700"> *</span>
           <input name="name" required maxLength={100} autoComplete="name" className={field} />
@@ -163,13 +163,13 @@ export function ContactForm() {
       <div className={label}>
         Message<span aria-hidden className="text-red-700"> *</span>
         <div className="mt-1 rounded-card border border-white/30 bg-black/35 focus-within:border-white/70 focus-within:ring-2 focus-within:ring-white/30">
-          <SubjectSelect />
+          <SubjectSelect defaultValue={defaultSubject} />
           <div className="border-t border-white/25" />
           <textarea
             name="message"
             required
             maxLength={4000}
-            rows={7}
+            rows={4}
             aria-label="Message"
             className="block w-full resize-y bg-transparent px-4 py-3 text-base font-semibold text-white outline-none"
           />

@@ -788,3 +788,8 @@ html:has([data-about-new]) body {
 
 /* Whole heading white (including the green tail) when laid over a hero photo. */
 .an-onphoto .an-h1, .an-onphoto .an-h1 span { color: #fff; text-shadow: 0 2px 18px rgb(0 0 0 / 0.65), 0 1px 3px rgb(0 0 0 / 0.45); }
+
+/* Contact page: heading sits just under the header so the whole form fits in the first screen. */
+body:has(header[data-hdr="sticky"]) .an-hero.an-hero--tight { padding-top: calc(var(--hdr-h) + 0.5rem); }
+@media (min-width: 640px) { body:has(header[data-hdr="sticky"]) .an-hero.an-hero--tight { padding-top: calc(var(--hdr-h) + 0.5rem); } }
+.an-hero--tight .an-h1 { font-size: clamp(1.5rem, 3vw, 2.25rem); }

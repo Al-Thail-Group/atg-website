@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { PAGE_MAP } from "@/lib/pages";
-import { TwoToneH1 } from "@/components/two-tone-h1";
 import { Container } from "@/components/ui";
 import { ContactForm } from "@/components/contact-form";
+import { MATERIALS, PRODUCTS } from "@/lib/home";
+import { CTAS } from "@/lib/site";
 import { ScrollLayer } from "../about/scroll-layer";
 import "../about/about.css";
 
@@ -19,7 +20,19 @@ export const metadata: Metadata = {
   description: page.lead,
 };
 
-export default function ContactPage() {
+export default async function ContactPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ [key: string]: string | string[] | undefined }>;
+}) {
+  const { intent } = await searchParams;
+  // Arrived from "Sell Your Scrap" / "Buy Our Product": the left column lists what we buy / what we make.
+  const mode = intent === "sell" ? "sell" : intent === "buy" ? "buy" : "general";
+  const list = mode === "sell" ? { title: "Materials We Buy", items: MATERIALS } : mode === "buy" ? { title: "Our Products", items: PRODUCTS.filter((p) => !p.future).map((p) => p.title) } : null;
+
+  // Heading follows the button the visitor came from.
+  const heading = mode === "sell" ? CTAS.sell.label : mode === "buy" ? CTAS.buy.label : "Contact Us";
+
   return (
     <>
       <ScrollLayer />
@@ -41,24 +54,34 @@ export default function ContactPage() {
           <section
             data-an-chapter
             data-sc-act="flow"
-            className="an-hero an-hero--top an-hero--compact relative overflow-hidden text-black"
+            className="an-hero an-hero--top an-hero--compact an-hero--tight relative overflow-hidden text-black"
           >
-            <div className="an-wrap relative">
-              <TwoToneH1 text={page.h1} />
+            <div className="an-wrap relative text-center">
+              <h1 className="an-h1 mx-auto">{heading}</h1>
             </div>
           </section>
 
           <section
             data-an-chapter
             aria-label="Send us a message"
-            className="relative py-16 text-black sm:py-20"
+            className="relative py-6 text-black sm:py-8"
           >
             <Container>
-              <h2 className="mb-10 text-xl font-extrabold uppercase tracking-[0.14em] text-green sm:text-2xl">
-                Send us a message
-              </h2>
-              <div className="grid gap-10 lg:grid-cols-[2fr_1fr]">
-                <ContactForm />
+              <div className={`grid gap-6 lg:gap-10 ${list ? "lg:grid-cols-[1fr_2fr]" : "lg:max-w-3xl"}`}>
+                {list ? (
+                  <aside className="lg:pr-6">
+                    <h3 className="mb-4 text-lg font-extrabold uppercase tracking-[0.1em] text-black">{list.title}</h3>
+                    <ul className="space-y-2 text-base font-semibold text-black">
+                      {list.items.map((it) => (
+                        <li key={it} className="flex gap-2">
+                          <span aria-hidden className="text-green">✓</span>
+                          {it}
+                        </li>
+                      ))}
+                    </ul>
+                  </aside>
+                ) : null}
+                <ContactForm defaultSubject={mode === "sell" ? "Sell Scrap" : mode === "buy" ? "Buy Products" : ""} />
               </div>
             </Container>
           </section>

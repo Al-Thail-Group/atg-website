@@ -78,8 +78,8 @@ export type Cta = { label: string; href: string };
 export const visibleCtas = (ctas: Cta[]) => ctas.filter((c) => c.href !== CTAS.project.href);
 
 export const CTAS = {
-  sell: { label: "Sell Your Scrap", href: "/contact" },
-  buy: { label: "Buy Our Product", href: "/contact" },
+  sell: { label: "Sell Your Scrap", href: "/contact?intent=sell" },
+  buy: { label: "Buy Our Product", href: "/contact?intent=buy" },
   project: { label: "Start an Industrial Project", href: "/contact/start-a-project" },
   projects: { label: "Our Projects", href: "/projects" },
   quote: { label: "Get a Quote", href: "/contact" },
