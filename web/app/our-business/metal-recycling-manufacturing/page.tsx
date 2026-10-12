@@ -14,7 +14,9 @@ import "../../about/about.css";
  * lib/metal-recycling.ts. Hero is a photo slideshow with cinematic gradients.
  */
 
-const HERO_SLIDES = [1, 2, 3].map((n) => `/metal-hero/metal-hero-${n}.jpg`);
+const HERO_SLIDES = ["/metal-hero/crew-1.jpg", "/metal-hero/wide-2.jpg", "/metal-hero/mask-3.jpg"];
+// Crop focus per slide (matters on tall phone screens): slides 1 and 3 keep a worker in the middle.
+const HERO_POSITIONS = ["77% 50%", "", "38% 50%"];
 
 const page = PAGE_MAP["our-business/metal-recycling-manufacturing"];
 
@@ -36,7 +38,8 @@ export default function MetalRecyclingPage() {
           data-sc-act="flow"
           className="an-hero an-hero--top an-hero--bottom an-hero--full an-hero--cine relative overflow-hidden bg-bg"
         >
-          <HeroSlides slides={HERO_SLIDES} />
+          {/* Cover-cropped on tall phones the photo is drawn ~2.6x wider than the screen, so ask for a larger file than 100vw (keeps it sharp). */}
+          <HeroSlides slides={HERO_SLIDES} positions={HERO_POSITIONS} sizes="(max-width: 1023px) 260vw, 100vw" />
           <div className="an-wrap relative an-herofade max-sm:sr-only">
             <h2 className="an-h1 an-h1--onphoto">
               Manufacturing &amp; Recycling of Ferrous, Non Ferrous Metals &amp; Plastics

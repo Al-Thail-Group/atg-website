@@ -793,3 +793,28 @@ html:has([data-about-new]) body {
 body:has(header[data-hdr="sticky"]) .an-hero.an-hero--tight { padding-top: calc(var(--hdr-h) + 0.5rem); }
 @media (min-width: 640px) { body:has(header[data-hdr="sticky"]) .an-hero.an-hero--tight { padding-top: calc(var(--hdr-h) + 0.5rem); } }
 .an-hero--tight .an-h1 { font-size: clamp(1.5rem, 3vw, 2.25rem); }
+
+/* Phone: same gap on the left and right of every block. */
+@media (max-width: 639px) {
+  .an-wrap { --an-pl: 1.25rem; --an-pr: 1.25rem; }
+  .pm-grid { padding-inline: 1.25rem; }
+  .an-ss__cap { left: 1.25rem; right: 1.25rem; }
+  /* Story photos: zoomed out a little (photo stops short of the bottom and fades into the dark panel). */
+  .an-ss__slide .an-shot__ph {
+    bottom: 18%;
+    -webkit-mask-image: linear-gradient(to bottom, #000 86%, transparent);
+    mask-image: linear-gradient(to bottom, #000 86%, transparent);
+  }
+  /* Last story photo: shifted a little to the right (shows more of the left side). */
+  .an-ss__slide:last-of-type .an-shot__img { object-position: 30% 50%; }
+}
+
+/* Phone: metal-recycling hero is shorter (less side crop; the title shows on the first screen) and its slide zoom is gentler. */
+@media (max-width: 639px) {
+  .an-hero--cine.an-hero--full,
+  body:has(header[data-hdr="sticky"]) .an-hero--cine.an-hero--full { min-height: 62svh; }
+  /* so the page title right under the photo is visible on the first screen (e.g. iPhone SE) */
+  .an-hero--cine + .an-whopin .an-whopin__stick { padding-top: 1.5rem; }
+  .an-hero--cine .an-slides__img.is-on { animation-name: an-zoomout-soft; }
+  @keyframes an-zoomout-soft { from { transform: scale(1.06); } to { transform: scale(1); } }
+}

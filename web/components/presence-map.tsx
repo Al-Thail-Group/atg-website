@@ -22,7 +22,8 @@ export const LOCATIONS: Loc[] = [
   { name: "Al Thail Head Office", lon: 58.2308125, lat: 23.4644375, verified: true },
   // Verified, exact coordinates from Google Plus Codes F6CR+RF (same point as the home page map).
   { name: "Misfah", lon: 58.2411875, lat: 23.4720625, verified: true },
-  { name: "Ghala", lon: 58.35, lat: 23.58 },
+  // Verified: 23°34'42.8"N 58°22'06.1"E (supplied by management).
+  { name: "Ghala", lon: 58.368361, lat: 23.578556, verified: true },
   { name: "Sohar Industrial Hub", lon: 56.72, lat: 24.36, hub: true },
   { name: "Madayn Sohar", lon: 56.65, lat: 24.45 },
   { name: "Samail Madayn", lon: 57.97, lat: 23.3 },

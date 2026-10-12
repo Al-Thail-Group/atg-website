@@ -35,32 +35,41 @@ const METRIC_ICONS: Record<MetricIcon, typeof LeafIcon> = {
 /* ------------------------------------------------------------------ HERO */
 export function Hero() {
   return (
-    <section id="home-hero" className="relative flex min-h-svh flex-col justify-end overflow-hidden lg:justify-center border-b border-line bg-surface">
+    <section id="home-hero" className="relative flex min-h-svh flex-col justify-end overflow-hidden desk:justify-center border-b border-line bg-surface">
       <picture>
-        <source media="(max-width: 1023px) and (orientation: portrait), (max-width: 639px)" srcSet="/hero/office-entrance-sm.jpg" />
+        <source media="(orientation: portrait), (max-width: 639px)" srcSet="/hero/office-entrance-sm.jpg" />
         <source media="(max-width: 1023px)" srcSet="/hero/office-entrance-md.jpg" />
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/hero/office-entrance-lg.jpg" alt="" fetchPriority="high" className="absolute inset-x-0 top-0 h-full w-full object-cover lg:-top-[86px] lg:h-[calc(100%+86px)] lg:object-top" />
+        <img src="/hero/office-entrance-lg.jpg" alt="" fetchPriority="high" className="absolute inset-x-0 top-0 h-full w-full object-cover desk:-top-[86px] desk:h-[calc(100%+86px)] desk:object-top" />
       </picture>
       {/* Very light black fade (5% to 1%) over the photo; hero text is white with a soft shadow. */}
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-black/5 to-black/[0.01]" />
-      <Container className="relative grid w-full grid-cols-1 items-center gap-12 pb-16 pt-[161px] lg:pb-24 lg:pt-[193px]">
+      <Container className="relative grid w-full grid-cols-1 items-center gap-12 pb-16 pt-[161px] desk:pb-24 desk:pt-[193px]">
         <div className="min-w-0">
           <div className="relative">
             <div className="relative">
   <h2 className="mb-3 text-[14px] font-black uppercase tracking-[0.14em] text-white [text-shadow:0_2px_14px_rgba(0,0,0,0.6),0_1px_3px_rgba(0,0,0,0.45)] sm:text-[18px]">
                 {HERO.eyebrow}
               </h2>
-              <h1 className="max-w-4xl text-[1.65rem] font-extrabold uppercase leading-[1.08] tracking-tight text-white [text-shadow:0_2px_14px_rgba(0,0,0,0.6),0_1px_3px_rgba(0,0,0,0.45)] sm:text-4xl lg:text-5xl">
+              <h1 className="max-w-4xl text-[1.65rem] font-extrabold uppercase leading-[1.08] tracking-tight text-white [text-shadow:0_2px_14px_rgba(0,0,0,0.6),0_1px_3px_rgba(0,0,0,0.45)] sm:text-4xl desk:text-5xl">
                 {HERO.h1Lead}{" "}
                 <span className="text-white">{HERO.h1Accent}</span>
               </h1>
-              <p className="mt-5 hidden max-w-xl text-base font-semibold leading-relaxed text-white [text-shadow:0_2px_14px_rgba(0,0,0,0.6),0_1px_3px_rgba(0,0,0,0.45)] lg:block">
+              <p className="mt-5 hidden max-w-xl text-base font-semibold leading-relaxed text-white [text-shadow:0_2px_14px_rgba(0,0,0,0.6),0_1px_3px_rgba(0,0,0,0.45)] desk:block">
                 {HERO.paragraph}
               </p>
             </div>
           </div>
-          <div className="-mb-6 mt-2 hidden flex-nowrap gap-3 overflow-x-auto py-6 lg:flex">
+          {/* Phone and tablet: green buttons. Desktop uses the row below. */}
+          <div className="relative top-12 mt-6 flex gap-2 sm:top-6 sm:gap-3 desk:hidden">
+            <Link href={CTAS.sell.href} className="btn-gradient btn-hover-glow text-white inline-flex items-center rounded-md px-3 py-3 text-[12px] font-bold uppercase tracking-[0.04em] transition-all duration-500 ease-out sm:px-5 sm:text-sm sm:tracking-[0.06em]">
+              {CTAS.sell.label}
+            </Link>
+            <Link href={CTAS.buy.href} className="btn-gradient btn-hover-glow text-white inline-flex items-center rounded-md px-3 py-3 text-[12px] font-bold uppercase tracking-[0.04em] transition-all duration-500 ease-out sm:px-5 sm:text-sm sm:tracking-[0.06em]">
+              {CTAS.buy.label}
+            </Link>
+          </div>
+          <div className="-mb-6 mt-2 hidden flex-nowrap gap-3 overflow-x-auto py-6 desk:flex">
             <Button href={CTAS.sell.href} className="shrink-0">
               {CTAS.sell.label}
             </Button>

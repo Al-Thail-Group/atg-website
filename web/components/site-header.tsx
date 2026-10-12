@@ -78,7 +78,7 @@ export function SiteHeader() {
             <span className={`text-[20px] font-extrabold uppercase tracking-tight transition-colors duration-300 sm:text-[28px] ${light ? "text-white" : "text-ink"}`}>
               Al Thail
             </span>
-            <span className={`text-[14px] font-bold tracking-[0.08em] transition-colors duration-300 sm:text-[22px] sm:tracking-[0.14em] ${light ? "text-white" : "text-[#1f6a14] [-webkit-text-stroke:0.6px_#144a03] sm:text-green-bright"}`}>
+            <span className={`text-[14px] ${isHome ? "font-extrabold" : "font-bold"} tracking-[0.08em] transition-colors duration-300 sm:text-[22px] sm:tracking-[0.14em] ${light ? "text-white" : isHome ? "text-black [-webkit-text-stroke:0.6px_#000]" : "text-[#1f6a14] [-webkit-text-stroke:0.6px_#144a03] sm:text-green-bright"}`}>
               Group of Companies
             </span>
           </span>

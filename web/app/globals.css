@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* Home hero desktop layout: wide AND landscape. Portrait tablets (e.g. iPad Pro 13) use the phone layout. */
+@custom-variant desk (@media (min-width: 1024px) and (orientation: landscape));
+
 /*
   Al Thail Group — prototype design system.
   Committed light industrial theme, derived from the approved green mockup
