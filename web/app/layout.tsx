@@ -17,11 +17,11 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://althailgroup.example"),
   title: {
     default:
-      "Al Thail Group | Metal Recycling, Scrap Trading & Industrial Dismantling in Oman",
+      "Al Thail Group | Scrap Metal Dealers & Metal Recycling Company in Oman",
     template: "%s | Al Thail Group",
   },
   description:
-    "Al Thail Group of Companies operates across industrial recycling, scrap trading, metal manufacturing, resource recovery and dismantling in Oman and the UAE.",
+    "Al Thail Group is a scrap metal trading and metal recycling company in Oman. We buy ferrous and non ferrous scrap, recycle steel, copper, aluminium and lead, make metal ingots, and provide industrial dismantling and decommissioning in Oman and the UAE.",
   robots: { index: false, follow: false }, // prototype — not for indexing
 };
 

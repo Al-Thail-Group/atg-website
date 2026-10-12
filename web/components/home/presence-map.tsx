@@ -18,18 +18,30 @@ const pinIcon = L.divIcon({
 // open-location-code reference algorithm, reference point Muscat city
 // centre): H9H9+7GX Muscat, H9G6+74 Muscat, F6CR+RF Mughrah,
 // F67J+Q8 Misfah As Safil. `label` is freely editable per pin.
-const LOCATIONS = [
+const LOCATIONS: { label: string; plusCode?: string; lat: number; lng: number }[] = [
   { label: "Al Thail Ghala", plusCode: "H9H9+7GX", lat: 23.578556, lng: 58.368361 },
   { label: "Muscat", plusCode: "H9G6+74", lat: 23.5756875, lng: 58.3603125 },
   { label: "Al Thail Misfah", plusCode: "F6CR+RF", lat: 23.4720625, lng: 58.2411875 },
   { label: "Al Thail Head Office", plusCode: "F67J+Q8", lat: 23.4644375, lng: 58.2308125 },
+  // Verified: 24°24'27.9"N 56°31'00.7"E (supplied by management).
+  { label: "Madayn Sohar", lat: 24.40775, lng: 56.516861 },
+  // Verified: 23°16'13.9"N 58°07'23.1"E (supplied by management).
+  { label: "Madayn Samail", lat: 23.270528, lng: 58.123083 },
+  // Verified: 22°50'16.8"N 57°32'48.5"E (supplied by management).
+  { label: "Nizwa", lat: 22.838000, lng: 57.546806 },
+];
+
+// Show every location (Muscat area and Sohar) in the small footer map.
+const BOUNDS: [[number, number], [number, number]] = [
+  [Math.min(...LOCATIONS.map((l) => l.lat)), Math.min(...LOCATIONS.map((l) => l.lng))],
+  [Math.max(...LOCATIONS.map((l) => l.lat)), Math.max(...LOCATIONS.map((l) => l.lng))],
 ];
 
 export default function PresenceMap() {
   return (
     <MapContainer
-      center={[23.52, 58.3]}
-      zoom={11}
+      bounds={BOUNDS}
+      boundsOptions={{ padding: [14, 14] }}
       scrollWheelZoom={false}
       className="h-full w-full"
     >
@@ -38,7 +50,7 @@ export default function PresenceMap() {
         url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
       />
       {LOCATIONS.map((loc) => (
-        <Marker key={loc.plusCode} position={[loc.lat, loc.lng]} icon={pinIcon}>
+        <Marker key={loc.label} position={[loc.lat, loc.lng]} icon={pinIcon}>
           <Popup>
             <a
               href={`https://www.google.com/maps/search/?api=1&query=${loc.lat},${loc.lng}`}
@@ -47,8 +59,12 @@ export default function PresenceMap() {
               className="font-semibold text-green hover:underline"
             >
               {loc.label}
-              <br />
-              {loc.plusCode}
+              {loc.plusCode ? (
+                <>
+                  <br />
+                  {loc.plusCode}
+                </>
+              ) : null}
             </a>
           </Popup>
         </Marker>

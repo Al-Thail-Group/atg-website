@@ -25,11 +25,19 @@ const RAW = {
       },
       {
         title: "Copper Scrap",
-        text: "Copper scrap includes wire, tubing and other copper-bearing material from approved sources. It is inspected and separated by quality so its recovery value is protected. Suitable material is processed for recovery and downstream use.",
+        text: "Copper scrap includes Millberry copper wire, tubing and other copper-bearing material from approved sources. It is inspected and separated by quality so its recovery value is protected. Suitable material is processed for recovery and downstream use.",
+      },
+      {
+        title: "HMS 1 & 2 and MS Scrap",
+        text: "HMS 1 & 2 (Heavy Melting Scrap) and MS (Mild Steel) scrap supplied from Oman to steel mills and export buyers. Each lot is inspected and graded before dispatch.",
       },
       {
         title: "Brass Scrap",
         text: "Brass scrap is collected from industrial and commercial sources and segregated by type. Correct sorting keeps the alloy content clear for processing. Approved brass is prepared for recovery and for use as feedstock where suitable.",
+      },
+      {
+        title: "Bronze Scrap",
+        text: "Bronze scrap is collected from industrial and marine sources and segregated from brass and other alloys. Correct sorting keeps its alloy value for recovery and onward use.",
       },
       {
         title: "Lead Scrap",
@@ -42,6 +50,10 @@ const RAW = {
       {
         title: "Stainless Steel",
         text: "Stainless steel scrap is identified and separated from other steel to retain its alloy value. Grading ensures it is processed and handled correctly. Sorted material is prepared for recovery and onward use.",
+      },
+      {
+        title: "Aluminium Dross",
+        text: "Aluminium dross is received from smelters and foundries and processed to recover the aluminium metal it contains. Recovered metal supports our aluminium recycling and ingot production.",
       },
       {
         title: "Cables",
@@ -58,6 +70,18 @@ const RAW = {
       {
         title: "E Waste",
         text: "This category covers electrical components, equipment and offcuts that contain recoverable metals. Items are inspected and separated by material type. Approved metals are then processed for recovery.",
+      },
+      {
+        title: "Radiator & Compressor Scrap",
+        text: "Radiators and compressors from vehicles, plants and air-conditioning equipment are dismantled and sorted to recover copper, aluminium, brass and steel.",
+      },
+      {
+        title: "Scrap Cars",
+        text: "We buy scrap cars and end-of-life vehicles in Oman, which are dismantled and sorted so the metal can be recovered.",
+      },
+      {
+        title: "Nickel Cadmium & Lithium Battery Scrap",
+        text: "Nickel cadmium and lithium battery scrap is received from approved sources and handled under controlled procedures so the metals and materials can be recovered safely.",
       },
       {
         title: "Demolition Scrap",

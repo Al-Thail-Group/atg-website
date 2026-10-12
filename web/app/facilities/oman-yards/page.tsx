@@ -17,8 +17,9 @@ import "../../about/about.css";
 const page = PAGE_MAP["facilities/oman-yards"];
 
 export const metadata: Metadata = {
-  title: page.h1,
-  description: S.overview.paragraphs[0],
+  title: "Scrap Yards in Muscat, Sohar & Salalah — Oman Yard Network",
+  description:
+    "Our scrap yards across Oman, including Muscat, Sohar and Salalah, where you can sell scrap metal. Material is checked and sorted on arrival, then processed and recycled at the Sohar Industrial Hub.",
 };
 
 export default function Page() {

@@ -21,8 +21,9 @@ const HERO_POSITIONS = ["77% 50%", "", "38% 50%"];
 const page = PAGE_MAP["our-business/metal-recycling-manufacturing"];
 
 export const metadata: Metadata = {
-  title: page.h1,
-  description: page.lead,
+  title: "Metal Recycling Company in Oman — Steel, Copper, Aluminium & Lead Recycling",
+  description:
+    "Metal recycling in Oman: steel recycling and billets, copper and aluminium recycling, aluminium dross recovery, lead acid battery recycling and refined lead ingots, copper ingots, plastic and rubber recycling.",
 };
 
 export default function MetalRecyclingPage() {

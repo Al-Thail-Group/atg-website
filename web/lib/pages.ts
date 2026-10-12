@@ -113,7 +113,7 @@ export const PAGES: PageOutline[] = [
         title: "Our presence — Oman & UAE",
         paragraphs: [
           "Al Thail's operating footprint is centred in Oman, with a wider UAE presence and a strategic GCC growth ambition.",
-          "Twelve locations across two countries. Oman: Head Office (Misfah), Misfah, Ghala, Sohar Industrial Hub, Madayn Sohar, Samail Madayn, Nizwa, Salalah and Duqm. UAE: Abu Dhabi, Sharjah and Dubai.",
+          "Twelve locations across two countries. Oman: Head Office (Misfah), Misfah, Ghala, Madayn Sohar (Sohar Industrial Hub), Madayn Samail, Nizwa, Salalah and Duqm. UAE: Abu Dhabi, Sharjah and Dubai.",
           "Sohar is a major industrial, recycling and manufacturing location.",
         ],
       },
@@ -127,7 +127,8 @@ export const PAGES: PageOutline[] = [
       {
         title: "Our approach to ESG & responsible business",
         paragraphs: [
-          "For Al Thail, sustainability is closely connected to the way industrial materials are managed. Recovering metals, processing secondary raw materials and returning resources to productive use can form an important part of a circular industrial model.",
+          "For Al Thail, sustainability is closely connected to the way industrial materials are managed. As a sustainable recycling company in Oman, we recover metals, process secondary raw materials and return resources to productive use, which forms an important part of a circular industrial model.",
+          "Our green recycling and responsible scrap disposal practices support the circular economy in Oman, in line with the direction of Oman Vision 2040. Our ISO certified recycling operations follow the requirements of the Ministry of Environment and Climate Affairs (MECA), and recycling scrap metal saves energy, reduces landfill and cuts the need for virgin ore.",
         ],
         items: [
           { label: "Environment", text: "Resource recovery, recycling, responsible waste management, resource efficiency, energy and water management, emissions management and pollution prevention." },
@@ -239,7 +240,7 @@ export const PAGES: PageOutline[] = [
     source: "file8.json — Pillar 03",
     eyebrow: "Our Business",
     h1: "Scrap Trading, Processing & Resource Recovery",
-    lead: "We source and process approved ferrous and non ferrous scrap materials through our operating network. Our approach combines procurement, inspection, material segregation, processing and resource recovery to prepare materials for responsible downstream use.",
+    lead: "We source and process approved ferrous and non ferrous scrap materials through our operating network. Our approach combines procurement, inspection, material segregation, processing and resource recovery to prepare materials for responsible downstream use.\n\nAs a scrap metal trading company in Oman, we buy scrap metal from sellers across the country at our scrap yards in Muscat, Sohar and Salalah, and supply it to mills and buyers in Oman and overseas. As a scrap metal exporter, we also supply steel scrap from Oman to India.",
     sections: [
       { title: "Core material categories", note: "16 categories — clear distinction between purchased / processed / feedstock" },
       { title: "Material handling & processing journey", note: "Source collection → Inspection → Sorting/Processing → Resource recovery → Storage/Dispatch" },
@@ -261,7 +262,7 @@ export const PAGES: PageOutline[] = [
     lead: "A network built around access, recovery, processing and industrial value creation. Capabilities vary by location; each facility profile is presented according to its verified services, equipment, materials and operating status.",
     sections: [
       { title: "Interactive Oman & UAE map", note: "Marker categories + filter by service; verified pins only" },
-      { title: "Oman location directory", note: "Head Office · Misfah · Ghala · Sohar Industrial Hub · Madayn Sohar · Samail Madayn · Nizwa · Salalah · Duqm" },
+      { title: "Oman location directory", note: "Head Office · Misfah · Ghala · Madayn Sohar (Sohar Industrial Hub) · Madayn Samail · Nizwa · Salalah · Duqm" },
       { title: "Flagship: Sohar Industrial Hub" },
       { title: "Oman Yard Network" },
       { title: "UAE presence", note: "MANAGEMENT VERIFICATION REQUIRED" },
@@ -297,7 +298,7 @@ export const PAGES: PageOutline[] = [
     h1: "Our Oman Yard Network — Scrap Yards Across the Sultanate",
     lead: "Each yard plays a specific role within the wider resource-recovery ecosystem, with services and capabilities determined by its verified operating profile.",
     sections: [
-      { title: "Yard directory", note: "Misfah · Ghala · Madayn Sohar · Samail Madayn · Nizwa · Salalah · Duqm" },
+      { title: "Yard directory", note: "Misfah · Ghala · Madayn Sohar · Madayn Samail · Nizwa · Salalah · Duqm" },
       { title: "Standard facility page template", note: "Hero · Overview · Capabilities/Materials/Processing · Infrastructure · Quality · HSE · Logistics · Gallery · Location · CTA" },
       { title: "Per-yard verification", note: "The site must not publish a service list for a specific yard until management confirms it" },
     ],

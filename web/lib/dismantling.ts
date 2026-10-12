@@ -9,7 +9,7 @@
 export const DISMANTLING = {
   eyebrow: "Our Business",
   h1: "Dismantling / Demolition & Decommissioning",
-  lead: "Al Thail Group has been in the field of Demolition, Dismantling and Decommissioning since 2010. Al Thail Group has a team of professionals with expertise in dismantling, demolition, safety and risk management, and its operations are in compliance with the safety guidelines of OSHA and the HSE guidelines of regulators.",
+  lead: "Al Thail Group has been in the field of Demolition, Dismantling and Decommissioning since 2010. As an industrial dismantling and demolition contractor in Oman, we carry out plant decommissioning, factory clearance, tank dismantling, and oilfield and refinery scrap removal. Al Thail Group has a team of professionals with expertise in dismantling, demolition, safety and risk management, and its operations are in compliance with the safety guidelines of OSHA and the HSE guidelines of regulators.",
 
   overview: {
     title: "Dismantling / Demolition & Decommissioning",
@@ -58,6 +58,10 @@ export const DISMANTLING = {
       "Material segregation",
       "Transportation",
       "Post-dismantling recovery",
+      "Oilfield scrap removal",
+      "Refinery scrap removal",
+      "Factory clearance",
+      "Site accommodation units and heavy equipment rental for project sites",
     ],
   },
 

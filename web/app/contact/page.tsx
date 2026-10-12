@@ -16,8 +16,9 @@ import "../about/about.css";
 const page = PAGE_MAP["contact"];
 
 export const metadata: Metadata = {
-  title: page.h1,
-  description: page.lead,
+  title: "Contact Al Thail Group — Sell Scrap Metal or Buy Recycled Metal in Oman",
+  description:
+    "Sell scrap metal in Oman or buy copper, aluminium, lead, brass and zinc ingots. Contact Al Thail Group, scrap metal dealers and metal recycling company in Oman, for scrap buying, metal sales and industrial dismantling projects.",
 };
 
 export default async function ContactPage({

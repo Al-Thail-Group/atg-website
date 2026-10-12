@@ -18,8 +18,9 @@ import "../../about/about.css";
 const page = PAGE_MAP["facilities/sohar"];
 
 export const metadata: Metadata = {
-  title: page.h1,
-  description: S.overview.paragraphs[0],
+  title: "Sohar Industrial Hub — Lead Battery Recycling & Metal Manufacturing, Oman",
+  description:
+    "Sohar Industrial Hub is our lead acid battery recycling and lead smelting base, with aluminium, copper and brass recycling and refined lead ingot production, bringing scrap intake, processing and manufacturing together in Oman.",
 };
 
 export default function SoharPage() {

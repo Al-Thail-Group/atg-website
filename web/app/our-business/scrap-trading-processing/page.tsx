@@ -15,8 +15,9 @@ import "../../about/about.css";
 const page = PAGE_MAP["our-business/scrap-trading-processing"];
 
 export const metadata: Metadata = {
-  title: page.h1,
-  description: page.lead,
+  title: "Scrap Metal Trading Company in Oman — Sell Scrap in Muscat, Sohar & Salalah",
+  description:
+    "Scrap metal dealers and exporters in Oman. We buy ferrous scrap (HMS 1 & 2, MS), copper, aluminium, brass, bronze, stainless steel, cable wire, radiators, batteries, e-waste and scrap cars at our scrap yards in Muscat, Sohar and Salalah.",
 };
 
 export default function ScrapTradingPage() {

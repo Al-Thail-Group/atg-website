@@ -5,7 +5,7 @@ import { GULF_MAP as M, OMAN_UAE_BORDER } from "@/lib/gulf-map";
 
 /**
  * Our presence: a dot-matrix map of the Gulf with Al Thail's locations lighting up one
- * by one, linked to the Sohar Industrial Hub by drawn arcs, while the counter climbs.
+ * by one, linked to the Sohar hub (Madayn Sohar) by drawn arcs, while the counter climbs.
  *
  * Locations marked `verified` use exact coordinates (from Google Plus Codes) and link to Google Maps.
  * The others are APPROXIMATE (town level), not linked, and need their Plus Codes from management.
@@ -24,12 +24,14 @@ export const LOCATIONS: Loc[] = [
   { name: "Misfah", lon: 58.2411875, lat: 23.4720625, verified: true },
   // Verified: 23°34'42.8"N 58°22'06.1"E (supplied by management).
   { name: "Ghala", lon: 58.368361, lat: 23.578556, verified: true },
-  { name: "Sohar Industrial Hub", lon: 56.72, lat: 24.36, hub: true },
-  { name: "Madayn Sohar", lon: 56.65, lat: 24.45 },
-  { name: "Samail Madayn", lon: 57.97, lat: 23.3 },
+  // Verified: 24°24'27.9"N 56°31'00.7"E (supplied by management).
+  { name: "Madayn Sohar", lon: 56.516861, lat: 24.40775, hub: true, verified: true },
+  // Verified: 23°16'13.9"N 58°07'23.1"E (supplied by management).
+  { name: "Madayn Samail", lon: 58.123083, lat: 23.270528, verified: true },
   { name: "Salalah", lon: 54.09, lat: 17.02 },
   { name: "Duqm", lon: 57.71, lat: 19.67 },
-  { name: "Nizwa", lon: 57.53, lat: 22.93 },
+  // Verified: 22°50'16.8"N 57°32'48.5"E (supplied by management).
+  { name: "Nizwa", lon: 57.546806, lat: 22.838000, verified: true },
   { name: "UAE · Abu Dhabi", lon: 54.38, lat: 24.45, country: "UAE" },
   { name: "UAE · Sharjah", lon: 55.39, lat: 25.35, country: "UAE" },
   { name: "UAE · Dubai", lon: 55.27, lat: 25.2, country: "UAE" },

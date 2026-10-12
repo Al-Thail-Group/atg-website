@@ -18,8 +18,9 @@ import "./about.css";
  */
 
 export const metadata: Metadata = {
-  title: PAGE_MAP["about"].h1,
-  description: PAGE_MAP["about"].lead,
+  title: "About Al Thail Group — Scrap Metal Trading, Recycling & Circular Economy in Oman",
+  description:
+    "Al Thail Group is an Oman-based scrap metal trading, metal recycling and industrial dismantling group, building a sustainable circular economy by recovering value from industrial materials.",
 };
 
 // Only change to the copy: the numeric "01 · " prefixes on the pillar labels.
