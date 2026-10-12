@@ -11,6 +11,7 @@ import { Container } from "./ui";
 const SCROLL_BG_PATHS = [
   "/",
   "/about/leaders-message",
+  "/about/our-team",
   "/our-business/industrial-dismantling",
   "/our-business/metal-recycling-manufacturing",
   "/our-business/scrap-trading-processing",

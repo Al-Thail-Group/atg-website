@@ -818,3 +818,8 @@ body:has(header[data-hdr="sticky"]) .an-hero.an-hero--tight { padding-top: calc(
   .an-hero--cine .an-slides__img.is-on { animation-name: an-zoomout-soft; }
   @keyframes an-zoomout-soft { from { transform: scale(1.06); } to { transform: scale(1); } }
 }
+
+/* Contact page: when the content is shorter than the screen (e.g. iPad Pro 13), the photo backdrop stretches down to the footer instead of leaving a plain strip. */
+main:has(.an-root.an-contact) { display: flex; flex-direction: column; }
+.an-root.an-contact { flex: 1 0 auto; display: flex; flex-direction: column; }
+.an-root.an-contact > .an-fixedbg { flex: 1 0 auto; }
