@@ -9,6 +9,7 @@ import { Container } from "./ui";
 
 // These pages get their white background as soon as scrolling starts, not after their first section has passed.
 const SCROLL_BG_PATHS = [
+  "/",
   "/about/leaders-message",
   "/our-business/industrial-dismantling",
   "/our-business/metal-recycling-manufacturing",
