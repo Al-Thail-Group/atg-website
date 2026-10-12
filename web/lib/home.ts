@@ -42,7 +42,7 @@ export type Metric = {
 
 export const METRICS: Metric[] = [
   { value: "27+", label: "Years of experience", sub: "Journey began in 1998", icon: "leaf" },
-  { value: "12", label: "Yards & facilities", sub: "Oman & UAE", icon: "pin" },
+  { value: "12", label: "Locations", sub: "Oman & UAE", icon: "pin" },
   { value: "2", label: "Countries",  icon: "globe" },
   { value: "100+", label: "Industrial projects",  icon: "briefcase" },
   { value: "5 Million+", label: "Tonnes processed", sub: "Annual",  icon: "recycle" },
@@ -67,7 +67,7 @@ export const PILLARS = [
   },
   {
     number: "02",
-    title: "Ferrous & Non-Ferrous Scrap Trading, Processing & Resource Recovery",
+    title: "Ferrous & Non Ferrous Scrap Trading, Processing & Resource Recovery",
     body: "Sourcing and processing a broad range of scrap materials through our operating network.",
     points: [
       "Scrap sourcing & trading",
@@ -81,7 +81,7 @@ export const PILLARS = [
   {
     number: "03",
     title: "Manufacturing & Recycling of Ferrous, Non Ferrous Metals & Plastics",
-    body: "Recovering value from non-ferrous materials and transforming secondary raw materials into recycled metal products.",
+    body: "Recovering value from non ferrous materials and transforming secondary raw materials into recycled metal products.",
     points: [
       "Aluminium, lead, copper, brass, steel, plastics & more",
       "Advanced recycling & smelting",
@@ -119,60 +119,59 @@ export const LIFECYCLE_DESCRIPTIONS: Record<(typeof LIFECYCLE)[number], string> 
 
 export const MATERIALS = [
   "Ferrous Scrap",
-  "Non-Ferrous Scrap",
+  "Non Ferrous Scrap",
   "Cables",
   "Motors",
   "Batteries",
-  "Electrical Scrap",
-  "Industrial Scrap",
+  "E Waste",
+  "Stainless Steel",
   "Demolition Scrap",
-  "Plastics",
+  "Plastics & Rubber",
 ];
 
 /** Two-line "what it is / where it comes from" blurbs shown under each Materials We Buy preview photo. */
 export const MATERIAL_DESCRIPTIONS: Record<string, string> = {
-  "Ferrous Scrap": "Iron and steel scrap, including stainless steel, recycled into new steel. Sourced from demolition, shipyards, industrial plants, vehicles and construction.",
-  "Non-Ferrous Scrap": "Aluminium, Copper, Brass, Lead and Zinc. Metal scrap without iron, valued for its high recycling worth, collected from factories, utilities, workshops and dismantled equipment.",
+  "Ferrous Scrap": "Ferrous metal category includes Rollings, Fabrications, HMS (Heavy Melting Steel), and LMS (Light Melting Steel).",
+  "Non Ferrous Scrap": "Aluminium, Copper, Brass, Lead and Zinc. Metal scrap without iron, valued for its high recycling worth, collected from factories, utilities, workshops and dismantled equipment.",
   "Cables": "Insulated copper and aluminium wire and cable, stripped to recover the metal. Sourced from power and telecom networks, buildings, and decommissioned sites.",
   "Motors": "Electric motors and rotors containing copper windings and steel cores. Recovered from industrial plants, pumps, compressors and decommissioned equipment.",
   "Batteries": "Spent lead-acid and other batteries, recycled to recover lead and plastics safely. Collected from vehicles, workshops, telecom sites and industrial backup power.",
-  "Electrical Scrap": "Electrical and electronic equipment holding mixed metals and components. Sourced from offices, switchgear, appliances and decommissioned installations.",
-  "Industrial Scrap": "Mixed metal offcuts, machinery and plant waste from production and maintenance. Collected from factories, fabrication yards, refineries and workshops.",
+  "E Waste": "Electrical and electronic equipment holding mixed metals and components. Sourced from offices, switchgear, appliances and decommissioned installations.",
+  "Stainless Steel": "Stainless steel scrap, including offcuts, sheet, pipe and plant equipment from production and maintenance. Collected from factories, fabrication yards, refineries and workshops.",
   "Demolition Scrap": "Structural steel, pipes and mixed metals from dismantled structures. Sourced from decommissioned plants, buildings, platforms and industrial demolition projects.",
-  "Plastics": "Industrial and post-consumer plastics, including battery casings, drums, pipes and packaging, sorted and recycled into reusable material. Sourced from industrial plants, workshops, battery recycling and project clearances.",
+  "Plastics & Rubber": "Plastic and rubber scrap, including battery casings, drums, pipes, packaging and tyres, sorted and recycled into reusable material. Sourced from industrial plants, workshops, battery recycling and project clearances.",
 };
 
 export const PRODUCTS = [
   {
     title: "Lead Ingots & Alloys",
     items: ["Pure Lead ingots", "Lead alloy ingots", "Custom lead alloys"],
-    href: "/our-products",
+    href: "/#products-we-produce",
   },
   {
     title: "Aluminium Ingots & Alloys",
     items: ["6063", "AK5M2 / ADC12", "3105 / AC4B", "Custom alloys"],
-    href: "/our-products",
+    href: "/#products-we-produce",
   },
   {
     title: "Copper Ingots",
     items: ["Custom copper products"],
-    href: "/our-products",
+    href: "/#products-we-produce",
   },
   {
     title: "Brass Ingots",
     items: ["Custom brass alloys"],
-    href: "/our-products",
+    href: "/#products-we-produce",
   },
   {
     title: "Zinc Ingots",
     items: ["Custom zinc alloys"],
-    href: "/our-products",
+    href: "/#products-we-produce",
   },
   {
     title: "Steel Billets",
     items: ["Steel recycling & manufacturing", "Samail Steel Plant"],
-    href: "/facilities/samail-2027",
-    future: true,
+    href: "/facilities/samail-steel",
   },
 ];
 
@@ -190,7 +189,7 @@ export const FACILITIES = [
   { name: "Sohar Industrial Hub", href: "/facilities/sohar" },
   { name: "Oman Yard Network", href: "/facilities/oman-yards" },
   { name: "UAE Facilities", href: "/facilities/uae" },
-  { name: "Samail Steel Project (2027)", href: "/facilities/samail-2027" },
+  { name: "Samail Steel Plant", href: "/facilities/samail-steel" },
 ];
 
 export const WHY = [

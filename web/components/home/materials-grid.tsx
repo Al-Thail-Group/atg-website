@@ -13,14 +13,14 @@ import { HOVER_TRANSITION, HoverPreviewOverlay, isPhone } from "./hover-preview"
 // session's scratchpad for the generation script.
 const MATERIAL_IMAGES: Partial<Record<string, string>> = {
   "Ferrous Scrap": "/materials/ferrous-scrap.png",
-  "Non-Ferrous Scrap": "/materials/non-ferrous-scrap.png",
+  "Non Ferrous Scrap": "/materials/non-ferrous-scrap.png",
   Cables: "/materials/cables.png",
   Motors: "/materials/motors.png",
   Batteries: "/materials/batteries.png",
-  "Electrical Scrap": "/materials/electrical-scrap.png",
-  "Industrial Scrap": "/materials/industrial-scrap.png",
+  "E Waste": "/materials/electrical-scrap.png",
+  "Stainless Steel": "/materials/stainless-steel-scrap.png",
   "Demolition Scrap": "/materials/demolition-scrap.png",
-  Plastics: "/materials/plastics.jpg",
+  "Plastics & Rubber": "/materials/plastics.jpg",
 };
 
 /**
@@ -120,7 +120,7 @@ export function MaterialsGrid() {
         <div className="mb-8 text-center">
           <Eyebrow size="2xl">Materials We Buy</Eyebrow>
           <p className="mx-auto max-w-2xl text-ink-soft">
-            We purchase approved ferrous and non-ferrous scrap from industrial,
+            We purchase approved ferrous and non ferrous scrap from industrial,
             commercial and other approved sources.
           </p>
         </div>

@@ -9,7 +9,7 @@
 export const DISMANTLING = {
   eyebrow: "Our Business",
   h1: "Dismantling / Demolition & Decommissioning",
-  lead: "Al Thail Group has been in the field of Demolition, Dismantling and Decommissioning since 2012. Al Thail Group has a team of professionals with expertise in dismantling, demolition, safety and risk management, and its operations are in compliance with the safety guidelines of OSHA and the HSE guidelines of regulators.",
+  lead: "Al Thail Group has been in the field of Demolition, Dismantling and Decommissioning since 2010. Al Thail Group has a team of professionals with expertise in dismantling, demolition, safety and risk management, and its operations are in compliance with the safety guidelines of OSHA and the HSE guidelines of regulators.",
 
   overview: {
     title: "Dismantling / Demolition & Decommissioning",
@@ -64,7 +64,7 @@ export const DISMANTLING = {
   process: {
     title: "Process",
     paragraphs: [
-      "As the Group's core business is scrap processing and recycling, there is synergy in the dismantling operations, whereby the dismantled remains, such as ferrous and non-ferrous metals, plastics, rubber and oils, are recycled into recyclates or reusable prime products with minimal impact on the environment and efficient utilisation of energy.",
+      "As the Group's core business is scrap processing and recycling, there is synergy in the dismantling operations, whereby the dismantled remains, such as ferrous and non ferrous metals, plastics, rubber and oils, are recycled into recyclates or reusable prime products with minimal impact on the environment and efficient utilisation of energy.",
       "Al Thail Group adheres to sustainability standards, ensuring minimal environmental impact with high priority to safety, quality and accountability.",
       "Al Thail Group has evolved its own Standard Operating Procedure (SOP), in which compliance with the safety standards and guidelines of regulatory authorities is given primary importance.",
     ],
@@ -133,7 +133,6 @@ export const DISMANTLING = {
       { client: "Oman Telecommunications Company", work: "Telecommunication distribution network dismantling", country: "Oman" },
       { client: "Oman Electricity Transmission Company (OETC)", work: "Overhead distribution network and transformer dismantling", country: "Oman" },
       { client: "Petrofac E & C Oman LLC", work: "Overhead distribution network and transformer dismantling", country: "Oman" },
-      { client: "Oman Electricity Transmission Company (OETC)", work: "Overhead distribution network and transformer dismantling", country: "Oman" },
       { client: "Oman Mining Company", work: "Industrial and commercial structure dismantling", country: "Oman" },
     ],
   },

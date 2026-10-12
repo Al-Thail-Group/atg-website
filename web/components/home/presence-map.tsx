@@ -21,7 +21,7 @@ const pinIcon = L.divIcon({
 const LOCATIONS = [
   { label: "Muscat", plusCode: "H9H9+7GX", lat: 23.5782375, lng: 58.368859375 },
   { label: "Muscat", plusCode: "H9G6+74", lat: 23.5756875, lng: 58.3603125 },
-  { label: "Al Thail Jifnain Yard", plusCode: "F6CR+RF", lat: 23.4720625, lng: 58.2411875 },
+  { label: "Al Thail Misfah", plusCode: "F6CR+RF", lat: 23.4720625, lng: 58.2411875 },
   { label: "Al Thail Head Office", plusCode: "F67J+Q8", lat: 23.4644375, lng: 58.2308125 },
 ];
 

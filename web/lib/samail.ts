@@ -1,5 +1,5 @@
 /**
- * Copy for /facilities/samail-2027 (the route name is kept so existing links
+ * Copy for /facilities/samail-steel (the route name is kept so existing links
  * keep working). Written as an operating steel plant producing billets; no
  * capacities, technology or customer claims are stated until management
  * supplies them. Photos are not added yet.

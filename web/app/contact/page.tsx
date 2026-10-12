@@ -28,7 +28,7 @@ export default async function ContactPage({
   const { intent } = await searchParams;
   // Arrived from "Sell Your Scrap" / "Buy Our Product": the left column lists what we buy / what we make.
   const mode = intent === "sell" ? "sell" : intent === "buy" ? "buy" : "general";
-  const list = mode === "sell" ? { title: "Materials We Buy", items: MATERIALS } : mode === "buy" ? { title: "Our Products", items: PRODUCTS.filter((p) => !p.future).map((p) => p.title) } : null;
+  const list = mode === "sell" ? { title: "Materials We Buy", items: MATERIALS } : mode === "buy" ? { title: "Our Products", items: PRODUCTS.map((p) => p.title) } : null;
 
   // Heading follows the button the visitor came from.
   const heading = mode === "sell" ? CTAS.sell.label : mode === "buy" ? CTAS.buy.label : "Contact Us";

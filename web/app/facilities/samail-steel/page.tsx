@@ -8,13 +8,13 @@ import { ScrollLayer } from "../../about/scroll-layer";
 import "../../about/about.css";
 
 /**
- * /facilities/samail-2027: same layout, type and spacing as the other rebuilt pages
+ * /facilities/samail-steel: same layout, type and spacing as the other rebuilt pages
  * (about.css + ScrollLayer). The overview writes itself out automatically once
  * it is on screen (components/auto-type.tsx). Copy is in lib/samail.ts. No
  * photos yet.
  */
 
-const page = PAGE_MAP["facilities/samail-2027"];
+const page = PAGE_MAP["facilities/samail-steel"];
 
 export const metadata: Metadata = {
   title: page.h1,

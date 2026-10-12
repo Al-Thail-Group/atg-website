@@ -15,14 +15,14 @@ const OWN_ROUTE = new Set([
   "facilities/sohar",
   "facilities/oman-yards",
   "facilities/uae",
-  "facilities/samail-2027",
+  "facilities/samail-steel",
 ]);
 
 // Pages whose prototype outline (cards + note) has been removed.
-const HIDE_OUTLINE = new Set(["facilities/oman-yards", "facilities/uae", "facilities/samail-2027"]);
+const HIDE_OUTLINE = new Set(["facilities/oman-yards", "facilities/uae", "facilities/samail-steel"]);
 
 // Facilities pages: no "Our Facilities" label and no hero buttons.
-const PLAIN_HERO = new Set(["facilities/oman-yards", "facilities/uae", "facilities/samail-2027"]);
+const PLAIN_HERO = new Set(["facilities/oman-yards", "facilities/uae", "facilities/samail-steel"]);
 
 export function generateStaticParams() {
   return PAGES.filter((p) => !OWN_ROUTE.has(p.slug)).map((p) => ({

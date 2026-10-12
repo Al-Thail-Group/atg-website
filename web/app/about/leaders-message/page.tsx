@@ -10,8 +10,8 @@ const CHAIRMAN_MESSAGE = [
 ];
 
 const CEO_MESSAGE = [
-  "Al Thail began its humble journey with a single Trading Division. Al Thail Group is in the business of Trading in Ferrous and Nonferrous scraps for well over 25 years in Sultanate of Oman and UAE. Now we have built up an empire with 17 companies in the group operating in 3 countries.",
-  "Over the years the group metamorphosed into a major player in Oman’s industry sector, actively integrated with the economic progress of the Sultanate, with multiple businesses encompassing metal scrap trading & processing, Manufacturing & Recycling of Ferrous and Non-Ferrous metals, Transportation and logistics, construction with dismantling and decommissioning of commercial and industrial structures.",
+  "Al Thail began its humble journey with a single Trading Division. Al Thail Group is in the business of Trading in Ferrous and Non Ferrous scraps for over 27 years in Sultanate of Oman and UAE. Now we have built up an empire with 17 companies in the group operating in 3 countries.",
+  "Over the years the group metamorphosed into a major player in Oman’s industry sector, actively integrated with the economic progress of the Sultanate, with multiple businesses encompassing metal scrap trading & processing, Manufacturing & Recycling of Ferrous and Non Ferrous metals, Transportation and logistics, construction with dismantling and decommissioning of commercial and industrial structures.",
   "As a CEO I am glad that we could think differently and take up challenges with more enthusiasm. Our strong pillars are our team members with expertise in all fields and hard work remains the mantra behind our success.",
   "As a part of our vision, hopefully we will expand our activities in all GCC countries very shortly with all facilities.",
 ];
@@ -19,7 +19,7 @@ const CEO_MESSAGE = [
 const COO_MESSAGE = [
   "As a COO I am overwhelmed by the successful journey of our group. Al Thail carefully crafted its journey from single trading segment to the diversified business verticals. We always understand the intricacy of each business vertical and focus to collaborate to our existing one with better potential.",
   "I am proud that sustainability became an integral part of our vision where Sustainability always starts with individual to institution. Al Thail Group is striving at its best level to contribute to the sustainability and circular economy with its vision of recreation and recycling.",
-  "As a part of our vision, we are still reinventing recreation and recycling. We proudly launched our first recycling initiative “Used Lead Acid Battery recycling plant” in Sohar, Oman by targeting the scientific management of hazardous waste. Our Research and Development is still expanding and covers the various segments of waste management and recycling of Ferrous and Non-Ferrous metals in a sustainable way.",
+  "As a part of our vision, we are still reinventing recreation and recycling. We proudly launched our first recycling initiative “Used Lead Acid Battery recycling plant” in Sohar, Oman by targeting the scientific management of hazardous waste. Our Research and Development is still expanding and covers the various segments of waste management and recycling of Ferrous and Non Ferrous metals in a sustainable way.",
   "Being a human being, being a mother, we care, and we take the responsibility to cater to a sustainable and safer environment for our future generations. Thus, we always promise to save our mother nature and assure an efficient and responsible utilization of energy.",
   "Let us dream big and aim high to create a better earth for our future generations!",
 ];

@@ -30,7 +30,6 @@ export const NAV: NavItem[] = [
     children: [
       { label: "About Us", href: "/about" },
       { label: "Our Leaders Message", href: "/about/leaders-message" },
-      { label: "Our Team", href: "/about/our-team" },
     ],
   },
   {
@@ -51,24 +50,10 @@ export const NAV: NavItem[] = [
       { label: "Sohar Industrial Hub", href: "/facilities/sohar" },
       { label: "Oman Yard Network", href: "/facilities/oman-yards" },
       { label: "UAE", href: "/facilities/uae" },
-      { label: "Steel Industry", href: "/facilities/samail-2027" },
+      { label: "Steel Industry", href: "/facilities/samail-steel" },
     ],
   },
   { label: "Projects", href: "/projects" },
-  // Sustainability hidden from the nav for now — re-enable when ready.
-  // {
-  //   label: "Sustainability",
-  //   href: "/sustainability",
-  //   children: [
-  //     { label: "Environment", href: "/sustainability/environment" },
-  //     { label: "Social", href: "/sustainability/social" },
-  //     { label: "Governance", href: "/sustainability/governance" },
-  //     { label: "Our Impact", href: "/sustainability/our-impact" },
-  //     { label: "Oman Vision 2040", href: "/sustainability/oman-vision-2040" },
-  //   ],
-  // },
-  // Insights hidden from the nav for now — re-enable when ready.
-  // { label: "Insights", href: "/insights" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -92,7 +77,6 @@ export const FOOTER = {
     { label: "About Us", href: "/about" },
     { label: "Facilities", href: "/facilities/sohar" },
     { label: "Projects", href: "/projects" },
-    { label: "Sustainability", href: "/sustainability" },
     { label: "Contact", href: "/contact" },
   ],
   solutions: [

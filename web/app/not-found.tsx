@@ -10,7 +10,7 @@ export default function NotFound() {
         Page not found
       </h1>
       <p className="mx-auto mt-4 max-w-md text-ink-soft">
-        This page isn&apos;t part of the prototype walkthrough yet.
+        The page you are looking for doesn&apos;t exist or has moved.
       </p>
       <div className="mt-8 flex justify-center">
         <Button href="/">Back to home</Button>
