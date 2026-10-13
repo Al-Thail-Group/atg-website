@@ -1,5 +1,7 @@
 import type { NextConfig } from "next";
 
+
+
 /**
  * Old althailoman.com (WordPress) addresses, sent to their new home so links and
  * search results from the old site keep working once the domain points here.
@@ -33,6 +35,7 @@ const OLD_SITE_REDIRECTS: [string, string][] = [
 ];
 
 const nextConfig: NextConfig = {
+   output: "standalone", //Added by me before deployment
   async redirects() {
     // The scroll-driven About page used to be previewed at /about-new.
     // "Our Business" and "Facilities" are menus only (no page of their own).
