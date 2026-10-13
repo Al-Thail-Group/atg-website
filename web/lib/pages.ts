@@ -113,7 +113,7 @@ export const PAGES: PageOutline[] = [
         title: "Our presence — Oman & UAE",
         paragraphs: [
           "Al Thail's operating footprint is centred in Oman, with a wider UAE presence and a strategic GCC growth ambition.",
-          "Twelve locations across two countries. Oman: Head Office (Misfah), Misfah, Ghala, Madayn Sohar (Sohar Industrial Hub), Madayn Samail, Nizwa, Salalah and Duqm. UAE: Abu Dhabi, Sharjah and Dubai.",
+          "Twelve locations across two countries. Oman: Head Office (Misfah), Misfah, Ghala, Madayn Sohar (Non Ferrous Division), Sohar Industrial Hub, Madayn Samail (Ferrous Division), Nizwa, Salalah and Duqm. UAE: Abu Dhabi, Sharjah and Dubai.",
           "Sohar is a major industrial, recycling and manufacturing location.",
         ],
       },
@@ -262,7 +262,7 @@ export const PAGES: PageOutline[] = [
     lead: "A network built around access, recovery, processing and industrial value creation. Capabilities vary by location; each facility profile is presented according to its verified services, equipment, materials and operating status.",
     sections: [
       { title: "Interactive Oman & UAE map", note: "Marker categories + filter by service; verified pins only" },
-      { title: "Oman location directory", note: "Head Office · Misfah · Ghala · Madayn Sohar (Sohar Industrial Hub) · Madayn Samail · Nizwa · Salalah · Duqm" },
+      { title: "Oman location directory", note: "Head Office · Misfah · Ghala · Madayn Sohar (Non Ferrous Division) · Sohar Industrial Hub · Madayn Samail (Ferrous Division) · Nizwa · Salalah · Duqm" },
       { title: "Flagship: Sohar Industrial Hub" },
       { title: "Oman Yard Network" },
       { title: "UAE presence", note: "MANAGEMENT VERIFICATION REQUIRED" },
@@ -298,7 +298,7 @@ export const PAGES: PageOutline[] = [
     h1: "Our Oman Yard Network — Scrap Yards Across the Sultanate",
     lead: "Each yard plays a specific role within the wider resource-recovery ecosystem, with services and capabilities determined by its verified operating profile.",
     sections: [
-      { title: "Yard directory", note: "Misfah · Ghala · Madayn Sohar · Madayn Samail · Nizwa · Salalah · Duqm" },
+      { title: "Yard directory", note: "Misfah · Ghala · Madayn Sohar (Non Ferrous Division) · Madayn Samail (Ferrous Division) · Nizwa · Salalah · Duqm" },
       { title: "Standard facility page template", note: "Hero · Overview · Capabilities/Materials/Processing · Infrastructure · Quality · HSE · Logistics · Gallery · Location · CTA" },
       { title: "Per-yard verification", note: "The site must not publish a service list for a specific yard until management confirms it" },
     ],

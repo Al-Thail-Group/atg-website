@@ -24,9 +24,9 @@ const LOCATIONS: { label: string; plusCode?: string; lat: number; lng: number }[
   { label: "Al Thail Misfah", plusCode: "F6CR+RF", lat: 23.4720625, lng: 58.2411875 },
   { label: "Al Thail Head Office", plusCode: "F67J+Q8", lat: 23.4644375, lng: 58.2308125 },
   // Verified: 24°24'27.9"N 56°31'00.7"E (supplied by management).
-  { label: "Madayn Sohar", lat: 24.40775, lng: 56.516861 },
+  { label: "Madayn Sohar (Non Ferrous Division)", lat: 24.40775, lng: 56.516861 },
   // Verified: 23°16'13.9"N 58°07'23.1"E (supplied by management).
-  { label: "Madayn Samail", lat: 23.270528, lng: 58.123083 },
+  { label: "Madayn Samail (Ferrous Division)", lat: 23.270528, lng: 58.123083 },
   // Verified: 22°50'16.8"N 57°32'48.5"E (supplied by management).
   { label: "Nizwa", lat: 22.838000, lng: 57.546806 },
 ];

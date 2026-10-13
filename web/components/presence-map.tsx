@@ -5,7 +5,7 @@ import { GULF_MAP as M, OMAN_UAE_BORDER } from "@/lib/gulf-map";
 
 /**
  * Our presence: a dot-matrix map of the Gulf with Al Thail's locations lighting up one
- * by one, linked to the Sohar hub (Madayn Sohar) by drawn arcs, while the counter climbs.
+ * by one, linked to the Sohar Industrial Hub by drawn arcs, while the counter climbs.
  *
  * Locations marked `verified` use exact coordinates (from Google Plus Codes) and link to Google Maps.
  * The others are APPROXIMATE (town level), not linked, and need their Plus Codes from management.
@@ -25,9 +25,11 @@ export const LOCATIONS: Loc[] = [
   // Verified: 23°34'42.8"N 58°22'06.1"E (supplied by management).
   { name: "Ghala", lon: 58.368361, lat: 23.578556, verified: true },
   // Verified: 24°24'27.9"N 56°31'00.7"E (supplied by management).
-  { name: "Madayn Sohar", lon: 56.516861, lat: 24.40775, hub: true, verified: true },
+  { name: "Madayn Sohar (Non Ferrous Division)", lon: 56.516861, lat: 24.40775, verified: true },
+  // The flagship hub is at the same verified point (no separate coordinates supplied); it is the origin of the arcs.
+  { name: "Sohar Industrial Hub", lon: 56.516861, lat: 24.40775, hub: true, verified: true },
   // Verified: 23°16'13.9"N 58°07'23.1"E (supplied by management).
-  { name: "Madayn Samail", lon: 58.123083, lat: 23.270528, verified: true },
+  { name: "Madayn Samail (Ferrous Division)", lon: 58.123083, lat: 23.270528, verified: true },
   { name: "Salalah", lon: 54.09, lat: 17.02 },
   { name: "Duqm", lon: 57.71, lat: 19.67 },
   // Verified: 22°50'16.8"N 57°32'48.5"E (supplied by management).
