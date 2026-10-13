@@ -10,9 +10,9 @@ import { HOVER_TRANSITION, HoverPreviewOverlay, isPhone } from "./hover-preview"
 // without an entry here fall back to the "Photo pending" placeholder.
 const PRODUCT_IMAGES: Partial<Record<string, string>> = {
   "Lead Ingots & Alloys": "/products/lead-ingots-new.jpg",
-  "Aluminium Ingots & Alloys": "/products/aluminium-ingots-final.jpg",
-  "Copper Ingots": "/products/copper-ingots-new.jpg",
-  "Brass Ingots": "/products/brass-ingots-new.jpg",
+  "Aluminium Ingots & Alloys": "/products/aluminium-ingots-stack.jpg",
+  "Copper Ingots": "/products/copper-ingots-pallet.jpg",
+  "Brass Ingots": "/products/brass-ingots-real.jpg",
   "Zinc Ingots": "/products/zinc-ingots-new.jpg",
   "Steel Billets": "/products/steel-billets.jpg",
 };
