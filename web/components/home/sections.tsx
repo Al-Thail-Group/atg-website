@@ -44,8 +44,8 @@ export function Hero() {
       <Container className="relative grid w-full grid-cols-1 items-center gap-12 pb-16 pt-[128px] sm:pb-5 desk:grid-cols-[1.3fr_0.7fr] desk:pb-24 desk:pt-[193px]">
         <div className="min-w-0">
           <div className="relative">
-            {/* 50% white wash behind the headline block only, feathered at the edges; taller on phone and tablet so it also sits under the eyebrow line. */}
-            <div className="pointer-events-none absolute -inset-x-10 -inset-y-16 bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.5)_58%,transparent_85%)] desk:-inset-y-8 desk:bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.5)_45%,transparent_75%)]" />
+            {/* 50% white wash behind the headline block only, feathered at the edges; taller on phone and tablet so it also sits under the eyebrow line, with a mask on tablets that softens its top, bottom and right edges and keeps it full strength under the left side of the text. */}
+            <div className="pointer-events-none absolute -inset-x-10 -inset-y-16 bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.5)_58%,transparent_85%)] desk:-inset-y-8 desk:bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.5)_45%,transparent_75%)] sm:[mask-composite:intersect] sm:[mask-image:linear-gradient(to_bottom,transparent,#000_20%,#000_75%,transparent),linear-gradient(to_right,#000,#000_82%,transparent)] desk:[mask-image:none]" />
             <div className="relative">
   <h2 className="mb-3 text-[14px] font-black uppercase tracking-[0.14em] text-green sm:text-[18px] md:text-[clamp(1.5rem,2.7vw,2rem)] desk:text-[18px]">
                 {HERO.eyebrow}
