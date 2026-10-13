@@ -71,9 +71,10 @@ export default function NewsPage() {
                             <Image
                               src={img.src}
                               alt={img.alt}
+                              lang={img.lang === "English" ? "en" : "ar"}
                               width={978}
                               height={1600}
-                              sizes="(min-width: 860px) 45vw, 90vw"
+                              sizes="(min-width: 640px) 45vw, 90vw"
                               className="h-auto w-full transition-transform duration-500 ease-out hover:scale-105"
                             />
                           </div>

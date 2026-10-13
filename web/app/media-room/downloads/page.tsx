@@ -5,7 +5,7 @@ import { ScrollLayer } from "../../about/scroll-layer";
 import "../../about/about.css";
 
 export const metadata: Metadata = {
-  title: "Downloads — Company Brochures | Al Thail Group",
+  title: "Downloads — Company Brochures",
   description: "Download the Al Thail Group of Companies and Al Thail Metal Recycling company brochures, including the lead and plastic recycling brochure.",
 };
 

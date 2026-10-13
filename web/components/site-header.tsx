@@ -103,7 +103,9 @@ export function SiteHeader() {
         </button>
 
         <nav className="hidden min-w-0 items-center gap-1 xl:flex">
-          {NAV.map((item) => {
+          {NAV.map((item, i) => {
+            // The last dropdowns open to the left so their hidden panels never stick out past the right edge (that caused sideways page scroll).
+            const alignRight = i >= NAV.length - 2;
             const active =
               item.href === "/"
                 ? pathname === "/"
@@ -131,7 +133,7 @@ export function SiteHeader() {
                   );
                 })()}
                 {item.children ? (
-                  <div className="invisible absolute left-0 top-full w-64 rounded-card border border-line bg-surface p-2 opacity-0 shadow-lg transition-all group-has-[:focus-visible]:visible group-has-[:focus-visible]:opacity-100 group-hover:visible group-hover:opacity-100">
+                  <div className={`invisible absolute ${alignRight ? "right-0" : "left-0"} top-full w-64 rounded-card border border-line bg-surface p-2 opacity-0 shadow-lg transition-all group-has-[:focus-visible]:visible group-has-[:focus-visible]:opacity-100 group-hover:visible group-hover:opacity-100`}>
                     {item.children.map((c) => (
                       <Link
                         key={c.href}
@@ -166,7 +168,7 @@ export function SiteHeader() {
                 </Link>
               )}
               {item.children?.map((c) => (
-                <Link key={c.href} href={c.href} className="block px-5 py-1.5 text-[13px] font-semibold text-ink-soft hover:text-green">
+                <Link key={c.href} href={c.href} className="block px-5 py-2.5 text-[15px] font-semibold text-ink-soft hover:text-green md:text-base">
                   {c.label}
                 </Link>
               ))}

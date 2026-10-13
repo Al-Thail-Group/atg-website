@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 
 /**
@@ -127,33 +127,56 @@ function Ring() {
 }
 
 export function QualityPrinciplesDiagram() {
-  // Scale the ring so it fits the window height (header ~96px + a little air).
+  // Scale the ring to fit both the window height (header ~96px + a little air) and the width of its column.
   const [scale, setScale] = useState(1);
   const [open, setOpen] = useState(false);
+  const figureRef = useRef<HTMLElement>(null);
+  const triggerRef = useRef<HTMLDivElement>(null);
+  const closeRef = useRef<HTMLButtonElement>(null);
   useEffect(() => {
-    const fit = () => setScale(Math.min(1, Math.max(MIN_SCALE, (window.innerHeight - 160) / SIZE)));
+    const fit = () => {
+      const byHeight = Math.min(1, Math.max(MIN_SCALE, (window.innerHeight - 160) / SIZE));
+      const colWidth = figureRef.current?.clientWidth ?? Infinity;
+      setScale(Math.min(byHeight, (colWidth - 40) / SIZE));
+    };
     fit();
     window.addEventListener("resize", fit);
-    return () => window.removeEventListener("resize", fit);
+    const ro = figureRef.current ? new ResizeObserver(fit) : null;
+    if (figureRef.current) ro?.observe(figureRef.current);
+    return () => {
+      window.removeEventListener("resize", fit);
+      ro?.disconnect();
+    };
   }, []);
 
   useEffect(() => {
     if (!open) return;
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
+    const trigger = triggerRef.current;
+    closeRef.current?.focus();
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setOpen(false);
+      // The close button is the only control in the dialog: keep Tab from leaving it for the page behind.
+      if (e.key === "Tab") {
+        e.preventDefault();
+        closeRef.current?.focus();
+      }
+    };
     const prev = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     window.addEventListener("keydown", onKey);
     return () => {
       window.removeEventListener("keydown", onKey);
       document.body.style.overflow = prev;
+      trigger?.focus();
     };
   }, [open]);
 
   return (
-    <figure className="mt-16" aria-label="The seven quality management principles under ISO 9001:2015">
+    <figure ref={figureRef} className="mt-16" aria-label="The seven quality management principles under ISO 9001:2015">
       {/* Wide screens: ring, click to enlarge */}
       <div className="hidden lg:block">
         <div
+          ref={triggerRef}
           role="button"
           tabIndex={0}
           aria-label="Enlarge the seven quality management principles diagram"
@@ -178,6 +201,7 @@ export function QualityPrinciplesDiagram() {
           onClick={() => setOpen(false)}
         >
           <button
+            ref={closeRef}
             type="button"
             aria-label="Close"
             onClick={() => setOpen(false)}
@@ -193,7 +217,7 @@ export function QualityPrinciplesDiagram() {
       )}
 
       {/* Narrow screens: numbered list */}
-      <div className="lg:hidden">
+      <div className="lg:sr-only">
         <p className="text-xl font-extrabold leading-snug text-ink">
           7 Quality Management Principles Under <span className="whitespace-nowrap text-green">ISO 9001:2015</span>
         </p>
