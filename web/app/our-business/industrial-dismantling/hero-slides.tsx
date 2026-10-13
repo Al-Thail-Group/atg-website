@@ -3,11 +3,13 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 
-const DEFAULT_SLIDES = [1, 2, 3, 4].map((n) => `/dismantling-hero/slide-${n}.jpg`);
+const DEFAULT_SLIDES = [...[1, 2, 3].map((n) => `/dismantling-hero/slide-${n}.jpg`), "/dismantling-hero/slide-4-tanks.jpg"];
+// The new fourth photo is 4:3, so it is shifted down a little to keep the machine and the crew in the wide hero crop.
+const DEFAULT_POSITIONS = ["", "", "", "50% 68%"];
 const INTERVAL_MS = 3500;
 
 /** Hero background: the photos crossfade to the next one every 3.5 s, looping. */
-export function HeroSlides({ slides = DEFAULT_SLIDES, positions = [], sizes = "100vw" }: { slides?: string[]; positions?: string[]; sizes?: string }) {
+export function HeroSlides({ slides = DEFAULT_SLIDES, positions = DEFAULT_POSITIONS, sizes = "100vw" }: { slides?: string[]; positions?: string[]; sizes?: string }) {
   const [i, setI] = useState(0);
 
   useEffect(() => {
