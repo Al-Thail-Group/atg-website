@@ -21,19 +21,19 @@ export const LOCATIONS: Loc[] = [
   // Verified, Plus Code F67J+Q8 (Misfah As Safil).
   { name: "Al Thail Head Office", lon: 58.2308125, lat: 23.4644375, verified: true },
   // Verified, exact coordinates from Google Plus Codes F6CR+RF (same point as the home page map).
-  { name: "Misfah", lon: 58.2411875, lat: 23.4720625, verified: true },
+  { name: "Misfah Central Warehouse", lon: 58.2411875, lat: 23.4720625, verified: true },
   // Verified: 23°34'42.8"N 58°22'06.1"E (supplied by management).
   { name: "Ghala", lon: 58.368361, lat: 23.578556, verified: true },
-  // Verified: 24°24'27.9"N 56°31'00.7"E (supplied by management).
-  { name: "Madayn Sohar (Non Ferrous Division)", lon: 56.516861, lat: 24.40775, verified: true },
-  // The flagship hub is at the same verified point (no separate coordinates supplied); it is the origin of the arcs.
+  // Verified: 24°24'27.9"N 56°31'00.7"E (supplied by management). The flagship hub is at the same point
+  // (no separate coordinates supplied); it is the origin of the arcs.
   { name: "Sohar Industrial Hub", lon: 56.516861, lat: 24.40775, hub: true, verified: true },
+  { name: "Madayn Sohar (Non Ferrous Division)", lon: 56.516861, lat: 24.40775, verified: true },
   // Verified: 23°16'13.9"N 58°07'23.1"E (supplied by management).
   { name: "Madayn Samail (Ferrous Division)", lon: 58.123083, lat: 23.270528, verified: true },
-  { name: "Salalah", lon: 54.09, lat: 17.02 },
-  { name: "Duqm", lon: 57.71, lat: 19.67 },
   // Verified: 22°50'16.8"N 57°32'48.5"E (supplied by management).
   { name: "Nizwa", lon: 57.546806, lat: 22.838000, verified: true },
+  { name: "Salalah", lon: 54.09, lat: 17.02 },
+  { name: "Duqm", lon: 57.71, lat: 19.67 },
   { name: "UAE · Abu Dhabi", lon: 54.38, lat: 24.45, country: "UAE" },
   { name: "UAE · Sharjah", lon: 55.39, lat: 25.35, country: "UAE" },
   { name: "UAE · Dubai", lon: 55.27, lat: 25.2, country: "UAE" },

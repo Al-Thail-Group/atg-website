@@ -170,7 +170,7 @@ export const PRODUCTS = [
   },
   {
     title: "Steel Billets",
-    items: ["Steel recycling & manufacturing", "Samail Steel Plant"],
+    items: ["Steel recycling & manufacturing", "Madayn Samail (Ferrous Division)"],
     href: "/facilities/samail-steel",
   },
 ];
@@ -186,10 +186,10 @@ export const PRODUCT_DESCRIPTIONS: Record<string, string> = {
 };
 
 export const FACILITIES = [
-  { name: "Sohar Industrial Hub", href: "/facilities/sohar" },
+  { name: "Madayn Sohar (Non Ferrous Division)", href: "/facilities/sohar" },
   { name: "Oman Yard Network", href: "/facilities/oman-yards" },
   { name: "UAE Facilities", href: "/facilities/uae" },
-  { name: "Samail Steel Plant", href: "/facilities/samail-steel" },
+  { name: "Madayn Samail (Ferrous Division)", href: "/facilities/samail-steel" },
 ];
 
 export const WHY = [

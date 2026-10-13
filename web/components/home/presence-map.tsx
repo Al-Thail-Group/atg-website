@@ -21,7 +21,7 @@ const pinIcon = L.divIcon({
 const LOCATIONS: { label: string; plusCode?: string; lat: number; lng: number }[] = [
   { label: "Al Thail Ghala", plusCode: "H9H9+7GX", lat: 23.578556, lng: 58.368361 },
   { label: "Muscat", plusCode: "H9G6+74", lat: 23.5756875, lng: 58.3603125 },
-  { label: "Al Thail Misfah", plusCode: "F6CR+RF", lat: 23.4720625, lng: 58.2411875 },
+  { label: "Misfah Central Warehouse", plusCode: "F6CR+RF", lat: 23.4720625, lng: 58.2411875 },
   { label: "Al Thail Head Office", plusCode: "F67J+Q8", lat: 23.4644375, lng: 58.2308125 },
   // Verified: 24°24'27.9"N 56°31'00.7"E (supplied by management).
   { label: "Madayn Sohar (Non Ferrous Division)", lat: 24.40775, lng: 56.516861 },

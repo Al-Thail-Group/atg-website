@@ -113,7 +113,7 @@ export const PAGES: PageOutline[] = [
         title: "Our presence — Oman & UAE",
         paragraphs: [
           "Al Thail's operating footprint is centred in Oman, with a wider UAE presence and a strategic GCC growth ambition.",
-          "Twelve locations across two countries. Oman: Head Office (Misfah), Misfah, Ghala, Madayn Sohar (Non Ferrous Division), Sohar Industrial Hub, Madayn Samail (Ferrous Division), Nizwa, Salalah and Duqm. UAE: Abu Dhabi, Sharjah and Dubai.",
+          "Twelve locations across two countries. Oman: Head Office (Misfah), Misfah Central Warehouse, Ghala, Sohar Industrial Hub, Madayn Sohar (Non Ferrous Division), Madayn Samail (Ferrous Division), Nizwa, Salalah and Duqm. UAE: Abu Dhabi, Sharjah and Dubai.",
           "Sohar is a major industrial, recycling and manufacturing location.",
         ],
       },
@@ -262,14 +262,14 @@ export const PAGES: PageOutline[] = [
     lead: "A network built around access, recovery, processing and industrial value creation. Capabilities vary by location; each facility profile is presented according to its verified services, equipment, materials and operating status.",
     sections: [
       { title: "Interactive Oman & UAE map", note: "Marker categories + filter by service; verified pins only" },
-      { title: "Oman location directory", note: "Head Office · Misfah · Ghala · Madayn Sohar (Non Ferrous Division) · Sohar Industrial Hub · Madayn Samail (Ferrous Division) · Nizwa · Salalah · Duqm" },
-      { title: "Flagship: Sohar Industrial Hub" },
+      { title: "Oman location directory", note: "Head Office · Misfah Central Warehouse · Ghala · Sohar Industrial Hub · Madayn Sohar (Non Ferrous Division) · Madayn Samail (Ferrous Division) · Nizwa · Salalah · Duqm" },
+      { title: "Flagship: Madayn Sohar (Non Ferrous Division)" },
       { title: "Oman Yard Network" },
       { title: "UAE presence", note: "MANAGEMENT VERIFICATION REQUIRED" },
-      { title: "Samail Steel — recycling & manufacturing plant" },
+      { title: "Madayn Samail (Ferrous Division) — recycling & manufacturing plant" },
     ],
     ctas: [
-      { label: "View Sohar Industrial Hub", href: "/facilities/sohar" },
+      { label: "View Madayn Sohar (Non Ferrous Division)", href: "/facilities/sohar" },
       { label: "Contact the nearest facility", href: "/contact" },
     ],
   },
@@ -277,7 +277,7 @@ export const PAGES: PageOutline[] = [
     slug: "facilities/sohar",
     source: "file2.json — §7 & §8",
     eyebrow: "Our Facilities",
-    h1: "Sohar Industrial Hub — Metal Recycling & Manufacturing, Oman",
+    h1: "Madayn Sohar (Non Ferrous Division) — Metal Recycling & Manufacturing, Oman",
     lead: "A strategic industrial hub connecting material sourcing, processing, resource recovery, recycling and secondary metal manufacturing.",
     sections: [
       { title: "Facility overview" },
@@ -298,7 +298,7 @@ export const PAGES: PageOutline[] = [
     h1: "Our Oman Yard Network — Scrap Yards Across the Sultanate",
     lead: "Each yard plays a specific role within the wider resource-recovery ecosystem, with services and capabilities determined by its verified operating profile.",
     sections: [
-      { title: "Yard directory", note: "Misfah · Ghala · Madayn Sohar (Non Ferrous Division) · Madayn Samail (Ferrous Division) · Nizwa · Salalah · Duqm" },
+      { title: "Yard directory", note: "Misfah Central Warehouse · Ghala · Madayn Sohar (Non Ferrous Division) · Madayn Samail (Ferrous Division) · Nizwa · Salalah · Duqm" },
       { title: "Standard facility page template", note: "Hero · Overview · Capabilities/Materials/Processing · Infrastructure · Quality · HSE · Logistics · Gallery · Location · CTA" },
       { title: "Per-yard verification", note: "The site must not publish a service list for a specific yard until management confirms it" },
     ],
@@ -322,8 +322,8 @@ export const PAGES: PageOutline[] = [
     slug: "facilities/samail-steel",
     source: "file2.json — §11",
     eyebrow: "Our Facilities",
-    h1: "Samail Steel — Recycling & Manufacturing, Oman",
-    lead: "Samail Steel is Al Thail's steel recycling and manufacturing plant in Oman, turning recovered ferrous scrap into steel billets.",
+    h1: "Madayn Samail (Ferrous Division) — Recycling & Manufacturing, Oman",
+    lead: "Madayn Samail (Ferrous Division) is Al Thail's steel recycling and manufacturing plant in Oman, turning recovered ferrous scrap into steel billets.",
     sections: [
       { title: "Plant overview & status" },
       { title: "Location · Technology · Feedstock · Processing" },
