@@ -5,6 +5,7 @@ import { SiteHeader } from "@/components/site-header";
 import { MouseGlow } from "@/components/mouse-glow";
 import { SiteFooter } from "@/components/site-footer";
 import { BrandLoader } from "@/components/loader/brand-loader";
+import { ORGANIZATION_JSONLD, SITE_NAME, SITE_URL } from "@/lib/seo";
 
 const raleway = Raleway({
   variable: "--font-raleway",
@@ -14,7 +15,7 @@ const raleway = Raleway({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://althailgroup.example"),
+  metadataBase: new URL(SITE_URL),
   title: {
     default:
       "Al Thail Group | Scrap Metal Dealers & Metal Recycling Company in Oman",
@@ -22,7 +23,16 @@ export const metadata: Metadata = {
   },
   description:
     "Al Thail Group is a scrap metal trading and metal recycling company in Oman. We buy ferrous and non ferrous scrap, recycle steel, copper, aluminium and lead, make metal ingots, and provide industrial dismantling and decommissioning in Oman and the UAE.",
-  robots: { index: false, follow: false }, // prototype — not for indexing
+  // Each page's canonical URL is its own path on metadataBase.
+  alternates: { canonical: "./" },
+  robots: { index: true, follow: true },
+  openGraph: {
+    type: "website",
+    siteName: SITE_NAME,
+    locale: "en_OM",
+    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Al Thail Group of Companies" }],
+  },
+  twitter: { card: "summary_large_image", images: ["/og-image.jpg"] },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -44,6 +54,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         />
       </head>
       <body className="flex min-h-full flex-col bg-bg text-ink">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(ORGANIZATION_JSONLD) }}
+        />
         <BrandLoader />
         <MouseGlow />
         <SiteHeader />
