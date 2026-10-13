@@ -99,8 +99,8 @@ export const LIFECYCLE = [
   "Inspect",
   "Sort",
   "Process",
-  "Refine",
   "Recycle & Manufacture",
+  "Refine",
   "Quality control",
   "Industrial supply",
 ];
