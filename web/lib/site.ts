@@ -31,6 +31,8 @@ export const NAV: NavItem[] = [
       { label: "About Us", href: "/about" },
       { label: "Our Leaders Message", href: "/about/leaders-message" },
       { label: "Our Team", href: "/about/our-team" },
+      { label: "Vision and Mission", href: "/about/vision-mission" },
+      { label: "Recognitions", href: "/about/recognitions" },
     ],
   },
   {
@@ -44,6 +46,17 @@ export const NAV: NavItem[] = [
     ],
   },
   {
+    label: "Our Commitments",
+    href: "/our-commitment",
+    menuOnly: true,
+    children: [
+      { label: "HSE", href: "/our-commitment/hse" },
+      { label: "Quality Policy", href: "/our-commitment/quality-policy" },
+      { label: "Code of Ethics & Conduct", href: "/our-commitment/code-of-ethics" },
+    ],
+  },
+  { label: "Projects", href: "/projects" },
+  {
     label: "Facilities",
     href: "/facilities",
     menuOnly: true,
@@ -54,8 +67,16 @@ export const NAV: NavItem[] = [
       { label: "Steel Industry", href: "/facilities/samail-steel" },
     ],
   },
-  { label: "Projects", href: "/projects" },
-  { label: "Contact", href: "/contact" },
+  {
+    label: "Media Room",
+    href: "/media-room",
+    menuOnly: true,
+    children: [
+      { label: "News", href: "/media-room/news" },
+      { label: "Downloads", href: "/media-room/downloads" },
+    ],
+  },
+  { label: "Contact Us", href: "/contact" },
 ];
 
 export type Cta = { label: string; href: string };

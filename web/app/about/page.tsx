@@ -74,14 +74,12 @@ const SHOW_GROUP = false;
 
 export default function AboutPage() {
   const page = PAGE_MAP["about"];
-  const [who, stand, story, vmv, , presence, , esg, , group] =
+  const [who, stand, story, , , presence, , esg, , group] =
     page.sections;
   const [h1Lead, h1Accent] =
     page.h1Accent && page.h1.endsWith(page.h1Accent)
       ? [page.h1.slice(0, -page.h1Accent.length).trimEnd(), page.h1Accent]
       : [page.h1, ""];
-  const vmvStatements = (vmv.items ?? []).slice(0, 2);
-  const vmvValues = (vmv.items ?? []).slice(2);
 
   return (
     <>
@@ -225,35 +223,7 @@ export default function AboutPage() {
               <div className="an-onimg__scrim" />
             </div>
           </div>
-        <section
-          data-an-chapter
-          data-sc-act="flow"
-          aria-labelledby="an-vmv"
-          className="an-onimg py-20 sm:py-28"
-        >
-          <div className="an-wrap">
-            <h2 id="an-vmv" className="an-h2">
-              Vision &amp; Mission
-            </h2>
-            <dl data-sc-in data-sc-stagger="80" className="an-values an-vm">
-              {vmvStatements.map((it) => (
-                <div key={it.label} className="an-card">
-                  <dt>{it.label}</dt>
-                  <dd>{it.text}</dd>
-                </div>
-              ))}
-            </dl>
-            <h2 className="an-h2 an-vmv-values mt-16">Values</h2>
-            <dl data-sc-in data-sc-stagger="80" className="an-values">
-              {vmvValues.map((it) => (
-                <div key={it.label} className="an-card">
-                  <dt>{it.label}</dt>
-                  <dd>{it.text}</dd>
-                </div>
-              ))}
-            </dl>
-          </div>
-        </section>
+        {/* Vision, Mission & Values now live on /about/vision-mission. */}
 
         {/* Existing component, unchanged, normal flow */}
         <WhyAlThail />

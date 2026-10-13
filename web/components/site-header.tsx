@@ -10,11 +10,18 @@ import { Container } from "./ui";
 // These pages get their white background as soon as scrolling starts, not after their first section has passed.
 const SCROLL_BG_PATHS = [
   "/",
+  "/about/vision-mission",
+  "/about/recognitions",
   "/about/leaders-message",
   "/about/our-team",
   "/our-business/industrial-dismantling",
   "/our-business/metal-recycling-manufacturing",
   "/our-business/scrap-trading-processing",
+  "/our-commitment/hse",
+  "/our-commitment/quality-policy",
+  "/our-commitment/code-of-ethics",
+  "/media-room/news",
+  "/media-room/downloads",
 ];
 
 export function SiteHeader() {
@@ -72,14 +79,14 @@ export function SiteHeader() {
             alt="Al Thail Group of Companies"
             width={86}
             height={86}
-            className="size-[60px] object-contain sm:size-[86px]"
+            className="size-[60px] object-contain sm:size-[86px] md:size-[92px] xl:size-[86px]"
             priority
           />
           <span className="flex flex-col leading-tight">
-            <span className={`text-[20px] font-extrabold uppercase tracking-tight transition-colors duration-300 sm:text-[28px] ${light ? "text-white" : "text-ink"}`}>
+            <span className={`text-[20px] font-extrabold uppercase tracking-tight transition-colors duration-300 sm:text-[28px] md:text-[clamp(34px,3.8vw,42px)] xl:text-[28px] ${light ? "text-white" : "text-ink"}`}>
               Al Thail
             </span>
-            <span className={`text-[14px] ${isHome ? "font-extrabold" : "font-bold"} tracking-[0.08em] transition-colors duration-300 sm:text-[22px] sm:tracking-[0.14em] ${light ? "text-white" : isHome ? "text-black [-webkit-text-stroke:0.6px_#000]" : "text-[#1f6a14] [-webkit-text-stroke:0.6px_#144a03] sm:text-green-bright"}`}>
+            <span className={`text-[14px] font-bold tracking-[0.08em] transition-colors duration-300 sm:text-[22px] md:text-[clamp(27px,3vw,33px)] xl:text-[22px] sm:tracking-[0.14em] ${light ? "text-white" : "text-[#1f6a14] [-webkit-text-stroke:0.6px_#144a03] sm:text-green-bright"}`}>
               Group of Companies
             </span>
           </span>
@@ -90,9 +97,9 @@ export function SiteHeader() {
           aria-label={menuOpen ? "Close menu" : "Open menu"}
           aria-expanded={menuOpen}
           onClick={() => setMenuPath(menuOpen ? null : pathname)}
-          className={`inline-flex size-11 items-center justify-center rounded-md transition-colors duration-300 xl:hidden ${light ? "text-white" : "text-ink"}`}
+          className={`inline-flex size-11 items-center justify-center rounded-md transition-colors duration-300 md:size-[clamp(3.5rem,6vw,4.5rem)] xl:hidden ${light ? "text-white" : "text-ink"}`}
         >
-          <span aria-hidden className="text-2xl leading-none">{menuOpen ? "✕" : "☰"}</span>
+          <span aria-hidden className="text-2xl leading-none md:text-[clamp(2.25rem,4vw,3rem)]">{menuOpen ? "✕" : "☰"}</span>
         </button>
 
         <nav className="hidden min-w-0 items-center gap-1 xl:flex">
@@ -104,7 +111,7 @@ export function SiteHeader() {
             return (
               <div key={item.href} className="group relative">
                 {(() => {
-                  const cls = `inline-flex items-center gap-1 rounded px-2.5 py-2 text-[14.5px] font-extrabold uppercase tracking-[0.04em] transition-colors ${
+                  const cls = `inline-flex items-center gap-1 whitespace-nowrap rounded px-1.5 py-2 text-[12.5px] font-extrabold uppercase tracking-[0.03em] transition-colors 2xl:px-2.5 2xl:text-[14.5px] 2xl:tracking-[0.04em] ${
                     active ? (light ? "text-white" : "text-green") : light ? "text-white hover:text-white/80" : "text-black hover:text-green"
                   }`;
                   const inner = (
