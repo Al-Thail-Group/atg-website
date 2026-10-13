@@ -61,10 +61,9 @@ export const NAV: NavItem[] = [
     href: "/facilities",
     menuOnly: true,
     children: [
-      { label: "Sohar Industrial Hub", href: "/facilities/sohar" },
-      { label: "Oman Yard Network", href: "/facilities/oman-yards" },
-      { label: "UAE", href: "/facilities/uae" },
-      { label: "Steel Industry", href: "/facilities/samail-steel" },
+      { label: "Madayn Sohar (Non Ferrous Division)", href: "/facilities/sohar" },
+      // Oman Yard Network (/facilities/oman-yards) and UAE (/facilities/uae) are hidden from the menu for now; the pages still exist.
+      { label: "Madayn Samail (Ferrous Division)", href: "/facilities/samail-steel" },
     ],
   },
   {

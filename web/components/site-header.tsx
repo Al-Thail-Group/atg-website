@@ -133,7 +133,7 @@ export function SiteHeader() {
                   );
                 })()}
                 {item.children ? (
-                  <div className={`invisible absolute ${alignRight ? "right-0" : "left-0"} top-full w-64 rounded-card border border-line bg-surface p-2 opacity-0 shadow-lg transition-all group-has-[:focus-visible]:visible group-has-[:focus-visible]:opacity-100 group-hover:visible group-hover:opacity-100`}>
+                  <div className={`invisible absolute ${alignRight ? "right-0" : "left-0"} top-full w-max min-w-64 max-w-[22rem] rounded-card border border-line bg-surface p-2 opacity-0 shadow-lg transition-all group-has-[:focus-visible]:visible group-has-[:focus-visible]:opacity-100 group-hover:visible group-hover:opacity-100`}>
                     {item.children.map((c) => (
                       <Link
                         key={c.href}
