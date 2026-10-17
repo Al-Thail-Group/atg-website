@@ -89,5 +89,37 @@ export async function POST(req: Request) {
       { status: 502 },
     );
   }
+
+  // Automatic acknowledgement to the visitor. A failure here must not turn a delivered enquiry into an error.
+  try {
+    const ack = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
+      body: JSON.stringify({
+        from: process.env.CONTACT_AUTOREPLY_FROM || "Al Thail Group <autoreply@althailoman.com>",
+        to: [email],
+        subject: "Thank you for your enquiry",
+        html: `<p>Dear Customer,</p>
+<p>Thank you for your enquiry regarding our goods and services. We appreciate your interest in our company.</p>
+<p>Your request has been forwarded to our team for review, and we will contact you shortly.</p>
+<p>Regards,<br>Al Thail Group</p>
+<p><i>This is an automated message. Please do not reply to this email.</i></p>`,
+        text: `Dear Customer,
+
+Thank you for your enquiry regarding our goods and services. We appreciate your interest in our company.
+
+Your request has been forwarded to our team for review, and we will contact you shortly.
+
+Regards,
+Al Thail Group
+
+This is an automated message. Please do not reply to this email.`,
+      }),
+    });
+    if (!ack.ok) console.error("Contact form: auto-reply error", ack.status, await ack.text());
+  } catch (err) {
+    console.error("Contact form: auto-reply failed", err);
+  }
+
   return NextResponse.json({ ok: true });
 }
