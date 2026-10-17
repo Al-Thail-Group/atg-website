@@ -4,6 +4,7 @@ import { PAGE_MAP } from "@/lib/pages";
 import { Container } from "@/components/ui";
 import { ContactForm } from "@/components/contact-form";
 import { MATERIALS, PRODUCTS } from "@/lib/home";
+import { DISMANTLING } from "@/lib/dismantling";
 import { CTAS } from "@/lib/site";
 import { ScrollLayer } from "../about/scroll-layer";
 import "../about/about.css";
@@ -28,11 +29,11 @@ export default async function ContactPage({
 }) {
   const { intent } = await searchParams;
   // Arrived from "Sell Your Scrap" / "Buy Our Product": the left column lists what we buy / what we make.
-  const mode = intent === "sell" ? "sell" : intent === "buy" ? "buy" : "general";
-  const list = mode === "sell" ? { title: "Materials We Buy", items: MATERIALS } : mode === "buy" ? { title: "Buy Our Products", items: PRODUCTS.map((p) => p.title) } : null;
+  const mode = intent === "sell" ? "sell" : intent === "buy" ? "buy" : intent === "project" ? "project" : "general";
+  const list = mode === "sell" ? { title: "Materials We Buy", items: MATERIALS } : mode === "buy" ? { title: "Buy Our Products", items: PRODUCTS.map((p) => p.title) } : mode === "project" ? { title: "Project Scope", lead: DISMANTLING.scope.lead, items: DISMANTLING.scope.items.slice(0, 6) } : null;
 
   // Heading follows the button the visitor came from.
-  const heading = mode === "sell" ? CTAS.sell.label : mode === "buy" ? CTAS.buy.label : "Contact Us";
+  const heading = mode === "sell" ? CTAS.sell.label : mode === "buy" ? CTAS.buy.label : mode === "project" ? "Start a Project" : "Contact Us";
 
   return (
     <>
@@ -57,8 +58,8 @@ export default async function ContactPage({
             data-sc-act="flow"
             className="an-hero an-hero--top an-hero--compact an-hero--tight relative overflow-hidden text-black"
           >
-            <div className="an-wrap relative text-center">
-              {/* On phones the Sell/Buy heading is hidden visually when the list is shown (kept for screen readers). */}
+            <div className={mode === "general" ? "relative grid w-full gap-6 px-3 text-center lg:grid-cols-[2fr_1fr] lg:gap-10" : "an-wrap relative text-center"}>
+              {/* Contact Us is centred over the form column (same grid as the form below). */}
               <h1 className={`an-h1 mx-auto ${list ? "max-lg:sr-only" : ""}`}>{heading}</h1>
             </div>
           </section>
@@ -73,6 +74,7 @@ export default async function ContactPage({
                 {list ? (
                   <aside className="lg:pr-6">
                     <h3 className="mb-4 text-center text-lg font-extrabold uppercase tracking-[0.1em] text-black lg:text-left">{list.title}</h3>
+                    {"lead" in list ? <p className="mb-4 text-base font-semibold text-black">{list.lead}</p> : null}
                     <ul className="text-base font-semibold text-black max-lg:columns-2 max-lg:gap-x-4 lg:space-y-2">
                       {list.items.map((it) => (
                         <li key={it} className="flex gap-2 max-lg:mb-2 max-lg:break-inside-avoid">
@@ -91,7 +93,7 @@ export default async function ContactPage({
                     </p>
                   </aside>
                 ) : null}
-                <ContactForm defaultSubject={mode === "sell" ? "Sell Scrap" : mode === "buy" ? "Buy Products" : ""} />
+                <ContactForm defaultSubject={mode === "sell" ? "Sell Scrap" : mode === "buy" ? "Buy Products" : mode === "project" ? "Start Project" : ""} />
               </div>
             </Container>
           </section>

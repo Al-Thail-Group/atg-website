@@ -10,7 +10,6 @@ const PAGES: { path: string; priority: number }[] = [
   { path: "/about", priority: 0.9 },
   { path: "/about/vision-mission", priority: 0.6 },
   { path: "/about/leaders-message", priority: 0.5 },
-  { path: "/about/our-team", priority: 0.5 },
   { path: "/about/recognitions", priority: 0.6 },
   { path: "/our-business/scrap-trading-processing", priority: 0.9 },
   { path: "/our-business/metal-recycling-manufacturing", priority: 0.9 },

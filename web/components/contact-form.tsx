@@ -18,6 +18,7 @@ function SubjectSelect({ defaultValue = "" }: { defaultValue?: string }) {
   const [value, setValue] = useState(defaultValue);
   const [active, setActive] = useState(0);
   const root = useRef<HTMLDivElement>(null);
+  const hidden = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
     if (!open) return;
@@ -30,6 +31,7 @@ function SubjectSelect({ defaultValue = "" }: { defaultValue?: string }) {
 
   function choose(i: number) {
     setValue(SUBJECTS[i]);
+    hidden.current?.setCustomValidity("");
     setOpen(false);
   }
 
@@ -56,10 +58,11 @@ function SubjectSelect({ defaultValue = "" }: { defaultValue?: string }) {
       <div className="relative w-56 sm:w-72">
       {/* Invisible required input so the browser blocks submit until a subject is chosen. */}
       <input
+        ref={hidden}
         name="subject"
         value={value}
         required
-        readOnly
+        onChange={() => {}}
         tabIndex={-1}
         aria-hidden
         onFocus={() => setOpen(true)}
@@ -141,7 +144,16 @@ export function ContactForm({ defaultSubject = "" }: { defaultSubject?: string }
   }
 
   return (
-    <form onSubmit={onSubmit} className="grid gap-4">
+    <form
+      onSubmit={onSubmit}
+      // One message for every empty required field; cleared on typing so the field can validate again.
+      onInvalidCapture={(e) => {
+        const el = e.target as HTMLInputElement;
+        if (el.validity.valueMissing) el.setCustomValidity("Please fill in all fields");
+      }}
+      onInput={(e) => (e.target as HTMLInputElement).setCustomValidity("")}
+      className="grid gap-4"
+    >
       <div className="grid gap-4 sm:grid-cols-2">
         <label className={label}>
           Your Name<span aria-hidden className="text-red-700"> *</span>

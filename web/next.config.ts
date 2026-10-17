@@ -13,7 +13,7 @@ const OLD_SITE_REDIRECTS: [string, string][] = [
   ["/our-companies", "/about"],
   ["/clientele", "/about"],
   ["/recognitions", "/about/recognitions"],
-  ["/our-team", "/about/our-team"],
+  ["/our-team", "/about"],
   ["/messages", "/about/leaders-message"],
   ["/hse", "/our-commitment/hse"],
   ["/quality-policy", "/our-commitment/quality-policy"],

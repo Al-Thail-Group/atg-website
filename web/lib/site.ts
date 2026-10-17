@@ -30,7 +30,6 @@ export const NAV: NavItem[] = [
     children: [
       { label: "About Us", href: "/about" },
       { label: "Our Leaders Message", href: "/about/leaders-message" },
-      { label: "Our Team", href: "/about/our-team" },
       { label: "Vision and Mission", href: "/about/vision-mission" },
       { label: "Recognitions", href: "/about/recognitions" },
     ],
@@ -87,7 +86,7 @@ export const CTAS = {
   sell: { label: "Sell Your Scrap", href: "/contact?intent=sell" },
   buy: { label: "Buy Our Product", href: "/contact?intent=buy" },
   project: { label: "Start an Industrial Project", href: "/contact/start-a-project" },
-  projects: { label: "Our Projects", href: "/projects" },
+  projects: { label: "Start a Project", href: "/contact?intent=project" },
   quote: { label: "Get a Quote", href: "/contact" },
 } as const satisfies Record<string, Cta>;
 
@@ -110,5 +109,6 @@ export const FOOTER = {
   // Privacy Policy / Cookie Policy / Terms of Use / Disclaimer — add once drafted.
   legal: [] as { label: string; href: string }[],
   contactLine: "Misfah, Muscat, Sultanate of Oman",
-  email:"Email : info@althailoman.com"
+  email:"Email : info@althailoman.com",
+  email2: "recycling@althailoman.com",
 };

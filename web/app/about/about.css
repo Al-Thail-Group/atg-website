@@ -523,7 +523,6 @@ html:has([data-about-new]) body {
 /* Short green bold line under a section heading. */
 .an-subtag { margin-top: 0.5rem; font-size: clamp(1.1rem, 2vw, 1.5rem); font-weight: 800; color: var(--color-green); }
 
-/* Our Team: photo takes two thirds of the row, the Chairman's message the right third. */
 @media (min-width: 860px) {
   .an-split--photo .an-quote { font-size: clamp(1rem, 1.25vw, 1.15rem); line-height: 1.6; }
 }

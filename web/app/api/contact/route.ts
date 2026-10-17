@@ -49,7 +49,7 @@ export async function POST(req: Request) {
 
   if (!name || !company || !subject || !message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     return NextResponse.json(
-      { error: "Please fill in your name, a valid email, your company, a subject and a message." },
+      { error: "Please fill in all fields" },
       { status: 400 },
     );
   }

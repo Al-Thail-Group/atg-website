@@ -44,8 +44,6 @@ export const DISMANTLING = {
       "Industrial and commercial structures",
       "Diesel and petrol storage plants",
       "Overhead distribution network",
-      "Telecommunication distribution network",
-      "Transformers: oil filled, dry type, pole mount, pad mount and substation units",
       "Electrical Substations",
       // Added from the services list. Left out as already covered by the items above:
       // Industrial Plant Dismantling, Industrial Demolition, Commercial Demolition, Structural Dismantling.
@@ -60,8 +58,11 @@ export const DISMANTLING = {
       "Post-dismantling recovery",
       "Oilfield scrap removal",
       "Refinery scrap removal",
-      "Factory clearance",
       "Site accommodation units and heavy equipment rental for project sites",
+      "Telecommunication distribution network",
+      "Transformers: oil filled, dry type, pole mount, pad mount and substation units",
+      "Factory clearance",
+      "Ship breaking",
     ],
   },
 

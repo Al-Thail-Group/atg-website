@@ -35,6 +35,7 @@ export function SiteFooter() {
           </h3>
           <p className="text-sm font-bold">{FOOTER.contactLine}</p>
           <p className="mt-2 text-sm font-bold">{FOOTER.email}</p>
+          <p className="text-sm font-bold">{FOOTER.email2}</p>
           {/* Social links (LinkedIn / X / YouTube) hidden until the accounts are ready. */}
         </div>
 
