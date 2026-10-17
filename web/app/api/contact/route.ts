@@ -1,8 +1,8 @@
 import { NextResponse } from "next/server";
 
 /**
- * POST /api/contact: emails the enquiry to CONTACT_TO through Resend
- * (https://resend.com, free tier). Env: RESEND_API_KEY, CONTACT_TO, CONTACT_FROM.
+ * POST /api/contact: emails the enquiry to CONTACT_TO_SCRAP_PROJECT through Resend
+ * (https://resend.com, free tier). Env: RESEND_API_KEY, CONTACT_TO_SCRAP_PROJECT, CONTACT_FROM.
  */
 
 const SUBJECTS = [
@@ -55,12 +55,12 @@ export async function POST(req: Request) {
   }
 
   const key = process.env.RESEND_API_KEY;
-  // Buy Products enquiries go to their own mailbox; Sell Scrap and Start Project use CONTACT_TO.
+  // Buy Products enquiries go to their own mailbox; Sell Scrap and Start Project use CONTACT_TO_SCRAP_PROJECT.
   const to =
     (subject === "Buy Products" ? process.env.CONTACT_TO_PRODUCTS : undefined) ||
-    process.env.CONTACT_TO;
+    process.env.CONTACT_TO_SCRAP_PROJECT;
   if (!key || !to) {
-    console.error("Contact form: RESEND_API_KEY or CONTACT_TO is not set.");
+    console.error("Contact form: RESEND_API_KEY or CONTACT_TO_SCRAP_PROJECT is not set.");
     return NextResponse.json({ error: "The contact form is not available right now." }, { status: 500 });
   }
 
