@@ -77,13 +77,16 @@ export function Hero() {
       </Container>
       {/* Phone and tablet: green buttons at the bottom of the hero, below the text. Desktop uses the row inside the text column. */}
       <Container className="relative mt-auto pb-10 sm:mt-0 desk:hidden">
-        <div className="flex gap-2 sm:gap-3 md:gap-[clamp(1rem,2vw,1.5rem)]">
-          <Link href={CTAS.sell.href} className="btn-gradient btn-hover-glow text-white inline-flex items-center rounded-md px-3 py-3 text-[12px] font-bold uppercase tracking-[0.04em] transition-all duration-500 ease-out sm:px-5 sm:text-sm sm:tracking-[0.06em] md:px-[clamp(2rem,4vw,3rem)] md:py-[clamp(1rem,1.8vw,1.5rem)] md:text-[clamp(1.1rem,2.2vw,1.5rem)]">
-            {CTAS.sell.label}
-          </Link>
-          <Link href={CTAS.buy.href} className="btn-gradient btn-hover-glow text-white inline-flex items-center rounded-md px-3 py-3 text-[12px] font-bold uppercase tracking-[0.04em] transition-all duration-500 ease-out sm:px-5 sm:text-sm sm:tracking-[0.06em] md:px-[clamp(2rem,4vw,3rem)] md:py-[clamp(1rem,1.8vw,1.5rem)] md:text-[clamp(1.1rem,2.2vw,1.5rem)]">
-            {CTAS.buy.label}
-          </Link>
+        <div className="flex flex-nowrap gap-1.5 sm:flex-wrap sm:gap-3 md:gap-[clamp(0.75rem,1.5vw,1.25rem)]">
+          {[CTAS.sell, CTAS.buy, CTAS.projects].map((c) => (
+            <Link
+              key={c.href}
+              href={c.href}
+              className="btn-gradient btn-hover-glow inline-flex min-w-0 flex-1 items-center justify-center rounded-md px-1.5 py-2.5 text-center text-[clamp(9px,2.7vw,11px)] font-bold uppercase leading-tight tracking-[0.02em] sm:flex-none text-white transition-all duration-500 ease-out sm:px-4 sm:py-3 sm:text-xs sm:tracking-[0.06em] md:px-[clamp(1rem,2.4vw,1.75rem)] md:py-[clamp(0.7rem,1.2vw,1rem)] md:text-[clamp(0.85rem,1.6vw,1.1rem)]"
+            >
+              {c.label}
+            </Link>
+          ))}
         </div>
       </Container>
     </section>
