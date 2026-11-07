@@ -21,9 +21,9 @@ const SHOW_SOP = false;
 const page = PAGE_MAP["our-business/industrial-dismantling"];
 
 export const metadata: Metadata = {
-  title: "Industrial Dismantling & Demolition Contractor in Oman",
+  title: "Industrial Dismantling & Demolition Contractor in Oman & UAE",
   description:
-    "Industrial dismantling, plant decommissioning, demolition, tank dismantling, factory clearance, and oilfield and refinery scrap removal in Oman and the UAE, with material recovery and recycling.",
+    "Industrial dismantling contractor and demolition contractor in Oman: plant decommissioning, demolition, tank dismantling in Oman, factory clearance, and oilfield and refinery scrap removal, with industrial dismantling in the UAE, with material recovery and recycling.",
 };
 
 export default function IndustrialDismantlingPage() {

@@ -13,7 +13,7 @@ import "../about.css";
 export const metadata: Metadata = {
   title: "Recognitions — ISO Certifications & Appreciation | Al Thail Group Oman",
   description:
-    "Certifications and recognitions of Al Thail Metal Scrap LLC: ISO 9001, ISO 14001 and ISO 45001, JSRS approval, and appreciation certificates from Omanoil, GPDC and Sohar Aluminium.",
+    "ISO 9001 certified recycling company in Oman. Certifications and recognitions of Al Thail Metal Scrap LLC: ISO 9001, ISO 14001 and ISO 45001, JSRS approval, and appreciation certificates from Omanoil, GPDC and Sohar Aluminium.",
 };
 
 type Recognition = {

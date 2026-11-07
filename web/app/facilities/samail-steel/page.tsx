@@ -17,8 +17,9 @@ import "../../about/about.css";
 const page = PAGE_MAP["facilities/samail-steel"];
 
 export const metadata: Metadata = {
-  title: page.h1,
-  description: S.overview.paragraphs[0],
+  title: "Steel Billets in Oman — Madayn Samail (Ferrous Division) Steel Recycling & Manufacturing",
+  description:
+    "Steel billets in Oman: Madayn Samail (Ferrous Division) is Al Thail's steel recycling and manufacturing plant, turning recovered ferrous scrap into steel billets for rolling mills.",
 };
 
 export default function Page() {
