@@ -177,12 +177,22 @@ export const PRODUCTS = [
 
 /** Two-line "what it is / where it is used" blurbs shown under each Products We Produce preview photo (keyed by PRODUCTS title). */
 export const PRODUCT_DESCRIPTIONS: Record<string, string> = {
-  "Lead Ingots & Alloys": "Lead in Oman: lead ingots and alloys remelted and refined from recovered lead scrap and batteries. Used in battery manufacturing, radiation shielding, cable sheathing and industrial casting. Lead supply to global markets.",
-  "Aluminium Ingots & Alloys": "Aluminium in Oman: aluminium ingots and casting alloys produced from recycled aluminium scrap. Supplied to foundries and manufacturers for automotive, building and general engineering parts. Aluminium supply to global markets.",
-  "Copper Ingots": "Copper in Oman: copper ingots recycled from recovered copper scrap and cable. Used for wire, tube, sheet, electrical components and further alloy production. Copper supply to global markets.",
-  "Brass Ingots": "Brass in Oman: brass ingots and alloys made from recycled brass and copper-zinc scrap. Used for valves, fittings, taps and machined and cast components. Brass supply to global markets.",
-  "Zinc Ingots": "Zinc in Oman: zinc ingots and alloys produced from recycled zinc scrap. Used for galvanizing, die-casting, brass production and general industrial applications. Zinc supply to global markets.",
-  "Steel Billets": "Iron and steel in Oman: steel billets produced from recycled ferrous scrap, supplied to rolling mills and steel manufacturers. Used to make bars, rebar and sections for construction and industrial supply. Steel billet supply to global markets.",
+  "Lead Ingots & Alloys": "Lead in Oman: lead ingots and alloys remelted and refined from recovered lead scrap and batteries. Used in battery manufacturing, radiation shielding, cable sheathing and industrial casting.",
+  "Aluminium Ingots & Alloys": "Aluminium in Oman: aluminium ingots and casting alloys produced from recycled aluminium scrap. Supplied to foundries and manufacturers for automotive, building and general engineering parts.",
+  "Copper Ingots": "Copper in Oman: copper ingots recycled from recovered copper scrap and cable. Used for wire, tube, sheet, electrical components and further alloy production.",
+  "Brass Ingots": "Brass in Oman: brass ingots and alloys made from recycled brass and copper-zinc scrap. Used for valves, fittings, taps and machined and cast components.",
+  "Zinc Ingots": "Zinc in Oman: zinc ingots and alloys produced from recycled zinc scrap. Used for galvanizing, die-casting, brass production and general industrial applications.",
+  "Steel Billets": "Iron and steel in Oman: steel billets produced from recycled ferrous scrap, supplied to rolling mills and steel manufacturers. Used to make bars, rebar and sections for construction and industrial supply.",
+};
+
+/** Small "supply to global markets" sub-header + line shown under each Products We Produce description (keyed by PRODUCTS title). */
+export const PRODUCT_GLOBAL_SUPPLY: Record<string, { title: string; text: string }> = {
+  "Lead Ingots & Alloys": { title: "Lead Supply to Global Markets", text: "Supplied globally, based on the specification each customer requires." },
+  "Aluminium Ingots & Alloys": { title: "Aluminium Supply to Global Markets", text: "Supplied globally, based on the specification each customer requires." },
+  "Copper Ingots": { title: "Copper Supply to Global Markets", text: "Supplied globally, based on the specification each customer requires." },
+  "Brass Ingots": { title: "Brass Supply to Global Markets", text: "Supplied globally, based on the specification each customer requires." },
+  "Zinc Ingots": { title: "Zinc Supply to Global Markets", text: "Supplied globally, based on the specification each customer requires." },
+  "Steel Billets": { title: "Steel Billet Supply to Global Markets", text: "Supplied globally, based on the specification each customer requires." },
 };
 
 export const FACILITIES = [

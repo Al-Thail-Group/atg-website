@@ -51,6 +51,7 @@ export function HoverPreviewOverlay({
   displayKey,
   images,
   descriptions,
+  extras,
   onPrev,
   onNext,
   prevDisabled = false,
@@ -61,6 +62,8 @@ export function HoverPreviewOverlay({
   displayKey: string | null;
   images: Partial<Record<string, string>>;
   descriptions?: Partial<Record<string, string>>;
+  /** Optional small sub-header + line shown under the description. */
+  extras?: Partial<Record<string, { title: string; text: string }>>;
   onPrev?: () => void;
   onNext?: () => void;
   /** Carousel without wrap-around: grey out the arrow at either end. */
@@ -147,6 +150,12 @@ export function HoverPreviewOverlay({
                 {descriptions?.[displayKey] ? (
                   <p className="mt-2 max-w-4xl text-[13px] font-semibold leading-snug text-white sm:text-lg sm:font-bold [text-shadow:0_1px_6px_rgba(0,0,0,0.8)]">
                     {descriptions[displayKey]}
+                  </p>
+                ) : null}
+                {extras?.[displayKey] ? (
+                  <p className="mt-3 max-w-4xl text-[13px] leading-snug text-white [text-shadow:0_1px_6px_rgba(0,0,0,0.8)] sm:text-lg">
+                    <span className="font-semibold sm:font-bold">{extras[displayKey]!.title}:</span>{" "}
+                    <span className="font-semibold text-white sm:font-bold">{extras[displayKey]!.text}</span>
                   </p>
                 ) : null}
               </div>

@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { Container, Eyebrow } from "@/components/ui";
-import { PRODUCTS, PRODUCT_DESCRIPTIONS } from "@/lib/home";
+import { PRODUCTS, PRODUCT_DESCRIPTIONS, PRODUCT_GLOBAL_SUPPLY } from "@/lib/home";
 import { HOVER_TRANSITION, HoverPreviewOverlay, isPhone } from "./hover-preview";
 
 // Filled in per product as real photography is supplied — products
@@ -149,6 +149,7 @@ export function ProductsProduced() {
             displayKey={PRODUCTS[index].title}
             images={PRODUCT_IMAGES}
             descriptions={PRODUCT_DESCRIPTIONS}
+            extras={PRODUCT_GLOBAL_SUPPLY}
             onPrev={prev}
             onNext={next}
             prevDisabled={index === 0}
