@@ -87,6 +87,7 @@ export const CTAS = {
   buy: { label: "Buy Our Product", href: "/contact?intent=buy" },
   project: { label: "Start an Industrial Project", href: "/contact/start-a-project" },
   projects: { label: "Start a Project", href: "/contact?intent=project" },
+  dismantle: { label: "Dismantle Your Site", href: "/contact?intent=dismantle" },
   quote: { label: "Get a Quote", href: "/contact" },
 } as const satisfies Record<string, Cta>;
 

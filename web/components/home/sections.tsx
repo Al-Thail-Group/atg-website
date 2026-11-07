@@ -66,6 +66,9 @@ export function Hero() {
             <Button href={CTAS.buy.href} className="shrink-0">
               {CTAS.buy.label}
             </Button>
+            <Button href={CTAS.dismantle.href} className="shrink-0">
+              {CTAS.dismantle.label}
+            </Button>
             <Button href={CTAS.projects.href} className="shrink-0">
               {CTAS.projects.label}
             </Button>

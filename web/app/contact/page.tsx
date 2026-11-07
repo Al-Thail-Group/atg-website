@@ -29,11 +29,11 @@ export default async function ContactPage({
 }) {
   const { intent } = await searchParams;
   // Arrived from "Sell Your Scrap" / "Buy Our Product": the left column lists what we buy / what we make.
-  const mode = intent === "sell" ? "sell" : intent === "buy" ? "buy" : intent === "project" ? "project" : "general";
-  const list = mode === "sell" ? { title: "Materials We Buy", items: MATERIALS } : mode === "buy" ? { title: "Buy Our Products", items: PRODUCTS.map((p) => p.title) } : mode === "project" ? { title: "Project Scope", lead: DISMANTLING.scope.lead, items: DISMANTLING.scope.items.slice(0, 6) } : null;
+  const mode = intent === "sell" ? "sell" : intent === "buy" ? "buy" : intent === "project" ? "project" : intent === "dismantle" ? "dismantle" : "general";
+  const list = mode === "sell" ? { title: "Materials We Buy", items: MATERIALS } : mode === "buy" ? { title: "Buy Our Products", items: PRODUCTS.map((p) => p.title) } : mode === "project" ? { title: "Project Scope", lead: DISMANTLING.scope.lead, items: DISMANTLING.scope.items.slice(0, 6) } : mode === "dismantle" ? { title: "Dismantling Scope", lead: DISMANTLING.scope.lead, items: DISMANTLING.scope.items.slice(0, 10) } : null;
 
   // Heading follows the button the visitor came from.
-  const heading = mode === "sell" ? CTAS.sell.label : mode === "buy" ? CTAS.buy.label : mode === "project" ? "Start a Project" : "Contact Us";
+  const heading = mode === "sell" ? CTAS.sell.label : mode === "buy" ? CTAS.buy.label : mode === "project" ? "Start a Project" : mode === "dismantle" ? CTAS.dismantle.label : "Contact Us";
 
   return (
     <>
@@ -93,7 +93,7 @@ export default async function ContactPage({
                     </p>
                   </aside>
                 ) : null}
-                <ContactForm defaultSubject={mode === "sell" ? "Sell Scrap" : mode === "buy" ? "Buy Products" : mode === "project" ? "Start Project" : ""} />
+                <ContactForm defaultSubject={mode === "sell" ? "Sell Scrap" : mode === "buy" ? "Buy Products" : mode === "project" ? "Start Project" : mode === "dismantle" ? "Dismantling Request" : ""} />
               </div>
             </Container>
           </section>
