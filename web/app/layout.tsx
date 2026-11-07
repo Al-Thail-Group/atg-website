@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     template: "%s | Al Thail Group",
   },
   description:
-    "Al Thail Group is a scrap metal trading and metal recycling company in Oman. We buy ferrous and non ferrous scrap, recycle steel, copper, aluminium and lead, make metal ingots, and provide industrial dismantling and decommissioning in Oman and the UAE. Recycling, copper, lead and iron in Oman.",
+    "Al Thail Group is a scrap metal trading and metal recycling company in Oman. We buy ferrous and non ferrous scrap, recycle steel, copper, aluminium and lead, make metal ingots, and provide industrial dismantling and decommissioning in Oman and the UAE. Recycling, copper, lead, aluminium, zinc, brass and iron in Oman, with copper supply to global markets.",
   // Each page's canonical URL is its own path on metadataBase.
   alternates: { canonical: "./" },
   robots: { index: true, follow: true },

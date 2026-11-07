@@ -98,7 +98,7 @@ export function ProductsProduced() {
         <div className="mb-8 text-center">
           <Eyebrow size="2xl">Products We Produce</Eyebrow>
           <p className="mx-auto mt-3 max-w-2xl text-sm text-ink-soft">
-            Recycled copper, lead, aluminium, brass, zinc and iron &amp; steel products made in Oman.
+            Recycled copper, lead, aluminium, brass, zinc and iron &amp; steel products made in Oman, supplied to global markets.
           </p>
         </div>
         <div ref={wrapperRef} onMouseLeave={() => !isPhone() && close()} onBlur={handleBlur}>
