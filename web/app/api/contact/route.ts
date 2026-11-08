@@ -2,7 +2,8 @@ import { NextResponse } from "next/server";
 
 /**
  * POST /api/contact: emails the enquiry to CONTACT_TO_SCRAP_PROJECT through Resend
- * (https://resend.com, free tier). Env: RESEND_API_KEY, CONTACT_TO_SCRAP_PROJECT, CONTACT_FROM.
+ * (https://resend.com, free tier). Env: RESEND_API_KEY, CONTACT_TO_SCRAP_PROJECT, CONTACT_FROM,
+ * CONTACT_CC (optional, comma-separated; defaults to it@althailoman.com for every enquiry).
  */
 
 const SUBJECTS = [
@@ -60,6 +61,10 @@ export async function POST(req: Request) {
   const to =
     (subject === "Buy Products" ? process.env.CONTACT_TO_PRODUCTS : undefined) ||
     process.env.CONTACT_TO_SCRAP_PROJECT;
+  const cc = (process.env.CONTACT_CC ?? "it@althailoman.com")
+    .split(",")
+    .map((a) => a.trim())
+    .filter((a) => a && a.toLowerCase() !== to?.toLowerCase());
   if (!key || !to) {
     console.error("Contact form: RESEND_API_KEY or CONTACT_TO_SCRAP_PROJECT is not set.");
     return NextResponse.json({ error: "The contact form is not available right now." }, { status: 500 });
@@ -71,6 +76,7 @@ export async function POST(req: Request) {
     body: JSON.stringify({
       from: process.env.CONTACT_FROM || "Al Thail Website <onboarding@resend.dev>",
       to: [to],
+      ...(cc.length ? { cc } : {}),
       reply_to: email,
       subject: `[Website] ${subject} - ${name}`.replace(/[\r\n]+/g, " "),
       html: `<p><b>Name:</b> ${esc(name)}</p>
