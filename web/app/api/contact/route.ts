@@ -10,7 +10,6 @@ const SUBJECTS = [
   "Sell Scrap",
   "Buy Products",
   "Start Project",
-  "Dismantling Request",
 ];
 
 const hits = new Map<string, number[]>();
@@ -57,7 +56,7 @@ export async function POST(req: Request) {
   }
 
   const key = process.env.RESEND_API_KEY;
-  // Buy Products enquiries go to their own mailbox; Sell Scrap, Start Project and Dismantling Request use CONTACT_TO_SCRAP_PROJECT.
+  // Buy Products enquiries go to their own mailbox; Sell Scrap and Start Project use CONTACT_TO_SCRAP_PROJECT.
   const to =
     (subject === "Buy Products" ? process.env.CONTACT_TO_PRODUCTS : undefined) ||
     process.env.CONTACT_TO_SCRAP_PROJECT;
