@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { COUNTRY_CODES, COUNTRY_BY_ISO, type CountryCode } from "@/lib/country-codes";
 
 const SUBJECTS = [
   "Sell Scrap",
@@ -9,8 +10,127 @@ const SUBJECTS = [
 ];
 
 const field =
-  "mt-1 w-full rounded-card border border-white/30 bg-black/35 px-4 py-3 text-base font-semibold text-white outline-none focus:border-white/70 focus:ring-2 focus:ring-white/30";
+  "mt-1 w-full rounded-card border border-white/30 bg-black/35 px-4 py-3 text-base font-semibold text-white outline-none focus:border-white/70 focus:ring-2 focus:ring-white/30 placeholder:font-semibold placeholder:text-white/60";
 const label = "block text-base font-bold text-black";
+
+/** Country calling-code picker: custom list (same look as the Subject dropdown) with search; shows just "+968". */
+function PhoneCodeSelect() {
+  const [open, setOpen] = useState(false);
+  const [iso, setIso] = useState("");
+  const [q, setQ] = useState("");
+  const [active, setActive] = useState(0);
+  const root = useRef<HTMLDivElement>(null);
+  const hidden = useRef<HTMLInputElement>(null);
+  const search = useRef<HTMLInputElement>(null);
+  const list = useRef<HTMLUListElement>(null);
+
+  const items = useMemo(() => {
+    const t = q.trim().toLowerCase().replace(/^\+/, "");
+    return t ? COUNTRY_CODES.filter((c) => c.name.toLowerCase().includes(t) || c.dial.startsWith(t)) : COUNTRY_CODES;
+  }, [q]);
+  const dial = iso ? COUNTRY_BY_ISO[iso]?.dial : "";
+
+  useEffect(() => {
+    if (!open) return;
+    search.current?.focus();
+    const close = (e: MouseEvent) => {
+      if (!root.current?.contains(e.target as Node)) setOpen(false);
+    };
+    document.addEventListener("mousedown", close);
+    return () => document.removeEventListener("mousedown", close);
+  }, [open]);
+
+  useEffect(() => {
+    list.current?.children[active]?.scrollIntoView({ block: "nearest" });
+  }, [active, open]);
+
+  function openList() {
+    const i = items.findIndex((c) => c.iso === iso);
+    setActive(Math.max(0, i));
+    setOpen(true);
+  }
+
+  function choose(c: CountryCode) {
+    setIso(c.iso);
+    hidden.current?.setCustomValidity("");
+    setQ("");
+    setOpen(false);
+  }
+
+  function onKeyDown(e: React.KeyboardEvent) {
+    if (e.key === "Escape") return setOpen(false);
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+      e.preventDefault();
+      if (!open) return openList();
+      if (items.length) setActive((a) => (a + (e.key === "ArrowDown" ? 1 : items.length - 1)) % items.length);
+    } else if (e.key === "Enter" && open) {
+      e.preventDefault();
+      if (items[active]) choose(items[active]);
+    }
+  }
+
+  return (
+    <div ref={root} className="relative mt-1 w-28 shrink-0 sm:w-32">
+      {/* Invisible required input so the browser blocks submit until a country code is chosen. */}
+      <input
+        ref={hidden}
+        name="phoneCode"
+        value={iso}
+        required
+        onChange={() => {}}
+        tabIndex={-1}
+        aria-hidden
+        onFocus={() => !open && openList()}
+        className="pointer-events-none absolute inset-0 h-full w-full opacity-0"
+      />
+      <button
+        type="button"
+        aria-haspopup="listbox"
+        aria-expanded={open}
+        aria-label="Country code"
+        onClick={() => (open ? setOpen(false) : openList())}
+        onKeyDown={onKeyDown}
+        className="flex h-full w-full items-center justify-between gap-2 rounded-card border border-white/30 bg-black/35 px-3 py-3 text-left text-base font-semibold text-white outline-none focus-visible:border-white/70 focus-visible:ring-2 focus-visible:ring-white/30"
+      >
+        {dial ? `+${dial}` : <span className="text-white/60">Code</span>}
+        <span aria-hidden className="text-xs">▾</span>
+      </button>
+      {open ? (
+        <div className="absolute left-0 top-full z-20 mt-2 w-72 max-w-[calc(100vw-2.5rem)] rounded-card border border-line bg-surface p-2 shadow-lg">
+          <input
+            ref={search}
+            value={q}
+            onChange={(e) => {
+              setQ(e.target.value);
+              setActive(0);
+            }}
+            onKeyDown={onKeyDown}
+            placeholder="Search country or code"
+            aria-label="Search country"
+            className="mb-2 w-full rounded border border-line bg-white px-3 py-2 text-[13px] font-semibold text-ink outline-none focus:border-green"
+          />
+          <ul ref={list} role="listbox" aria-label="Country code" className="max-h-56 overflow-y-auto">
+            {items.map((c, i) => (
+              <li
+                key={c.iso}
+                role="option"
+                aria-selected={c.iso === iso}
+                onMouseEnter={() => setActive(i)}
+                onClick={() => choose(c)}
+                className={`cursor-pointer rounded px-3 py-2 text-[13px] font-semibold ${
+                  i === active ? "bg-green-soft text-green" : "text-ink-soft"
+                }`}
+              >
+                {c.name} (+{c.dial})
+              </li>
+            ))}
+            {items.length === 0 ? <li className="px-3 py-2 text-[13px] text-ink-mute">No match</li> : null}
+          </ul>
+        </div>
+      ) : null}
+    </div>
+  );
+}
 
 /** Subject picker: custom list so the popup matches the nav dropdown (white panel, green-soft hover). */
 function SubjectSelect({ defaultValue = "" }: { defaultValue?: string }) {
@@ -157,20 +277,38 @@ export function ContactForm({ defaultSubject = "" }: { defaultSubject?: string }
       <div className="grid gap-4 sm:grid-cols-2">
         <label className={label}>
           Your Name<span aria-hidden className="text-red-700"> *</span>
-          <input name="name" required maxLength={100} autoComplete="name" className={field} />
+          <input name="name" placeholder="Enter your name" required maxLength={100} autoComplete="name" className={field} />
         </label>
         <label className={label}>
           Your Email<span aria-hidden className="text-red-700"> *</span>
-          <input name="email" type="email" required maxLength={200} autoComplete="email" className={field} />
+          <input name="email" type="email" placeholder="Enter your email" required maxLength={200} autoComplete="email" className={field} />
         </label>
         <label className={label}>
           Company<span aria-hidden className="text-red-700"> *</span>
-          <input name="company" required maxLength={150} autoComplete="organization" className={field} />
+          <input name="company" placeholder="Enter your company name" required maxLength={150} autoComplete="organization" className={field} />
         </label>
-        <label className={label}>
-          Phone
-          <input name="phone" type="tel" maxLength={40} autoComplete="tel" className={field} />
-        </label>
+        <div className={label}>
+          Phone<span aria-hidden className="text-red-700"> *</span>
+          <div className="flex gap-2">
+            <PhoneCodeSelect />
+            <input
+              name="phone"
+              type="tel"
+              inputMode="numeric"
+              required
+              minLength={4}
+              maxLength={15}
+              autoComplete="tel-national"
+              aria-label="Phone number"
+              placeholder="Enter your phone number"
+              // Digits only; the country code is chosen separately.
+              onInput={(e) => {
+                e.currentTarget.value = e.currentTarget.value.replace(/\D/g, "");
+              }}
+              className={`${field} min-w-0 flex-1`}
+            />
+          </div>
+        </div>
       </div>
       <div className={label}>
         Message<span aria-hidden className="text-red-700"> *</span>
@@ -183,7 +321,8 @@ export function ContactForm({ defaultSubject = "" }: { defaultSubject?: string }
             maxLength={4000}
             rows={4}
             aria-label="Message"
-            className="block w-full resize-y bg-transparent px-4 py-3 text-base font-semibold text-white outline-none"
+            placeholder="Enter your message"
+            className="block w-full resize-y bg-transparent px-4 py-3 text-base font-semibold text-white outline-none placeholder:text-white/60"
           />
         </div>
       </div>

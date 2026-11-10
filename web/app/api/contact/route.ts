@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { COUNTRY_BY_ISO } from "@/lib/country-codes";
 
 /**
  * POST /api/contact: emails the enquiry to CONTACT_TO_SCRAP_PROJECT through Resend
@@ -44,11 +45,14 @@ export async function POST(req: Request) {
   const name = clean(body.name, 100);
   const email = clean(body.email, 200);
   const company = clean(body.company, 150);
-  const phone = clean(body.phone, 40);
+  // Country code (ISO key from the picker) + digits only, emailed as "+91 9999999999".
+  const country = COUNTRY_BY_ISO[clean(body.phoneCode, 2)];
+  const phoneDigits = clean(body.phone, 40).replace(/[\s\-().]/g, "");
+  const phone = country && /^\d{4,15}$/.test(phoneDigits) ? `+${country.dial} ${phoneDigits}` : "";
   const subject = SUBJECTS.includes(String(body.subject)) ? String(body.subject) : "";
   const message = clean(body.message, 4000);
 
-  if (!name || !company || !subject || !message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+  if (!name || !company || !phone || !subject || !message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     return NextResponse.json(
       { error: "Please fill in all fields" },
       { status: 400 },
