@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PAGE_MAP } from "@/lib/pages";
+import { MATERIAL_PAGES } from "@/lib/materials";
 import { METAL_RECYCLING as M } from "@/lib/metal-recycling";
 import { TwoToneH1 } from "@/components/two-tone-h1";
 import { ScrollLayer } from "../../about/scroll-layer";
@@ -19,6 +21,17 @@ const HERO_SLIDES = ["/metal-hero/crew-1.jpg", "/metal-hero/wide-2.jpg", "/metal
 const HERO_POSITIONS = ["77% 50%", "", "38% 50%"];
 
 const page = PAGE_MAP["our-business/metal-recycling-manufacturing"];
+
+// Process cards that have their own page(s) under /materials.
+const PROCESS_LINKS: Record<string, string[]> = {
+  "Lead Manufacturing Process": ["lead"],
+  "Aluminium Manufacturing Process": ["aluminium"],
+  "Copper / Brass Process": ["copper", "brass"],
+  "Copper Recycling & Copper Ingots": ["copper"],
+  "Aluminium Recycling & Dross Recovery": ["aluminium"],
+  "Steel Manufacturing Process": ["iron-and-steel"],
+};
+const METAL_NAME = Object.fromEntries(MATERIAL_PAGES.map((m) => [m.slug, m.name]));
 
 export const metadata: Metadata = {
   title: "Metal Recycling Company in Oman — Steel, Copper, Aluminium & Lead Recycling",
@@ -87,10 +100,31 @@ export default function MetalRecyclingPage() {
               {M.processes.items.map((it) => (
                 <div key={it.title} className="an-card">
                   <dt>{it.title}</dt>
-                  <dd>{it.text}</dd>
+                  <dd>
+                    {it.text}
+                    {(PROCESS_LINKS[it.title] ?? []).map((slug) => (
+                      <span key={slug} className="mt-2 block">
+                        <Link href={`/materials/${slug}`} className="font-bold text-green underline underline-offset-4">
+                          {METAL_NAME[slug]} in Oman: products and supply
+                        </Link>
+                      </span>
+                    ))}
+                  </dd>
                 </div>
               ))}
             </dl>
+            <p className="an-p mt-8">
+              More on each metal we produce:{" "}
+              {MATERIAL_PAGES.map((m, i) => (
+                <span key={m.slug}>
+                  {i > 0 ? ", " : ""}
+                  <Link href={`/materials/${m.slug}`} className="font-bold text-green underline underline-offset-4">
+                    {m.name} in Oman
+                  </Link>
+                </span>
+              ))}
+              .
+            </p>
           </div>
         </section>
       </div>
