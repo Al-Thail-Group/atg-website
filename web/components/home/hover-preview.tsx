@@ -2,6 +2,7 @@
 
 import { useRef, useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { ChevronLeftIcon, ChevronRightIcon } from "@/components/icons";
 
 /** Phones (under 640px wide): no hover preview; it opens on tap and closes on tap. */
@@ -52,6 +53,7 @@ export function HoverPreviewOverlay({
   images,
   descriptions,
   extras,
+  links,
   onPrev,
   onNext,
   prevDisabled = false,
@@ -64,6 +66,8 @@ export function HoverPreviewOverlay({
   descriptions?: Partial<Record<string, string>>;
   /** Optional small sub-header + line shown under the description. */
   extras?: Partial<Record<string, { title: string; text: string }>>;
+  /** Optional page each key links to; shown as a "Learn more" link in the panel. */
+  links?: Partial<Record<string, string>>;
   onPrev?: () => void;
   onNext?: () => void;
   /** Carousel without wrap-around: grey out the arrow at either end. */
@@ -108,7 +112,7 @@ export function HoverPreviewOverlay({
           onTouchStart={onTouchStart}
           onTouchEnd={onTouchEnd}
           className={`btn-hover-glow relative h-full w-full touch-pan-y overflow-hidden rounded-card border border-line bg-surface-2 ${HOVER_TRANSITION} ${
-            hovered ? "is-active pointer-coarse:pointer-events-auto max-sm:pointer-events-auto" : ""
+            hovered ? "is-active pointer-events-auto" : ""
           }`}
         >
           {displayKey && images[displayKey] ? (
@@ -157,6 +161,15 @@ export function HoverPreviewOverlay({
                     <span className="font-semibold sm:font-bold">{extras[displayKey]!.title}:</span>{" "}
                     <span className="font-semibold text-white sm:font-bold">{extras[displayKey]!.text}</span>
                   </p>
+                ) : null}
+                {links?.[displayKey] ? (
+                  <Link
+                    href={links[displayKey]!}
+                    tabIndex={hovered ? 0 : -1}
+                    className="pointer-events-auto mt-4 inline-flex items-center gap-2 rounded-md bg-white px-4 py-2 text-xs font-extrabold uppercase tracking-[0.08em] text-black transition-colors hover:bg-green hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:text-sm"
+                  >
+                    Learn more <span aria-hidden>→</span>
+                  </Link>
                 ) : null}
               </div>
             </>

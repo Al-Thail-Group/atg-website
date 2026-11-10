@@ -23,6 +23,13 @@ const PAGES: { path: string; priority: number }[] = [
   { path: "/media-room/news", priority: 0.5 },
   { path: "/media-room/downloads", priority: 0.4 },
   { path: "/contact", priority: 0.8 },
+  { path: "/materials", priority: 0.7 },
+  { path: "/materials/aluminium", priority: 0.7 },
+  { path: "/materials/copper", priority: 0.7 },
+  { path: "/materials/lead", priority: 0.7 },
+  { path: "/materials/iron-and-steel", priority: 0.7 },
+  { path: "/materials/zinc", priority: 0.7 },
+  { path: "/materials/brass", priority: 0.7 },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

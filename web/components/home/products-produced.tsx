@@ -2,8 +2,10 @@
 
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { Container, Eyebrow } from "@/components/ui";
 import { PRODUCTS, PRODUCT_DESCRIPTIONS, PRODUCT_GLOBAL_SUPPLY } from "@/lib/home";
+import { PRODUCT_TO_MATERIAL } from "@/lib/materials";
 import { HOVER_TRANSITION, HoverPreviewOverlay, isPhone } from "./hover-preview";
 
 // Filled in per product as real photography is supplied — products
@@ -104,12 +106,18 @@ export function ProductsProduced() {
         <div ref={wrapperRef} onMouseLeave={() => !isPhone() && close()} onBlur={handleBlur}>
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-6 lg:gap-3">
             {PRODUCTS.map((p, i) => (
-              <div
+              <Link
                 key={p.title}
-                tabIndex={0}
+                href={PRODUCT_TO_MATERIAL[p.title] ?? p.href}
                 onMouseEnter={() => scheduleOpenAt(i)}
                 onFocus={() => openAtImmediately(i)}
-                onClick={() => openOnTap(i)}
+                onClick={(e) => {
+                  // Phones: the first tap opens the preview (its "Learn more" link goes to the page).
+                  if (isPhone()) {
+                    e.preventDefault();
+                    openOnTap(i);
+                  }
+                }}
                 className={`btn-hover-glow flex flex-col rounded-card border border-line bg-surface p-4 ${HOVER_TRANSITION}`}
               >
                 <div
@@ -139,7 +147,7 @@ export function ProductsProduced() {
                     </li>
                   ))}
                 </ul>
-              </div>
+              </Link>
             ))}
           </div>
 
@@ -150,6 +158,7 @@ export function ProductsProduced() {
             images={PRODUCT_IMAGES}
             descriptions={PRODUCT_DESCRIPTIONS}
             extras={PRODUCT_GLOBAL_SUPPLY}
+            links={PRODUCT_TO_MATERIAL}
             onPrev={prev}
             onNext={next}
             prevDisabled={index === 0}
