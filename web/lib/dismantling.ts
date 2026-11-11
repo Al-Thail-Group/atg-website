@@ -14,6 +14,7 @@ export const DISMANTLING = {
   overview: {
     title: "Dismantling / Demolition & Decommissioning",
     paragraphs: [
+      "Industrial dismantling is one of the biggest and most significant activities in the sustainability and manufacturing sectors. **Al Thail is the first Omani company to invest in this activity, backed by an expert team, infrastructure and a wide network, and has executed numerous projects across various sectors in Oman and the UAE.**",
       "Any building or structure, whether industrial, infrastructural or residential, has a designed life span. When the building or structure has outlived its designed life span, or is considered unsafe and poses a threat to neighbourhoods, it needs to be dismantled.",
       "There could be other reasons, such as old structures to be replaced by new ones, a building having structural damage or having lost its stability, or technological obsolescence in the industry requiring new technology to be inducted in place of the existing one.",
       "Hence dismantling and demolition of structures are being undertaken on an ongoing basis.",

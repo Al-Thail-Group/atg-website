@@ -13,6 +13,7 @@ const SCROLL_BG_PATHS = [
   "/about/vision-mission",
   "/about/recognitions",
   "/about/leaders-message",
+  "/about/head-office",
   "/our-business/industrial-dismantling",
   "/our-business/metal-recycling-manufacturing",
   "/our-business/scrap-trading-processing",

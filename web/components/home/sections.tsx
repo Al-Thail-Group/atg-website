@@ -133,6 +133,7 @@ const PILLAR_IMAGES: Record<string, string> = {
   "01": "/pillars/industrial-dismantling-dg67-card.jpg",
   "03": "/pillars/casting-card.jpg",
   "02": "/pillars/scrap-trading.png",
+  "04": "/pillars/finished-goods-card.jpg",
 };
 
 export function Pillars() {
@@ -140,9 +141,9 @@ export function Pillars() {
     <section className="pb-4 pt-16 sm:pb-8 sm:pt-20">
       <Container>
         <div className="mb-10 text-center">
-          <Eyebrow size="2xl">Our Three Core Business Pillars</Eyebrow>
+          <Eyebrow size="2xl">Our Four Core Business Pillars</Eyebrow>
         </div>
-        <div className="grid gap-6 lg:grid-cols-3">
+        <div className="grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
           {PILLARS.map((p) => (
             <Link
               key={p.number}
@@ -155,7 +156,7 @@ export function Pillars() {
                     src={PILLAR_IMAGES[p.number]}
                     alt={p.title}
                     fill
-                    sizes="(min-width: 1024px) 33vw, 100vw"
+                    sizes="(min-width: 1280px) 25vw, (min-width: 640px) 50vw, 100vw"
                     className="object-cover"
                   />
                 </div>

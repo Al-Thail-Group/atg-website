@@ -78,7 +78,15 @@ export default function IndustrialDismantlingPage() {
               <div className="an-col" data-sc-in data-sc-stagger="110">
                 {[D.lead, ...D.overview.paragraphs].map((t) => (
                   <p key={t} className="an-p">
-                    {t}
+                    {t.split("**").map((part, i) =>
+                      i % 2 ? (
+                        <strong key={i} style={{ color: "var(--color-green)", fontWeight: 800 }}>
+                          {part}
+                        </strong>
+                      ) : (
+                        part
+                      ),
+                    )}
                   </p>
                 ))}
                 <blockquote className="an-callout">
