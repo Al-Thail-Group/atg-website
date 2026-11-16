@@ -70,7 +70,7 @@ export default function ProjectsPage() {
                     <h3 className="text-sm font-extrabold uppercase tracking-[0.05em] text-white">
                       {it.client}
                     </h3>
-                    <p className="mt-2 text-sm leading-relaxed text-white">{it.work}</p>
+                    {it.work ? <p className="mt-2 text-sm leading-relaxed text-white">{it.work}</p> : null}
                     <p className="mt-3 text-xs font-bold uppercase tracking-[0.08em] text-white/80">
                       {it.country}
                     </p>

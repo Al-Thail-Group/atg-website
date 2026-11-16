@@ -206,7 +206,7 @@ export default function IndustrialDismantlingPage() {
                         {it.client}
                         <span className="an-badge">{it.country}</span>
                       </dt>
-                      <dd>{it.work}</dd>
+                      {it.work ? <dd>{it.work}</dd> : null}
                     </div>
                   ))}
                 </dl>
