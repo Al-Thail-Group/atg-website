@@ -41,8 +41,8 @@ export const NAV: NavItem[] = [
     menuOnly: true,
     children: [
       { label: "Industrial Dismantling", href: "/our-business/industrial-dismantling" },
-      { label: "Recycling & Manufacturing", href: "/our-business/metal-recycling-manufacturing" },
       { label: "Scrap Trading & Processing", href: "/our-business/scrap-trading-processing" },
+      { label: "Recycling & Manufacturing", href: "/our-business/metal-recycling-manufacturing" },
       { label: "Materials We Produce", href: "/materials" },
     ],
   },

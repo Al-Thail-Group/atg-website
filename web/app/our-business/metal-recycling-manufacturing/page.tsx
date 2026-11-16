@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { PAGE_MAP } from "@/lib/pages";
 import { MATERIAL_PAGES } from "@/lib/materials";
@@ -31,12 +32,49 @@ const PROCESS_LINKS: Record<string, string[]> = {
   "Aluminium Recycling & Dross Recovery": ["aluminium"],
   "Steel Manufacturing Process": ["iron-and-steel"],
 };
-// "Our Process" flow. Set `src` (e.g. "/process/1-scrap.jpg") once each photo is added to public/process/.
-const PROCESS_STEPS: { title: string; src?: string; alt: string }[] = [
-  { title: "Stock Pile of Scrap", alt: "Stock pile of scrap metal at the yard" },
-  { title: "Briquettes", alt: "Compressed scrap briquettes" },
-  { title: "Smelting", alt: "Smelting furnace" },
-  { title: "Finished Goods", alt: "Finished metal ingots" },
+// "Our Process" flow: each step has text on one side and one photo on the other (sides alternate).
+// Set `photo` (e.g. "/process/1-scrap.jpg") once the photos are added to public/process/.
+const PROCESS_STEPS: { title: string; text: string[]; photo?: string; photoMobile?: string; alt: string }[] = [
+  {
+    title: "Stock Pile of Scrap",
+    text: [
+      "Every process starts with collection. Ferrous and non-ferrous scrap, including aluminium, copper, brass, lead and steel, is collected from different areas and sources and moved to our central warehouse.",
+      "On arrival the material is weighed, inspected and segregated by metal and grade, so that each type goes to the right process. Segregated material is stock-piled in its own area, ready for processing.",
+    ],
+    photo: "/pillars/scrap-trading.png", // same image as the home page Scrap Trading card
+    photoMobile: "/process/1-stockpile-m.jpg",
+    alt: "Scrap collected and segregated at the central warehouse",
+  },
+  {
+    title: "Briquettes",
+    text: [
+      "Segregated scrap is processed and compressed into dense briquettes. Briquetting makes the material easier to handle, store and load, and gives the furnace a more consistent feed.",
+      "Each briquette batch is identified by metal and grade, so the material stays traceable on its way to the furnace.",
+    ],
+    photo: "/process/2-briquettes.png",
+    photoMobile: "/process/2-briquettes-m.jpg", // compressed copy for phones only
+    alt: "Compressed scrap briquettes",
+  },
+  {
+    title: "Smelting",
+    text: [
+      "The feedstock is charged into the furnace and melted, and the metal is recovered. It is then refined and alloyed to the required composition for the product being made.",
+      "Quality control checks run through the process, so that each batch meets the intended specification before it is cast.",
+    ],
+    photo: "/process/3-smelting.png",
+    photoMobile: "/process/3-smelting-m.jpg", // compressed copy for phones only
+    alt: "Smelting furnace",
+  },
+  {
+    title: "Finished Goods",
+    text: [
+      "The molten metal is cast into ingots and billets. Every batch is tested before release, and the finished goods are labelled and prepared for dispatch.",
+      "Our finished metal products are supplied to customers in Oman and to global markets.",
+    ],
+    photo: "/pillars/finished-goods-card.jpg", // same image as the home page Finished Goods card
+    photoMobile: "/process/4-finished-goods-m.jpg",
+    alt: "Finished metal ingots",
+  },
 ];
 const METAL_NAME = Object.fromEntries(MATERIAL_PAGES.map((m) => [m.slug, m.name]));
 
@@ -68,11 +106,18 @@ export default function MetalRecyclingPage() {
           </div>
         </section>
 
-        <section data-an-chapter aria-label="Overview" className="an-whopin bg-bg">
+        <div className="an-fixedbg">
+          <div aria-hidden className="an-fixedbg__clip">
+            <div className="an-fixedbg__pin">
+              <Image src="/backgrounds/vision-mission-values.jpg" alt="" fill sizes="100vw" className="object-cover" />
+              <div className="an-onimg__scrim" />
+            </div>
+          </div>
+        <section data-an-chapter aria-label="Overview" className="an-whopin text-black">
           <div className="an-whopin__stick py-20 sm:py-28">
             <div className="an-wrap an-split an-split--rev">
               <div>
-                <TwoToneH1 text="Manufacturing & Recycling of Ferrous, Non Ferrous Metals & Plastics" />
+                <TwoToneH1 text="Manufacturing & Recycling of Ferrous, Non Ferrous Metals & Plastics" accent="Metals & Plastics" />
                 {leadParts.map((t) => (
                   <p key={t} className="an-lead">
                     {t}
@@ -96,7 +141,7 @@ export default function MetalRecyclingPage() {
           data-an-chapter
           data-sc-act="flow"
           aria-labelledby="mr-processes"
-          className="bg-bg py-20 sm:py-28"
+          className="relative py-20 sm:py-28"
         >
           <div className="an-wrap">
             <h2 id="mr-processes" className="an-h2">
@@ -120,18 +165,6 @@ export default function MetalRecyclingPage() {
                 </div>
               ))}
             </dl>
-            <p className="an-p mt-8">
-              More on each metal we produce:{" "}
-              {MATERIAL_PAGES.map((m, i) => (
-                <span key={m.slug}>
-                  {i > 0 ? ", " : ""}
-                  <Link href={`/materials/${m.slug}`} className="font-bold text-green underline underline-offset-4">
-                    {m.name} in Oman
-                  </Link>
-                </span>
-              ))}
-              .
-            </p>
           </div>
         </section>
 
@@ -139,28 +172,45 @@ export default function MetalRecyclingPage() {
           data-an-chapter
           data-sc-act="flow"
           aria-labelledby="mr-our-process"
-          className="bg-bg pb-20 sm:pb-28"
+          className="relative py-16 sm:py-24"
         >
           <div className="an-wrap">
-            <h2 id="mr-our-process" className="an-h2">
+            <h2 id="mr-our-process" className="an-why-h text-center">
               Our Process
             </h2>
-            <ol data-sc-in data-sc-stagger="110" className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            <ol className="mt-12 space-y-16 sm:space-y-24">
               {PROCESS_STEPS.map((st, i) => (
-                <li key={st.title} className="an-card list-none">
-                  <div className="relative aspect-[4/3] overflow-hidden rounded-card bg-black/10">
-                    {st.src ? (
+                <li
+                  key={st.title}
+                  data-sc-in
+                  className="an-proc-card list-none grid items-center gap-6 rounded-card border border-white/30 bg-black/35 p-5 sm:p-8 lg:grid-cols-2 lg:gap-14"
+                >
+                  <div>
+                    <p className="text-base font-extrabold uppercase tracking-[0.08em] text-[#0b3d1a] sm:text-lg">Step {i + 1}</p>
+                    <h3 className="an-h2 mt-1">{st.title}</h3>
+                    {st.text.map((t) => (
+                      <p key={t} className="an-lead mt-4">
+                        {t}
+                      </p>
+                    ))}
+                  </div>
+                  <div
+                    className={`relative aspect-[3/2] overflow-hidden rounded-card bg-black/10 ${i % 2 ? "lg:order-first" : ""}`}
+                  >
+                    {st.photo ? (
                       // eslint-disable-next-line @next/next/no-img-element
-                      <img src={st.src} alt={st.alt} loading="lazy" className="h-full w-full object-cover" />
+                      <picture>
+                        {st.photoMobile ? <source media="(max-width: 767px)" srcSet={st.photoMobile} /> : null}
+                        <img src={st.photo} alt={st.alt} loading="lazy" className="h-full w-full object-cover" />
+                      </picture>
                     ) : null}
                   </div>
-                  <p className="mt-4 text-xs font-bold uppercase tracking-[0.08em] text-green">Step {i + 1}</p>
-                  <p className="mt-1 text-lg font-extrabold">{st.title}</p>
                 </li>
               ))}
             </ol>
           </div>
         </section>
+        </div>
       </div>
     </>
   );
