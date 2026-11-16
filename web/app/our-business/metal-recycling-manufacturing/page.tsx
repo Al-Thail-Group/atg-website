@@ -31,6 +31,13 @@ const PROCESS_LINKS: Record<string, string[]> = {
   "Aluminium Recycling & Dross Recovery": ["aluminium"],
   "Steel Manufacturing Process": ["iron-and-steel"],
 };
+// "Our Process" flow. Set `src` (e.g. "/process/1-scrap.jpg") once each photo is added to public/process/.
+const PROCESS_STEPS: { title: string; src?: string; alt: string }[] = [
+  { title: "Stock Pile of Scrap", alt: "Stock pile of scrap metal at the yard" },
+  { title: "Briquettes", alt: "Compressed scrap briquettes" },
+  { title: "Smelting", alt: "Smelting furnace" },
+  { title: "Finished Goods", alt: "Finished metal ingots" },
+];
 const METAL_NAME = Object.fromEntries(MATERIAL_PAGES.map((m) => [m.slug, m.name]));
 
 export const metadata: Metadata = {
@@ -125,6 +132,33 @@ export default function MetalRecyclingPage() {
               ))}
               .
             </p>
+          </div>
+        </section>
+
+        <section
+          data-an-chapter
+          data-sc-act="flow"
+          aria-labelledby="mr-our-process"
+          className="bg-bg pb-20 sm:pb-28"
+        >
+          <div className="an-wrap">
+            <h2 id="mr-our-process" className="an-h2">
+              Our Process
+            </h2>
+            <ol data-sc-in data-sc-stagger="110" className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+              {PROCESS_STEPS.map((st, i) => (
+                <li key={st.title} className="an-card list-none">
+                  <div className="relative aspect-[4/3] overflow-hidden rounded-card bg-black/10">
+                    {st.src ? (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img src={st.src} alt={st.alt} loading="lazy" className="h-full w-full object-cover" />
+                    ) : null}
+                  </div>
+                  <p className="mt-4 text-xs font-bold uppercase tracking-[0.08em] text-green">Step {i + 1}</p>
+                  <p className="mt-1 text-lg font-extrabold">{st.title}</p>
+                </li>
+              ))}
+            </ol>
           </div>
         </section>
       </div>
