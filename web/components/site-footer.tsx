@@ -11,7 +11,7 @@ export function SiteFooter() {
         <div>
           <div className="mb-4 flex items-center gap-2.5">
             <Image
-              src="/atg-logo.png"
+              src="/atg-logo-white.png"
               alt="Al Thail Group of Companies"
               width={80}
               height={80}
