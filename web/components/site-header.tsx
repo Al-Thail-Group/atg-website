@@ -72,14 +72,14 @@ export function SiteHeader() {
           overHero && !light ? "opacity-100" : "opacity-0"
         }`}
       />
-      <Container className="flex h-24 items-center justify-between gap-4">
+      <Container className="flex h-[84px] items-center justify-between gap-4 sm:h-28">
         <Link href="/" className="flex items-center gap-2.5" aria-label={BRAND.name}>
           <Image
-            src="/atg-logo.png"
+            src="/brand/Logo_Red_Gold_C26D0E_Transparent.png"
             alt="Al Thail Group of Companies"
             width={86}
             height={86}
-            className="size-[60px] object-contain sm:size-[86px] md:size-[92px] xl:size-[86px]"
+            className="size-[72px] object-contain sm:size-[104px] md:size-[110px] xl:size-[104px]"
             priority
           />
           <span className="flex flex-col leading-tight">
