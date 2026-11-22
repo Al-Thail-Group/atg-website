@@ -75,7 +75,7 @@ export function SiteHeader() {
       <Container className="flex h-[84px] items-center justify-between gap-4 sm:h-28">
         <Link href="/" className="flex items-center gap-2.5" aria-label={BRAND.name}>
           <Image
-            src="/brand/Logo_Red_Gold_C26D0E_Transparent.png"
+            src="/atg-logo.png"
             alt="Al Thail Group of Companies"
             width={86}
             height={86}
