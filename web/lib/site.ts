@@ -30,6 +30,7 @@ export const NAV: NavItem[] = [
     children: [
       { label: "About Us", href: "/about" },
       { label: "Our Leaders Message", href: "/about/leaders-message" },
+      { label: "Head Office", href: "/about/head-office" },
       { label: "Vision and Mission", href: "/about/vision-mission" },
       { label: "Recognitions", href: "/about/recognitions" },
     ],
@@ -40,8 +41,8 @@ export const NAV: NavItem[] = [
     menuOnly: true,
     children: [
       { label: "Industrial Dismantling", href: "/our-business/industrial-dismantling" },
-      { label: "Recycling & Manufacturing", href: "/our-business/metal-recycling-manufacturing" },
       { label: "Scrap Trading & Processing", href: "/our-business/scrap-trading-processing" },
+      { label: "Recycling & Manufacturing", href: "/our-business/metal-recycling-manufacturing" },
       { label: "Materials We Produce", href: "/materials" },
     ],
   },

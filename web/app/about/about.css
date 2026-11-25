@@ -822,3 +822,9 @@ body:has(header[data-hdr="sticky"]) .an-hero.an-hero--tight { padding-top: calc(
 main:has(.an-root.an-contact) { display: flex; flex-direction: column; }
 .an-root.an-contact { flex: 1 0 auto; display: flex; flex-direction: column; }
 .an-root.an-contact > .an-fixedbg { flex: 1 0 auto; }
+
+.an-proc-card .an-h2, .an-proc-card .an-lead { color: #fff; }
+
+.an-fixedbg .an-values .an-card { background: rgb(0 0 0 / 0.35); border-color: rgb(255 255 255 / 0.3); }
+.an-fixedbg .an-values .an-card dt, .an-fixedbg .an-values .an-card dd { color: #fff; }
+.an-fixedbg .an-values .an-card a { color: #0b3d1a; }

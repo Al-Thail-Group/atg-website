@@ -13,6 +13,7 @@ const SCROLL_BG_PATHS = [
   "/about/vision-mission",
   "/about/recognitions",
   "/about/leaders-message",
+  "/about/head-office",
   "/our-business/industrial-dismantling",
   "/our-business/metal-recycling-manufacturing",
   "/our-business/scrap-trading-processing",
@@ -71,16 +72,18 @@ export function SiteHeader() {
           overHero && !light ? "opacity-100" : "opacity-0"
         }`}
       />
-      <Container className="flex h-24 items-center justify-between gap-4">
+      <Container className="flex h-[84px] items-center justify-between gap-4 sm:h-28">
         <Link href="/" className="flex items-center gap-2.5" aria-label={BRAND.name}>
-          <Image
-            src="/atg-logo.png"
-            alt="Al Thail Group of Companies"
-            width={86}
-            height={86}
-            className="size-[60px] object-contain sm:size-[86px] md:size-[92px] xl:size-[86px]"
-            priority
-          />
+          <span className="relative inline-flex">
+            <Image
+              src="/atg-logo.png"
+              alt="Al Thail Group of Companies"
+              width={86}
+              height={86}
+              className="size-[72px] object-contain sm:size-[104px] md:size-[110px] xl:size-[104px]"
+              priority
+            />
+          </span>
           <span className="flex flex-col leading-tight">
             <span className={`text-[20px] font-extrabold uppercase tracking-tight transition-colors duration-300 sm:text-[28px] md:text-[clamp(34px,3.8vw,42px)] xl:text-[28px] ${light ? "text-white" : "text-ink"}`}>
               Al Thail

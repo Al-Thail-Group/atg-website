@@ -91,6 +91,19 @@ export const PILLARS = [
     href: "/our-business/metal-recycling-manufacturing",
     cta: "Explore metal manufacturing",
   },
+  {
+    number: "04",
+    title: "Supply of Finished Goods",
+    body: "Supplying finished recycled metal products made in Oman to buyers in global markets.",
+    points: [
+      "Aluminium, copper, lead, zinc & brass ingots",
+      "Iron & steel products",
+      "Consistent quality and specifications",
+      "Reliable export supply",
+    ],
+    href: "/materials",
+    cta: "View our materials",
+  },
 ];
 
 export const LIFECYCLE = [
